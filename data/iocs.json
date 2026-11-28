@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 215,
+  "count": 216,
   "groups": [
     {
       "group": "0apt",
@@ -145,6 +145,13 @@
       "group": "black x",
       "ioc_types": {
         "email": 1
+      }
+    },
+    {
+      "group": "black-eris",
+      "ioc_types": {
+        "tox": 1,
+        "telegram": 1
       }
     },
     {

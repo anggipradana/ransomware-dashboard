@@ -4,8 +4,134 @@
     "month": null,
     "country": null
   },
-  "count": 4500,
+  "count": 4514,
   "results": [
+    {
+      "date": "2026-11-30",
+      "victim": "Kubii",
+      "domain": "kubii.fr",
+      "country": "FR",
+      "summary": "Kubii, entreprise française spécialisée dans la vente de matériel électronique, a confirmé avoir été victime d'une cyberattaque. L'incident a entraîné un accès non autorisé à ses systèmes, exposant potentiellement des données clients telles que noms, adresses, dates de naissance, historiques de commandes, factures et mots de passe chiffrés. Kubii a supprimé un code malveillant et corrigé la faille de sécurité exploitée. L'entreprise est actuellement en cours d'investigation pour confirmer si les données ont été effectivement consultées ou copiées.",
+      "description": "",
+      "title": "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi",
+      "url": "https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T21:00:10",
+        "employees": 0,
+        "users": 1082,
+        "thirdparties": 3,
+        "employees_url": 0,
+        "users_url": 29,
+        "last_employee_compromised": null,
+        "last_user_compromised": null,
+        "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-30",
+      "victim": "Retirement Systems of Alabama (RSA)",
+      "domain": "rsa.org",
+      "country": "US",
+      "summary": "Les systèmes de retraite de l'Alabama (RSA) ont identifié une tentative de cyberattaque sur leurs systèmes le lundi matin. En réponse, le site web des services en ligne des membres de RSA a été temporairement mis hors service pour permettre la mise en œuvre de mesures de sécurité. Les membres sont avertis de ne pas répondre à tout courriel demandant de réinitialiser leur mot de passe ou de fournir des informations personnelles.",
+      "description": "",
+      "title": "RSA identifies ‘attempted cyberattack’ on its systems",
+      "url": "https://www.wsfa.com/2026/11/30/rsa-identifies-attempted-cyberattack-its-systems/",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T19:00:11",
+        "employees": 0,
+        "users": 13,
+        "thirdparties": 0,
+        "employees_url": 0,
+        "users_url": 4,
+        "last_employee_compromised": null,
+        "last_user_compromised": null,
+        "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-30",
+      "victim": "Bank of Ghana",
+      "domain": "bog.gov.gh",
+      "country": "GH",
+      "summary": "La Banque du Ghana (BoG) a identifié les récentes perturbations des applications bancaires et des services USSD comme étant le résultat d'attaques de type « essaim d'agents » (agent swarm). Ces attaques sophistiquées impliquent plusieurs agents d'intelligence artificielle travaillant de concert pour mener des intrusions coordonnées, ce qui les rend difficiles à détecter car ils exploitent des identifiants valides et se fondent dans les opérations normales. En réponse, la BoG a ordonné aux institutions financières de déployer des systèmes de surveillance de fraude intelligents, a créé une équipe d'intervention d'urgence cyber 24h/24, et a élargi la couverture de son centre d'opérations de sécurité de l'industrie financière (FICSOC) à environ 900 institutions.",
+      "description": "",
+      "title": "BoG uncovers 'sophisticated' cyber-attack behind banking disruptions",
+      "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/BoG-uncovers-sophisticated-cyber-attack-behind-banking-disruptions-2063638",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T18:00:11",
+        "employees": 10,
+        "users": 123,
+        "thirdparties": 15,
+        "employees_url": 5,
+        "users_url": 31,
+        "last_employee_compromised": "2026-09-20T00:00:00+00:00",
+        "last_user_compromised": "2026-11-23T12:27:30+00:00",
+        "infostealer_stats": {
+          "Vidar": 2,
+          "Remus": 3,
+          "StealC": 4,
+          "Lumma": 30,
+          "RedLine": 39,
+          "Generic Stealer": 46,
+          "Atomic": 1,
+          "Raccoon": 3,
+          "Ficker": 1,
+          "UNKNOWN": 3
+        }
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-30",
+      "victim": "Korea Exchange (KRX)",
+      "domain": "krx.co.kr",
+      "country": "KR",
+      "summary": "La Korea Exchange (KRX), qui gère les infrastructures clés du marché du capital coréen, a subi une cyberattaque entraînant une fuite de données personnelles. L'incident a été détecté le 30 novembre 2026, suite à l'insertion de code malveillant dans son système de divulgation d'informations cotées. Jusqu'à présent, 138 personnes ont été identifiées comme victimes, et les informations divulguées incluent le nom et le numéro de téléphone de l'entreprise. La KRX a bloqué le point d'accès suspect immédiatement et a renforcé ses systèmes de surveillance. L'institution a présenté ses excuses officielles et a promis une réévaluation complète de ses mesures de sécurité pour prévenir de futurs incidents.",
+      "description": "",
+      "title": "한국거래소 해킹에 개인정보 138명 유출… 자본시장 사이버 보안 ‘비상’ - 충청시사신문",
+      "url": "https://www.csnnews.co.kr/news/articleView.html?idxno=34611",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T15:00:12",
+        "employees": 3,
+        "users": 72,
+        "thirdparties": 2,
+        "employees_url": 3,
+        "users_url": 36,
+        "last_employee_compromised": null,
+        "last_user_compromised": null,
+        "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-29",
+      "victim": "Waterbury Public Schools",
+      "domain": "waterbury.k12.ct.us",
+      "country": "US",
+      "summary": "Les écoles publiques de Waterbury, dans le Connecticut, ont mis ses systèmes hors ligne et restreint l'accès au réseau suite à la détection d'un incident de cybersécurité. Les autorités n'ont pas fourni de calendrier pour la restauration des services, mais ont notifié les forces de l'ordre et engagé des experts en cybersécurité pour évaluer l'incident. Le district compte environ 18 800 élèves pour l'année scolaire 2024-25.",
+      "description": "",
+      "title": "Waterbury Public Schools in Connecticut takes systems offline after cyber incident",
+      "url": "https://dysruptionhub.com/waterbury-schools-cyber-incident/",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T15:00:13",
+        "employees": 3,
+        "users": 9,
+        "thirdparties": 160,
+        "employees_url": 2,
+        "users_url": 8,
+        "last_employee_compromised": null,
+        "last_user_compromised": null,
+        "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
     {
       "date": "2026-11-29",
       "victim": "BilimClass",
@@ -23,6 +149,29 @@
         "thirdparties": 0,
         "employees_url": 0,
         "users_url": 4,
+        "last_employee_compromised": null,
+        "last_user_compromised": null,
+        "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-28",
+      "victim": "JERA",
+      "domain": "jera.co.jp",
+      "country": "JP",
+      "summary": "JERA, une grande entreprise de production d'énergie, a annoncé le 29 novembre 2026 qu'elle a subi une cyberattaque entraînant la fuite de 428 informations. L'incident, qui a été détecté vers le 28 novembre 2026 à 23h, concerne un accès non autorisé à un système utilisé par JERA. Bien que l'impact sur les installations de production d'énergie et l'approvisionnement en électricité ne soit pas rapporté à ce stade, l'entreprise est en cours d'enquête pour déterminer la nature et l'étendue des données compromises.",
+      "description": "",
+      "title": "発電大手 JERA（ジェラ）にサイバー攻撃、428件の情報流出を確認-発電設備の運転や電力供給への影響なし|セキュリティニュースのセキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/jera-cyberattack-428-data-leak-202611/",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T15:00:13",
+        "employees": 1,
+        "users": 1,
+        "thirdparties": 1,
+        "employees_url": 2,
+        "users_url": 1,
         "last_employee_compromised": null,
         "last_user_compromised": null,
         "infostealer_stats": {}
@@ -85,6 +234,47 @@
         "last_employee_compromised": null,
         "last_user_compromised": null,
         "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-27",
+      "victim": "College Board",
+      "domain": "collegeboard.org",
+      "country": "US",
+      "summary": "Le College Board, organisme américain qui organise les examens SAT et AP ainsi que le service de bourses universitaires, a confirmé avoir été victime d'une cyberattaque. Les pirates ont compromis les systèmes de création de comptes et de soumission de demandes de bourses, entraînant la fuite des informations de base de certains utilisateurs. Le College Board a suspendu l'inscription de nouveaux comptes. Bien que les données personnelles comme le nom et l'email aient été exposées, il n'y a pas de preuve que la base de données des résultats des examens ait été affectée. Les enquêteurs pensent que les pirates ont pu utiliser un outil d'intelligence artificielle open-source nommé ARTEX.",
+      "description": "",
+      "title": "美国大学委员会遭网络攻击 部分考生基本资料外泄 - Dosya Haber",
+      "url": "https://dosyahaber.com/post/zh-37d57d67-17537384584861",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T15:00:15",
+        "employees": 8,
+        "users": 128080,
+        "thirdparties": 4,
+        "employees_url": 4,
+        "users_url": 100,
+        "last_employee_compromised": "2026-02-05T01:44:19.353000+00:00",
+        "last_user_compromised": "2026-11-29T00:00:00+00:00",
+        "infostealer_stats": {
+          "StealC": 1463,
+          "Lumma": 9753,
+          "UNKNOWN": 710,
+          "Atomic": 128,
+          "Azorult": 3648,
+          "RedLine": 16004,
+          "Generic Stealer": 12019,
+          "Predator": 25,
+          "Mystic": 31,
+          "Raccoon": 3734,
+          "Vidar": 1986,
+          "CRYPTBOT": 123,
+          "Ficker": 26,
+          "DarkCrystal": 47,
+          "Taurus": 86,
+          "Acreed": 213,
+          "KPOT": 4
+        }
       },
       "ransomware": null
     },
@@ -256,6 +446,65 @@
     },
     {
       "date": "2026-11-26",
+      "victim": "Théâtre français de Toronto (TfT)",
+      "domain": "theatrefrancais.com",
+      "country": "CA",
+      "summary": "Le Théâtre français de Toronto (TfT) a signalé un incident de cybersécurité survenu le 26 novembre. Les pirates auraient pu accéder aux noms, adresses courriel et numéros de téléphone de ses clients. Le TfT a précisé que son système de billetterie et les informations de paiement n'ont pas été affectés. La police de Toronto est informée de l'incident. Il encourage à la vigilance « face à tout courriel ou message suspect qui semblerait provenir du TfT ou d'un groupe se faisant appeler WALL STREET RANSOM ».",
+      "description": "",
+      "title": "Le Théâtre français de Toronto victime d’une cyberattaque",
+      "url": "https://ici.radio-canada.ca/article/info/2304007/toronto-theatre-francais-cyberattaque-tft",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T21:00:11",
+        "employees": 0,
+        "users": 2,
+        "thirdparties": 0,
+        "employees_url": 0,
+        "users_url": 1,
+        "last_employee_compromised": null,
+        "last_user_compromised": null,
+        "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-26",
+      "victim": "Shinhan Bank Việt Nam",
+      "domain": "shinhan.com.vn",
+      "country": "VN",
+      "summary": "Shinhan Bank Việt Nam a subi une interruption de ses services bancaires en ligne. L'incident a début par une tentative d'intrusion externe détectée le 26 novembre 2026. Les problèmes de service ont commencé à apparaître le 26 novembre, et le 27 novembre, la banque a suspendu ses services en ligne pour une vérification et une maintenance d'urgence. Bien que la maintenance ait été officiellement terminée le 28 novembre, des perturbations sont réapparues le 30 novembre, jour où les besoins en transactions de fin de mois sont élevés. La banque a confirmé qu'aucune fuite de données ou dommage financier n'a été enregistré. Les services alternatifs comme les guichets automatiques et les transactions en agence ont été maintenus.",
+      "description": "",
+      "title": "Shinhan Bank Việt Nam gián đoạn dịch vụ 4 ngày liên tiếp sau khi bị tấn công mạng",
+      "url": "https://vietnamfinance.vn/shinhan-bank-viet-nam-gian-doan-dich-vu-4-ngay-lien-tiep-sau-no-luc-tan-cong-mang-d154438.html",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T15:30:09",
+        "employees": 0,
+        "users": 784,
+        "thirdparties": 0,
+        "employees_url": 0,
+        "users_url": 56,
+        "last_employee_compromised": "1970-01-01T00:00:00+00:00",
+        "last_user_compromised": "2026-11-28T09:38:44+00:00",
+        "infostealer_stats": {
+          "Raccoon": 37,
+          "Ficker": 1,
+          "Generic Stealer": 115,
+          "StealC": 24,
+          "RedLine": 283,
+          "Azorult": 10,
+          "UNKNOWN": 7,
+          "Mystic": 1,
+          "Predator": 1,
+          "Lumma": 88,
+          "Vidar": 29,
+          "CRYPTBOT": 2
+        }
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-26",
       "victim": "Kmetijske zadruga Tolmin",
       "domain": "kz-tolmin.si",
       "country": "SI",
@@ -353,6 +602,44 @@
       "ransomware": {
         "group": "medusa",
         "permalink": "https://www.ransomware.live/id/QXV0b3JpdMOgIGRpIFNpc3RlbWEgUG9ydHVhbGUgZGVsIE1hciBUaXJyZW5vIFNldHRlbnRyaW9uYWxlIEl0QG1lZHVzYQ"
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "victim": "Université",
+      "domain": "liverpool.ac.uk",
+      "country": "GB",
+      "summary": "L'université a confirmé que des données ont été compromises suite à une activité suspect dans ses systèmes, ce qui a nécessité la réinitialisation des mots de passe pour le personnel et les étudiants le mercredi 25 novembre. Les spécialistes de la réponse aux incidents ont sécurisé le point d'accès initial et les investigations sont toujours en cours. Les autorités compétentes, dont l'ICO et le NCSC, ont été informées de cet incident.",
+      "description": "",
+      "title": "Update on Monday, 30 November: Cyber incident latest - University of Liverpool News",
+      "url": "https://news.liverpool.ac.uk/2026/11/30/update-on-monday-30-november-cyber-incident-latest/",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-25T18:29:29",
+        "employees": 535,
+        "users": 774,
+        "thirdparties": 518,
+        "employees_url": 58,
+        "users_url": 100,
+        "last_employee_compromised": "2026-11-25T00:00:00+00:00",
+        "last_user_compromised": "2026-11-25T00:00:00+00:00",
+        "infostealer_stats": {
+          "Raccoon": 78,
+          "Lumma": 170,
+          "Predator": 2,
+          "Vidar": 22,
+          "Azorult": 29,
+          "RedLine": 215,
+          "StealC": 28,
+          "Generic Stealer": 100,
+          "Atomic": 3,
+          "UNKNOWN": 13,
+          "CRYPTBOT": 4
+        }
+      },
+      "ransomware": {
+        "group": "Scarlettgroup",
+        "permalink": "https://www.ransomware.live/id/bGl2ZXJwb29sLmFjLnVrQFNjYXJsZXR0Z3JvdXA"
       }
     },
     {
@@ -553,6 +840,29 @@
         "group": "everest",
         "permalink": "https://www.ransomware.live/id/QUJMIEJpb0BldmVyZXN0"
       }
+    },
+    {
+      "date": "2026-11-24",
+      "victim": "Ministero della Cultura",
+      "domain": "cultura.gov.it",
+      "country": "IT",
+      "summary": "Le Ministère de la Culture a signalé qu'une cyberattaque a été détectée le 24 novembre 2026, affectant certains systèmes informatiques ministériels. Cette intrusion a entraîné un accès non autorisé et l'exfiltration de données personnelles stockées dans le système documentaire. Bien que l'acquisition de mots de passe en clair ne soit pas confirmée, des vérifications techniques sont en cours pour évaluer l'étendue réelle de la compromission. L'incident a été notifié au CSIRT Italia de l'Agence pour la Cybersécurité Nationale (ACN) et à l'Autorité Garante pour la protection des données personnelles.",
+      "description": "",
+      "title": "AVVISO AGLI INTERESSATI – COMUNICAZIONE DI UNA VIOLAZIONE DEI DATI PERSONALI (DATA BREACH), INCIDENTE DEL 24 NOVEMBRE 2026 - ai sensi dell'art. 34 del Regolamento (UE) 2016/679 (GDPR)",
+      "url": "https://cultura.gov.it/comunicato/avviso-agli-interessati-comunicazione-di-una-violazione-dei-dati-personali-data-breach-incidente-del-24-novembre-2026-ai-sensi-dellart-34-del-regolamento-ue-2016679-gdpr",
+      "added": "2026-11-30",
+      "infostealer": {
+        "update": "2026-11-30T18:30:10",
+        "employees": 60,
+        "users": 713,
+        "thirdparties": 79,
+        "employees_url": 41,
+        "users_url": 79,
+        "last_employee_compromised": null,
+        "last_user_compromised": null,
+        "infostealer_stats": {}
+      },
+      "ransomware": null
     },
     {
       "date": "2026-11-24",
@@ -929,6 +1239,19 @@
           "UNKNOWN": 2
         }
       },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-22",
+      "victim": "Éducation Software (KyoikuSW)",
+      "domain": "kyoikusw.co.jp",
+      "country": "JP",
+      "summary": "L'entreprise Éducation Software a annoncé le 25 novembre 2026 que certains de ses services sont temporairement suspendus suite à la détection d'activités d'accès non autorisés sur certains de ses serveurs. Les services « Kaiten Navi Cloud » et « CBT Navi » continuent de fonctionner normalement. Cette nouvelle incident fait suite à un précédent incident de rançongiciel en août 2026, qui avait affecté des serveurs dormants et potentiellement exposé 4 627 enregistrements de données (incluant noms, prénoms et numéros d'étudiant). Les causes exactes de l'intrusion de novembre et l'étendue de la fuite de données actuelle ne sont pas encore précisées.",
+      "description": "",
+      "title": "教育ソフトウェアのサーバーに不正アクセス、一部サービスを停止-8月にも休眠サーバーでランサムウェア被害|セキュリティニュースのセキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/kyoikusw-unauthorized-access-service-suspension-2026/",
+      "added": "2026-11-30",
+      "infostealer": "",
       "ransomware": null
     },
     {
@@ -3144,6 +3467,22 @@
       "added": "2026-11-09",
       "infostealer": "",
       "ransomware": null
+    },
+    {
+      "date": "2026-11-05",
+      "victim": "PanLink",
+      "domain": "panlink.se",
+      "country": "SE",
+      "summary": "PanLink a détecté une violation de ses systèmes informatiques en Pologne au début du mois de novembre. Les attaquants ont copié des fichiers et menacent de les publier. Les opérations de production et de livraison se déroulent normalement. L'entreprise a signalé l'incident à la police et aux autorités compétentes, et travaille avec des spécialistes externes et des conseillers juridiques pour évaluer l'étendue de l'incident et assurer la conformité avec le RGPD.",
+      "description": "",
+      "title": "Post archive - Day: November 22, 2026",
+      "url": "https://panlink.se/2026/11/22/",
+      "added": "2026-11-30",
+      "infostealer": "",
+      "ransomware": {
+        "group": "thegentlemen",
+        "permalink": "https://www.ransomware.live/id/UGFuTGlua0B0aGVnZW50bGVtZW4"
+      }
     },
     {
       "date": "2026-11-05",
@@ -5542,6 +5881,19 @@
         "last_user_compromised": null,
         "infostealer_stats": {}
       },
+      "ransomware": null
+    },
+    {
+      "date": "2026-10-08",
+      "victim": "Vitec Hotellinx",
+      "domain": "vitec-hotellinx.com",
+      "country": "FI",
+      "summary": "Plusieurs hôtels finlandais ont subi une fuite de données affectant les informations de leurs clients, dont noms et adresses e-mail. Il a été confirmé que la violation de données concerne principalement le système de réservation de Vitec Hotellinx, et concerne les réservations dont la date de survenue est le 6 octobre 2026 ou ultérieure. Les données compromises incluent les informations clients, les coordonnées et les dates de réservation, mais pas les informations de paiement. Les victimes ont également été ciblées par des messages d'hameçonnage (phishing) envoyés au nom de certains hôtels, comme Tahko Span et Santasport.",
+      "description": "",
+      "title": "Miehen puhelimeen kilahti outo viesti – nyt suomalaishotelli varoittaa asiakkaitaan",
+      "url": "https://www.is.fi/digitoday/tietoturva/art-2000012329422.html",
+      "added": "2026-11-30",
+      "infostealer": "",
       "ransomware": null
     },
     {
@@ -21007,7 +21359,10 @@
       "url": "https://www.maine.gov/agviewer/content/ag/985235c7-cb95-4be2-8792-a1252b4f8318/9cbb11e2-4cfe-46c9-94f4-504074a6c003.html",
       "added": "2026-05-19",
       "infostealer": "",
-      "ransomware": null
+      "ransomware": {
+        "group": "incransom",
+        "permalink": "https://www.ransomware.live/id/YW1wZXguY29tQGluY3JhbnNvbQ"
+      }
     },
     {
       "date": "2026-03-19",

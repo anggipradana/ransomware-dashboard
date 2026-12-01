@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 216,
+  "count": 218,
   "groups": [
     {
       "group": "0apt",
@@ -772,6 +772,12 @@
       }
     },
     {
+      "group": "kotik",
+      "ioc_types": {
+        "session": 1
+      }
+    },
+    {
       "group": "krybit",
       "ioc_types": {
         "tox": 2,
@@ -1314,6 +1320,13 @@
       "group": "stop",
       "ioc_types": {
         "email": 2
+      }
+    },
+    {
+      "group": "takahashi",
+      "ioc_types": {
+        "email": 1,
+        "session": 1
       }
     },
     {

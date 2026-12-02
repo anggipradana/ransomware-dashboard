@@ -4,8 +4,47 @@
     "month": null,
     "country": null
   },
-  "count": 4528,
+  "count": 4531,
   "results": [
+    {
+      "date": "2026-12-01",
+      "victim": "BRED Banque Populaire",
+      "domain": "bred.fr",
+      "country": "FR",
+      "summary": "BRED Banque Populaire a été victime d'une attaque informatique le 1er décembre, entraînant une fuite de données. Suite à la détection de l'incident, la banque a suspendu temporairement l'accès à son portail bancaire en ligne et à son application, ainsi que certaines opérations pour prévenir la fraude. Les premières investigations n'ont révélé aucun impact financier ou opération frauduleux à ce stade.",
+      "description": "",
+      "title": "𝗜𝗡𝗙𝗢𝗥𝗠𝗔𝗧𝗜𝗢𝗡 - 𝗔𝗖𝗖𝗘̀𝗦 𝗔𝗨𝗫 𝗦𝗘𝗥𝗩𝗜𝗖𝗘𝗦 𝗕𝗥𝗘𝗗 𝗘𝗧 𝗔𝗣𝗣𝗟𝗜",
+      "url": "https://newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html",
+      "added": "2026-12-02",
+      "infostealer": {
+        "update": "2026-12-02T14:30:09",
+        "employees": 12,
+        "users": 2730,
+        "thirdparties": 10,
+        "employees_url": 4,
+        "users_url": 100,
+        "last_employee_compromised": "2025-03-22T17:46:00+00:00",
+        "last_user_compromised": "2026-11-27T16:17:11+00:00",
+        "infostealer_stats": {
+          "Ficker": 2,
+          "Lumma": 458,
+          "Predator": 1,
+          "StealC": 90,
+          "Acreed": 4,
+          "Generic Stealer": 463,
+          "Vidar": 77,
+          "RedLine": 625,
+          "CRYPTBOT": 4,
+          "Mystic": 1,
+          "UNKNOWN": 41,
+          "Taurus": 3,
+          "Azorult": 110,
+          "Raccoon": 240,
+          "Atomic": 1
+        }
+      },
+      "ransomware": null
+    },
     {
       "date": "2026-12-01",
       "victim": "Cypress Technology",
@@ -355,6 +394,49 @@
         "last_employee_compromised": null,
         "last_user_compromised": null,
         "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-27",
+      "victim": "Ionos",
+      "domain": "ionos.com",
+      "country": "DE",
+      "summary": "Le fournisseur d'hébergement Ionos a été victime d'une cyberattaque qui a entraîné des perturbations de ses services. L'incident, qui a été signalé depuis au moins la semaine dernière, a été confirmé par l'entreprise. Les systèmes affectés incluent la Public Cloud, les serveurs Cloud, les VPS, le panneau de contrôle Cloud, les outils de support internes, les VPN-gateways et les Load Balancers. Ionos a confirmé que ses systèmes de sécurité ont détecté un accès non autorisé à sa Public Cloud et a pris des mesures pour protéger ses clients et ses systèmes internes. Il est actuellement inconnu si des données clients ont été exfiltrées. Les perturbations sont toujours en cours, et l'entreprise n'a pas fourni de calendrier précis pour la résolution du problème.",
+      "description": "",
+      "title": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
+      "url": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
+      "added": "2026-12-02",
+      "infostealer": {
+        "update": "2026-12-02T14:30:10",
+        "employees": 13633,
+        "users": 34752,
+        "thirdparties": 19,
+        "employees_url": 14,
+        "users_url": 100,
+        "last_employee_compromised": "2026-11-28T09:33:08+00:00",
+        "last_user_compromised": "2026-12-01T18:26:38+00:00",
+        "infostealer_stats": {
+          "Taurus": 18,
+          "Atomic": 89,
+          "Azorult": 809,
+          "RedLine": 12857,
+          "Acreed": 1014,
+          "Remus": 73,
+          "DarkCrystal": 79,
+          "Predator": 15,
+          "Ficker": 15,
+          "KPOT": 1,
+          "Vidar": 1548,
+          "UNKNOWN": 458,
+          "Generic Stealer": 11709,
+          "Mystic": 53,
+          "CRYPTBOT": 115,
+          "Raccoon": 3953,
+          "Lumma": 9070,
+          "StealC": 1634,
+          "Aura Stealer": 6
+        }
       },
       "ransomware": null
     },
@@ -809,6 +891,19 @@
         "group": "medusa",
         "permalink": "https://www.ransomware.live/id/QXV0b3JpdMOgIGRpIFNpc3RlbWEgUG9ydHVhbGUgZGVsIE1hciBUaXJyZW5vIFNldHRlbnRyaW9uYWxlIEl0QG1lZHVzYQ"
       }
+    },
+    {
+      "date": "2026-11-25",
+      "victim": "East Greenwich",
+      "domain": "eastgreenwichri.gov",
+      "country": "US",
+      "summary": "Les autorités de East Greenwich ont mis hors service leurs systèmes informatiques suite à une cyberattaque découverte le mercredi 25 novembre 2026. Les services de messagerie sont actuellement indisponibles, et les autorités mènent une enquête pour déterminer si les données des résidents ont été compromises. Les services d'urgence et le système téléphonique restent opérationnels. Les résidents sont invités à rester vigilants face aux tentatives d'usurpation d'identité.",
+      "description": "",
+      "title": "East Greenwich, RI Cyber Attack Takes Town Systems Offline",
+      "url": "https://hoodline.com/2026/12/east-greenwich-shuts-down-town-computers-after-cyber-attack-hits-nov-25/",
+      "added": "2026-12-02",
+      "infostealer": "",
+      "ransomware": null
     },
     {
       "date": "2026-11-25",

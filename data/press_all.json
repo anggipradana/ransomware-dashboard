@@ -4,8 +4,74 @@
     "month": null,
     "country": null
   },
-  "count": 4514,
+  "count": 4528,
   "results": [
+    {
+      "date": "2026-12-01",
+      "victim": "Cypress Technology",
+      "domain": "cypress.com.tw",
+      "country": "TW",
+      "summary": "La société Cypress Technology (3541) a signalé que ses systèmes d'information ont été potentiellement victimes d'une attaque par pirate. L'entreprise a activé ses mécanismes de défense en matière de sécurité informatique et a sollicité l'aide d'experts externes pour gérer l'incident. Les évaluations préliminaires indiquent que l'impact sur les opérations de l'entreprise n'est pas considéré comme majeur.",
+      "description": "",
+      "title": "證期權",
+      "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2451762002&PU=0010",
+      "added": "2026-12-01",
+      "infostealer": {
+        "update": "2026-12-01T10:00:15",
+        "employees": 11,
+        "users": 6,
+        "thirdparties": 7,
+        "employees_url": 3,
+        "users_url": 14,
+        "last_employee_compromised": "2025-04-30T22:27:40+00:00",
+        "last_user_compromised": "2026-07-18T11:46:04+00:00",
+        "infostealer_stats": {
+          "Lumma": 7,
+          "Generic Stealer": 2,
+          "RedLine": 4,
+          "Raccoon": 3
+        }
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-30",
+      "victim": "Port of Rotterdam Authority",
+      "domain": "portofrotterdam.com",
+      "country": "NL",
+      "summary": "L'Autorité du Port de Rotterdam enquête sur un incident de cybersécurité ayant entraîné l'accès aux données personnelles de ses employés. Les informations compromises incluent les noms, titres, numéros de téléphone professionnels et adresses e-mail des employés. Les autorités ont pris des mesures immédiates pour sécuriser les systèmes internes. Il est à noter que le trafic maritime du port n'est pas affecté et qu'aucune donnée de tiers (clients ou fournisseurs) n'a été compromise.",
+      "description": "",
+      "title": "The Port of Rotterdam Authority investigates cyber incident | Port of Rotterdam",
+      "url": "https://www.portofrotterdam.com/en/news-and-press-releases/port-rotterdam-authority-investigates-cyber-incident",
+      "added": "2026-12-01",
+      "infostealer": {
+        "update": "2026-12-01T09:00:11",
+        "employees": 1,
+        "users": 0,
+        "thirdparties": 4,
+        "employees_url": 1,
+        "users_url": 0,
+        "last_employee_compromised": "2022-01-10T21:53:19+00:00",
+        "last_user_compromised": "1970-01-01T00:00:00+00:00",
+        "infostealer_stats": {
+          "Vidar": 1
+        }
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-30",
+      "victim": "Uvaco (filiale de Grape King Bio Ltd)",
+      "domain": "uvaco.com.my",
+      "country": "MY",
+      "summary": "La filiale Uvaco de la société de produits de santé et de nutrition, Grape King Bio (1707), a été victime d'une attaque réseau anormale ciblant son système de gestion des processus d'entreprise (BPM). Des données de certains membres ont été accédées sans autorisation. Les investigations préliminaires indiquent que moins de 100 dossiers ont été affectés. Uvaco a immédiatement désactivé le système et a engagé des consultants en cybersécurité externes pour l'enquête. L'entreprise prévoit d'informer les membres concernés par courrier électronique et estime que l'impact sur les finances, les opérations et les activités de Pouzhong n'est pas significatif. L'incident a été détecté le 30 novembre 2026.",
+      "description": "",
+      "title": "葡眾企業流程管理系統遭網路攻擊，部分會員資料遭未經授權存取",
+      "url": "https://www.ithome.com.tw/news/180913",
+      "added": "2026-12-01",
+      "infostealer": "",
+      "ransomware": null
+    },
     {
       "date": "2026-11-30",
       "victim": "Kubii",
@@ -111,6 +177,19 @@
     },
     {
       "date": "2026-11-29",
+      "victim": "Agence numérique et d'information (Digitální a informační agentura)",
+      "domain": "dia.gov.cz",
+      "country": "CZ",
+      "summary": "L'Agence numérique et d'information de la République tchèque a annoncé que les portails citoyen, administration publique et eDoklady sont de nouveau accessibles suite à une cyberattaque survenue le dimanche. L'agence n'a pas divulgué de détails sur l'attaque pour préserver les preuves, et l'enquête est menée par la police et l'Office national de cybersécurité et d'information (NÚKIB). L'attaque a été signalée le dimanche matin, avec l'indication \"HACKED BY GOTHIC PANDA ENTERPRISES\", bien que l'implication de ce groupe de cyberespionnage chinois ne soit pas confirmée. L'agence s'est excusée pour le manque d'information détaillé.",
+      "description": "",
+      "title": "Portál občana po kybernetickém útoku znovu funguje | ČeskéNoviny.cz",
+      "url": "https://www.ceskenoviny.cz/zpravy/portal-obcana-zustane-po-kyberutoku-nepristupny-zrejme-do-pondelniho-rana/2908251",
+      "added": "2026-12-01",
+      "infostealer": "",
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-29",
       "victim": "Waterbury Public Schools",
       "domain": "waterbury.k12.ct.us",
       "country": "US",
@@ -152,6 +231,48 @@
         "last_employee_compromised": null,
         "last_user_compromised": null,
         "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-28",
+      "victim": "Chunghwa Telecom",
+      "domain": "cht.com.tw",
+      "country": "TW",
+      "summary": "Chunghwa Telecom, le plus grand opérateur télécom de Taïwan, a annoncé qu'un de ses systèmes (non classé comme infrastructure critique) a été attaqué par des pirates externes utilisant des outils d'IA automatisés, exposant potentiellement environ 46 000 enregistrements de données de participants à des tirages au sort passés, incluant noms, numéros d'identification nationale et téléphones, mais sans compte de mots de passe ni données de paiement. L'entreprise, qui a découvert l'incident lors d'une surveillance de routine, a activé son mécanisme de réponse, notifié les régulateurs, mandaté une société tierce pour l'expertise judiciaire et contacté les clients concernés par SMS, tout en renforçant la vérification KYC pour prévenir les usages frauduleux ; aucun élément ne prouve à ce jour que les données ont été détournées, et les réseaux centraux et services principaux restent intacts.",
+      "description": "",
+      "title": "",
+      "url": "https://finance.biggo.com/news/75b48702-6493-47ae-a40b-ef2a25ee3f61",
+      "added": "2026-12-01",
+      "infostealer": {
+        "update": "2026-12-01T10:00:14",
+        "employees": 53,
+        "users": 26403,
+        "thirdparties": 212,
+        "employees_url": 29,
+        "users_url": 100,
+        "last_employee_compromised": "2026-09-08T21:06:25+00:00",
+        "last_user_compromised": "2026-11-26T00:00:00+00:00",
+        "infostealer_stats": {
+          "KPOT": 4,
+          "Ficker": 18,
+          "Vidar": 878,
+          "Predator": 5,
+          "DarkCrystal": 8,
+          "Azorult": 173,
+          "RedLine": 6244,
+          "Acreed": 565,
+          "Remus": 22,
+          "Taurus": 7,
+          "StealC": 3157,
+          "Atomic": 35,
+          "Raccoon": 1170,
+          "Lumma": 4695,
+          "Mystic": 35,
+          "CRYPTBOT": 89,
+          "Generic Stealer": 6526,
+          "UNKNOWN": 248
+        }
       },
       "ransomware": null
     },
@@ -235,6 +356,32 @@
         "last_user_compromised": null,
         "infostealer_stats": {}
       },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-27",
+      "victim": "ENEOS",
+      "domain": "eneos.co.jp",
+      "country": "JP",
+      "summary": "ENEOS a annoncé le 30 novembre 2026 une fuite de données provenant de serveurs de fichiers contenant des informations d'ENEOS et de ses sociétés affiliées. L'incident a été détecté le 27 novembre 2026, et les autorités sont en cours d'enquête sur l'étendue de la fuite, qui pourrait inclure des informations personnelles. À la date de l'annonce, aucun impact sur l'approvisionnement des produits ou les services n'a été confirmé.",
+      "description": "",
+      "title": "ENEOSホールディングスに不正アクセスによるサイバー攻撃、ファイルサーバから情報漏洩を確認 個人情報漏洩の可能性も|セキュリティニュースのセキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/eneos_holdings_file_server_data_breach_20261130/",
+      "added": "2026-12-01",
+      "infostealer": "",
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-27",
+      "victim": "Loft",
+      "domain": "loft.co.jp",
+      "country": "JP",
+      "summary": "La société japonaise Loft a annoncé avoir détecté des signes d'accès non autorisé à son réseau le 27 novembre 2026. Suite à cette intrusion, elle a suspendu certaines fonctionnalités de son application, ainsi que ses boutiques en ligne « Loft Net Store » et « MoMA Design Store Online Store ». Au moment de l'annonce (17h le 27 novembre), il n'y avait pas de confirmation de fuite ou d'exfiltration de données clients. Les investigations se poursuivent, et des informations supplémentaires ont été communiquées le 30 novembre concernant l'impact sur les politiques de points et l'évaluation des niveaux d'adhérent. Les achats et points accumulés pendant la période de suspension seront crédités une fois la sécurité confirmée.",
+      "description": "",
+      "title": "ロフトにサイバー攻撃、ロフトネットストア・MoMA Design Storeオンラインストアを停止―アプリのポイント付与や商品発送にも影響|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/loft-cyberattack-online-store-app-suspension-202611/",
+      "added": "2026-12-01",
+      "infostealer": "",
       "ransomware": null
     },
     {
@@ -446,6 +593,65 @@
     },
     {
       "date": "2026-11-26",
+      "victim": "Init Cloud Solutions",
+      "domain": "initse.com",
+      "country": "DE",
+      "summary": "Plusieurs applications de billetterie de transport public en Allemagne rencontrent des problèmes techniques depuis jeudi, car le prestataire de services Init Cloud Solutions est en cause. Bien que l'entreprise ait initialement parlé d'irrégularités sur un système allemand, des informations internes suggèrent qu'il s'agit d'une cyberattaque ciblée. Les données des clients pourraient être affectées, et des experts externes sont mobilisés pour contenir l'incident, entraînant une restriction temporaire de l'accès des clients aux données dans les systèmes du prestataire.",
+      "description": "",
+      "title": "Cyberangriff-Verdacht: Deutschlandticket-App weiter gestört - Dosya Haber",
+      "url": "https://dosyahaber.com/post/cyberangriff-verdacht-deutschlandticket-app-weiter-gestoert-17537384587797",
+      "added": "2026-12-01",
+      "infostealer": {
+        "update": "2026-12-01T09:30:09",
+        "employees": 0,
+        "users": 1,
+        "thirdparties": 0,
+        "employees_url": 0,
+        "users_url": 1,
+        "last_employee_compromised": null,
+        "last_user_compromised": null,
+        "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-26",
+      "victim": "Trail",
+      "domain": "getttrail.com",
+      "country": "NZ",
+      "summary": "Le système CRM de Trail, utilisé par plus de 1 300 conseillers en prêts hypothécaires, assurances et investissements, a été victime d'une cyberattaque. L'incident, survenu jeudi dernier, a forcé les conseillers à trouver des méthodes alternatives pour créer les formulaires de demande de prêt hypothécaire. Bien que l'activité suspect ait été détectée et que la plateforme ait été mise hors ligne par précaution, l'enquête de Trail n'a, à ce jour, révélé aucune preuve de prise de contrôle des comptes de conseillers, de clients ou du personnel.",
+      "description": "",
+      "title": "GoodReturns | NZ’s financial adviser news-item centre",
+      "url": "https://www.goodreturns.co.nz/article/trail-cyber-attack-puts-advisers-in-a-spin",
+      "added": "2026-12-01",
+      "infostealer": "",
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-26",
+      "victim": "inline",
+      "domain": "inline.app",
+      "country": "TW",
+      "summary": "La plateforme de réservation de restaurants inline a subi une cyberattaque externe. Les systèmes ont été attaqués de manière répétée à partir du 25 novembre 2026, et l'accès non autorisé aux données a été découvert le 26 novembre 2026. Les informations compromises incluent le nom, le numéro de téléphone, l'adresse e-mail et les historiques de réservation. Pour les réservations avec acompte, les quatre derniers chiffres des cartes de crédit sont également exposés. La plateforme a confirmé que les numéros de carte de crédit complets et les codes de sécurité sont gérés par le prestataire de paiement TapPay et ne sont pas stockés dans le système de l'entreprise. Inline a mis en place des mesures de réponse aux incidents, a bloqué les voies d'accès anormal et a renforcé ses défenses. Les clients affectés sont informés par e-mail ou SMS pour les avertir des risques de fraude.",
+      "description": "",
+      "title": "inline訂位系統爆資安事件！部分訂位資料遭存取 信用卡末4碼恐外洩",
+      "url": "https://news.tvbs.com.tw/life/4059116",
+      "added": "2026-12-01",
+      "infostealer": {
+        "update": "2026-12-01T08:30:09",
+        "employees": 0,
+        "users": 68,
+        "thirdparties": 0,
+        "employees_url": 0,
+        "users_url": 3,
+        "last_employee_compromised": null,
+        "last_user_compromised": null,
+        "infostealer_stats": {}
+      },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-26",
       "victim": "Théâtre français de Toronto (TfT)",
       "domain": "theatrefrancais.com",
       "country": "CA",
@@ -603,6 +809,19 @@
         "group": "medusa",
         "permalink": "https://www.ransomware.live/id/QXV0b3JpdMOgIGRpIFNpc3RlbWEgUG9ydHVhbGUgZGVsIE1hciBUaXJyZW5vIFNldHRlbnRyaW9uYWxlIEl0QG1lZHVzYQ"
       }
+    },
+    {
+      "date": "2026-11-25",
+      "victim": "TWS (fournisseur de système pour la ville d'Ostende)",
+      "domain": "twsbenelux.com",
+      "country": "BE",
+      "summary": "La ville d'Ostende a alerté ses habitants suite à une cyberattaque qui a touché TWS, le fournisseur du système utilisé dans le parc de recyclage de Zandvoorde. Il est possible que des données personnelles aient été compromises, bien que l'on ne sache pas si des informations concernant les résidents d'Ostende sont parmi les données volées. L'enquête est en cours pour déterminer l'étendue de la fuite. La ville insiste sur la nécessité d'être vigilant face au phishing et aux fraudes numériques. Il est précisé que les autres services municipaux ne sont pas connectés au système du parc de recyclage de Zandvoorde, et que le parc de recyclage de Vuurtorenwijk n'est pas affecté par cet incident.",
+      "description": "",
+      "title": "Cyberaanval op systeem recyclagepark Zandvoorde: Oostende onderzoekt mogelijk datalek",
+      "url": "https://www.westnieuws.be/en/cyberaanval-op-systeem-recyclagepark-zandvoorde-oostende-onderzoekt-mogelijk-datalek/",
+      "added": "2026-12-01",
+      "infostealer": "",
+      "ransomware": null
     },
     {
       "date": "2026-11-25",
@@ -1676,6 +1895,38 @@
       "url": "https://dysruptionhub.com/peninsula-energy-wyoming-cyber-incident/",
       "added": "2026-11-23",
       "infostealer": "",
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-19",
+      "victim": "IIJ",
+      "domain": "iij.ad.jp",
+      "country": "JP",
+      "summary": "IIJ a annoncé que son service MailSaaS destiné aux fournisseurs d'accès à Internet (ISP) et aux opérateurs de télévision par câble a été victime d'un accès non autorisé. Il est possible que les informations de connexion (adresses e-mail et mots de passe) de jusqu'à 309 342 utilisateurs, provenant d'un maximum de 13 entreprises, aient été compromises. L'incident a été détecté après que des utilisateurs ont signalé des activités suspectées le 19 novembre 2026, et le serveur concerné a été isolé le 26 novembre 2026. L'opérateur local Ehime CATV a également été affecté et a demandé à ses utilisateurs de changer leurs mots de passe. IIJ confirme que d'autres services, tels que IIJ Secure MX et IIJmio, n'ont pas été impactés par cette intrusion.",
+      "description": "",
+      "title": "IIJのメール基盤にサイバー攻撃、最大30万9,342件のメールアドレス・パスワードなどが情報漏洩の恐れ|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/iij-mailsaas-202611/",
+      "added": "2026-12-01",
+      "infostealer": {
+        "update": "2026-12-01T09:00:09",
+        "employees": 0,
+        "users": 29,
+        "thirdparties": 36,
+        "employees_url": 0,
+        "users_url": 8,
+        "last_employee_compromised": "1970-01-01T00:00:00+00:00",
+        "last_user_compromised": "2026-07-09T23:38:58+00:00",
+        "infostealer_stats": {
+          "StealC": 4,
+          "Generic Stealer": 3,
+          "Azorult": 1,
+          "RedLine": 2,
+          "Ficker": 1,
+          "Vidar": 1,
+          "Raccoon": 2,
+          "Lumma": 10
+        }
+      },
       "ransomware": null
     },
     {
@@ -2922,6 +3173,19 @@
           "Azorult": 403
         }
       },
+      "ransomware": null
+    },
+    {
+      "date": "2026-11-10",
+      "victim": "Sharpe Energy Solutions",
+      "domain": "sharpenergysolutions.com",
+      "country": "JP",
+      "summary": "Sharpe Energy Solutions a publié un deuxième rapport concernant un accès non autorisé à son service de gestion d'énergie domestique (HEMS) « COCORO ENERGY ». L'incident a été détecté le 10 novembre 2026, entraînant la suspension de toutes les fonctionnalités du service. La société prévoit une reprise progressive du service à partir du 14 décembre 2026. Bien que les systèmes de panneaux solaires et les batteries continuent de fonctionner, les fonctions de contrôle par IA basées sur le cloud sont arrêtées. Au moment de la publication du rapport, aucune fuite de données personnelles ni manipulation non autorisée des équipements n'a été confirmée.",
+      "description": "",
+      "title": "シャープ「COCORO ENERGY」にサイバー攻撃、HEMSの全機能停止が長期化|セキュリティニュースのセキュリティ対策Lab",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/sharp-cocoro-energy-cyberattack-hems-recovery-2026/",
+      "added": "2026-12-01",
+      "infostealer": "",
       "ransomware": null
     },
     {
@@ -6595,6 +6859,19 @@
         "group": "thegentlemen",
         "permalink": "https://www.ransomware.live/id/U3ZlZGFsYSBLb21tdW5AdGhlZ2VudGxlbWVu"
       }
+    },
+    {
+      "date": "2026-09-30",
+      "victim": "Sagawa Express",
+      "domain": "sagawa.co.jp",
+      "country": "JP",
+      "summary": "Le service de requête de colis de Sagawa Express a été victime d'un accès non autorisé le 21 juin 2026. L'entreprise a détecté l'intrusion le 30 septembre 2026. Les informations potentiellement compromises incluent des détails sur l'expéditeur et le destinataire (pour environ 100 jours), noms, adresses, numéros de téléphone. Plus de 53 millions d'enregistrements sont concernés.",
+      "description": "",
+      "title": "佐川急便「お荷物問い合わせサービス」不正アクセスにより情報流出の可能性、ウェブの荷物問い合わせなどを停止中",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2145343.html",
+      "added": "2026-12-01",
+      "infostealer": "",
+      "ransomware": null
     },
     {
       "date": "2026-09-30",

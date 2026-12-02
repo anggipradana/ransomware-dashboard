@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 218,
+  "count": 219,
   "groups": [
     {
       "group": "0apt",
@@ -761,6 +761,13 @@
         "email": 2,
         "pgp": 1,
         "ip": 1
+      }
+    },
+    {
+      "group": "kestra",
+      "ioc_types": {
+        "pgp": 1,
+        "tox": 1
       }
     },
     {

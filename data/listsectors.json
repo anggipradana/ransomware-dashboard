@@ -3,15 +3,15 @@
   "sectors": [
     {
       "sector": "Agriculture and Food Production",
-      "count": 1384
+      "count": 1386
     },
     {
       "sector": "Education",
-      "count": 1507
+      "count": 1508
     },
     {
       "sector": "Energy & Utilities",
-      "count": 1044
+      "count": 1045
     },
     {
       "sector": "Financial Services",
@@ -23,7 +23,7 @@
     },
     {
       "sector": "Healthcare",
-      "count": 3011
+      "count": 3020
     },
     {
       "sector": "Hospitality",
@@ -31,31 +31,31 @@
     },
     {
       "sector": "Manufacturing",
-      "count": 6027
+      "count": 6036
     },
     {
       "sector": "Not Found",
-      "count": 1792
+      "count": 1819
     },
     {
       "sector": "Other",
-      "count": 966
+      "count": 973
     },
     {
       "sector": "Professional Services",
-      "count": 6347
+      "count": 6352
     },
     {
       "sector": "Retail & E-Commerce",
-      "count": 2422
+      "count": 2424
     },
     {
       "sector": "Technology",
-      "count": 4322
+      "count": 4326
     },
     {
       "sector": "Transportation",
-      "count": 1567
+      "count": 1568
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 220,
+  "count": 222,
   "groups": [
     {
       "group": "0apt",
@@ -42,6 +42,14 @@
         "ip": 1,
         "md5": 320,
         "mutex": 2
+      }
+    },
+    {
+      "group": "alduin",
+      "ioc_types": {
+        "pgp": 1,
+        "email": 1,
+        "session": 1
       }
     },
     {
@@ -659,6 +667,14 @@
         "session": 1,
         "url": 5,
         "email": 3
+      }
+    },
+    {
+      "group": "h4x0r laab",
+      "ioc_types": {
+        "email": 1,
+        "tox": 1,
+        "telegram": 1
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 222,
+  "count": 223,
   "groups": [
     {
       "group": "0apt",
@@ -1388,6 +1388,14 @@
       "group": "the seven deadly sins",
       "ioc_types": {
         "ip": 1
+      }
+    },
+    {
+      "group": "thecabal",
+      "ioc_types": {
+        "telegram": 1,
+        "twitter": 1,
+        "tox": 1
       }
     },
     {

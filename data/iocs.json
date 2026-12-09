@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 223,
+  "count": 224,
   "groups": [
     {
       "group": "0apt",
@@ -89,6 +89,15 @@
       "group": "aurora",
       "ioc_types": {
         "md5": 1
+      }
+    },
+    {
+      "group": "azur",
+      "ioc_types": {
+        "pgp": 1,
+        "session": 1,
+        "email": 1,
+        "twitter": 1
       }
     },
     {
@@ -1395,7 +1404,8 @@
       "ioc_types": {
         "telegram": 1,
         "twitter": 1,
-        "tox": 1
+        "tox": 1,
+        "session": 2
       }
     },
     {

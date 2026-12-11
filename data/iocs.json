@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 225,
+  "count": 226,
   "groups": [
     {
       "group": "0apt",
@@ -844,6 +844,15 @@
     {
       "group": "l group",
       "ioc_types": {
+        "email": 1
+      }
+    },
+    {
+      "group": "lamashtu",
+      "ioc_types": {
+        "sha1": 8,
+        "tox": 1,
+        "ip": 8,
         "email": 1
       }
     },

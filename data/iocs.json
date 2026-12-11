@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 224,
+  "count": 225,
   "groups": [
     {
       "group": "0apt",
@@ -548,8 +548,9 @@
       "ioc_types": {
         "session": 5,
         "tox": 3,
-        "ip": 1,
-        "email": 2
+        "ip": 2,
+        "email": 2,
+        "sha256": 6
       }
     },
     {
@@ -1486,6 +1487,13 @@
       "group": "vect",
       "ioc_types": {
         "tox": 1
+      }
+    },
+    {
+      "group": "ven0m",
+      "ioc_types": {
+        "pgp": 1,
+        "email": 1
       }
     },
     {

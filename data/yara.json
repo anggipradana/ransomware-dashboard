@@ -1,5 +1,5 @@
 {
-  "count": 357,
+  "count": 358,
   "groups": [
     {
       "group": "0apt",
@@ -1355,6 +1355,10 @@
     },
     {
       "group": "vect",
+      "yara_count": 1
+    },
+    {
+      "group": "ven0m",
       "yara_count": 1
     },
     {

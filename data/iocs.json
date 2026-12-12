@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 226,
+  "count": 227,
   "groups": [
     {
       "group": "0apt",
@@ -1288,6 +1288,12 @@
       "ioc_types": {
         "tox": 1,
         "ip": 2
+      }
+    },
+    {
+      "group": "shard",
+      "ioc_types": {
+        "tox": 2
       }
     },
     {

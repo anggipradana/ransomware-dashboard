@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 227,
+  "count": 228,
   "groups": [
     {
       "group": "0apt",
@@ -662,6 +662,12 @@
       "ioc_types": {
         "email": 3,
         "tox": 1
+      }
+    },
+    {
+      "group": "gorgona",
+      "ioc_types": {
+        "simplex": 1
       }
     },
     {

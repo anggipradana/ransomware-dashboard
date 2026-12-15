@@ -757,7 +757,7 @@
     {
       "group": "incransom",
       "ioc_types": {
-        "sha256": 2,
+        "sha256": 3,
         "ip": 2
       }
     },
@@ -1014,7 +1014,7 @@
     {
       "group": "nightspire",
       "ioc_types": {
-        "sha256": 2,
+        "sha256": 3,
         "tox": 3,
         "email": 5,
         "telegram": 2,
@@ -1123,7 +1123,8 @@
       "group": "play",
       "ioc_types": {
         "email": 3,
-        "md5": 85
+        "md5": 85,
+        "sha256": 1
       }
     },
     {
@@ -1424,10 +1425,10 @@
     {
       "group": "thecabal",
       "ioc_types": {
-        "telegram": 1,
-        "twitter": 1,
-        "tox": 1,
-        "session": 2
+        "telegram": 2,
+        "twitter": 2,
+        "tox": 2,
+        "session": 3
       }
     },
     {
@@ -1513,8 +1514,9 @@
     {
       "group": "ven0m",
       "ioc_types": {
-        "pgp": 1,
-        "email": 1
+        "pgp": 2,
+        "email": 1,
+        "tox": 1
       }
     },
     {

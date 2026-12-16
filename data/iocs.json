@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 230,
+  "count": 231,
   "groups": [
     {
       "group": "0apt",
@@ -1415,6 +1415,12 @@
       "group": "teamxxx",
       "ioc_types": {
         "ip": 1
+      }
+    },
+    {
+      "group": "tempest",
+      "ioc_types": {
+        "email": 1
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 228,
+  "count": 230,
   "groups": [
     {
       "group": "0apt",
@@ -37,10 +37,10 @@
     {
       "group": "akira",
       "ioc_types": {
-        "sha256": 38,
+        "sha256": 119,
         "btc": 7,
         "ip": 1,
-        "md5": 320,
+        "md5": 504,
         "mutex": 2
       }
     },
@@ -558,8 +558,9 @@
       "ioc_types": {
         "session": 1,
         "tox": 1,
-        "email": 1,
-        "pgp": 1
+        "email": 2,
+        "pgp": 1,
+        "telegram": 1
       }
     },
     {
@@ -1079,6 +1080,13 @@
       }
     },
     {
+      "group": "osiris",
+      "ioc_types": {
+        "tox": 1,
+        "session": 1
+      }
+    },
+    {
       "group": "panzer",
       "ioc_types": {
         "tox": 1,
@@ -1257,6 +1265,14 @@
       "ioc_types": {
         "email": 2,
         "btc": 1
+      }
+    },
+    {
+      "group": "sanguis",
+      "ioc_types": {
+        "pgp": 1,
+        "email": 2,
+        "xmr": 4
       }
     },
     {

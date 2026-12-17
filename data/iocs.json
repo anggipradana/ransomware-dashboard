@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 231,
+  "count": 232,
   "groups": [
     {
       "group": "0apt",
@@ -1412,6 +1412,12 @@
       }
     },
     {
+      "group": "takeover",
+      "ioc_types": {
+        "session": 1
+      }
+    },
+    {
       "group": "teamxxx",
       "ioc_types": {
         "ip": 1
@@ -1597,8 +1603,9 @@
       "ioc_types": {
         "email": 2,
         "session": 2,
-        "ip": 3,
-        "url": 6
+        "ip": 4,
+        "url": 10,
+        "telegram": 1
       }
     },
     {

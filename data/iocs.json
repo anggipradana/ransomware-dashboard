@@ -546,10 +546,10 @@
     {
       "group": "emperador",
       "ioc_types": {
-        "session": 5,
+        "session": 6,
         "tox": 3,
         "ip": 2,
-        "email": 2,
+        "email": 3,
         "sha256": 6
       }
     },
@@ -1018,10 +1018,11 @@
         "sha256": 3,
         "tox": 3,
         "email": 5,
-        "telegram": 2,
+        "telegram": 3,
         "session": 1,
         "md5": 8,
-        "ip": 2
+        "ip": 2,
+        "xmr": 1
       }
     },
     {

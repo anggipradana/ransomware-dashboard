@@ -85,17 +85,17 @@
         "last_employee_compromised": "2026-11-19T23:32:48+00:00",
         "last_user_compromised": "2026-12-05T19:52:13+00:00",
         "infostealer_stats": {
-          "Vidar": 11,
-          "StealC": 12,
           "Atomic": 1,
-          "RedLine": 87,
-          "Azorult": 20,
-          "Acreed": 9,
           "CRYPTBOT": 2,
+          "StealC": 12,
+          "RedLine": 87,
+          "Acreed": 9,
           "Generic Stealer": 48,
-          "Lumma": 47,
           "UNKNOWN": 5,
-          "Raccoon": 27
+          "Lumma": 47,
+          "Raccoon": 27,
+          "Azorult": 20,
+          "Vidar": 11
         }
       },
       "ransomware": null
@@ -143,24 +143,24 @@
         "last_employee_compromised": "2026-12-14T00:00:00+00:00",
         "last_user_compromised": "2026-12-15T01:25:06+00:00",
         "infostealer_stats": {
-          "Raccoon": 3128,
-          "UNKNOWN": 344,
-          "Generic Stealer": 8583,
-          "CRYPTBOT": 70,
-          "DarkCrystal": 41,
-          "Lumma": 7052,
-          "RedLine": 10381,
-          "Azorult": 788,
-          "Mystic": 47,
-          "Acreed": 1162,
-          "Remus": 46,
-          "Taurus": 24,
-          "KPOT": 1,
           "Ficker": 4,
-          "Vidar": 1382,
-          "Predator": 8,
+          "KPOT": 1,
+          "Taurus": 24,
+          "Generic Stealer": 8583,
+          "Acreed": 1162,
+          "Azorult": 788,
+          "RedLine": 10381,
+          "Lumma": 7052,
+          "Remus": 46,
+          "Raccoon": 3128,
           "Atomic": 62,
-          "StealC": 1226
+          "StealC": 1226,
+          "UNKNOWN": 344,
+          "Predator": 8,
+          "Vidar": 1382,
+          "DarkCrystal": 41,
+          "CRYPTBOT": 70,
+          "Mystic": 47
         }
       },
       "ransomware": null
@@ -185,21 +185,21 @@
         "last_employee_compromised": "2026-10-06T13:32:38+00:00",
         "last_user_compromised": "2026-12-15T01:25:48+00:00",
         "infostealer_stats": {
-          "RedLine": 5240,
-          "Lumma": 1687,
-          "Generic Stealer": 1895,
           "Ficker": 34,
-          "UNKNOWN": 152,
-          "DarkCrystal": 9,
-          "Vidar": 491,
-          "Predator": 1,
-          "Raccoon": 1158,
-          "KPOT": 4,
           "CRYPTBOT": 23,
-          "Taurus": 9,
           "Mystic": 67,
+          "Raccoon": 1158,
+          "Vidar": 491,
           "Azorult": 251,
-          "StealC": 537
+          "KPOT": 4,
+          "Generic Stealer": 1895,
+          "Lumma": 1687,
+          "StealC": 537,
+          "DarkCrystal": 9,
+          "UNKNOWN": 152,
+          "RedLine": 5240,
+          "Predator": 1,
+          "Taurus": 9
         }
       },
       "ransomware": null
@@ -224,20 +224,20 @@
         "last_employee_compromised": "2026-08-17T00:00:00+00:00",
         "last_user_compromised": "2026-12-14T08:54:40+00:00",
         "infostealer_stats": {
-          "StealC": 60,
-          "Atomic": 1,
-          "Predator": 1,
           "Ficker": 1,
-          "Raccoon": 72,
-          "Lumma": 232,
           "Vidar": 38,
+          "Atomic": 1,
+          "Raccoon": 72,
+          "RedLine": 367,
+          "Azorult": 4,
+          "Predator": 1,
+          "Lumma": 232,
+          "StealC": 60,
           "CRYPTBOT": 2,
           "UNKNOWN": 9,
-          "Acreed": 1,
           "Mystic": 6,
-          "Generic Stealer": 196,
-          "RedLine": 367,
-          "Azorult": 4
+          "Acreed": 1,
+          "Generic Stealer": 196
         }
       },
       "ransomware": null
@@ -343,18 +343,18 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-14T00:00:00+00:00",
         "infostealer_stats": {
-          "UNKNOWN": 8,
+          "Generic Stealer": 101,
+          "StealC": 38,
+          "Acreed": 9,
           "Lumma": 70,
           "Remus": 6,
-          "Vidar": 22,
-          "Azorult": 20,
           "Atomic": 3,
-          "Generic Stealer": 101,
-          "Acreed": 9,
-          "CRYPTBOT": 1,
-          "StealC": 38,
+          "Azorult": 20,
+          "UNKNOWN": 8,
+          "RedLine": 95,
+          "Vidar": 22,
           "Raccoon": 31,
-          "RedLine": 95
+          "CRYPTBOT": 1
         }
       },
       "ransomware": null
@@ -379,15 +379,15 @@
         "last_employee_compromised": "2026-07-29T00:00:00+00:00",
         "last_user_compromised": "2026-09-01T17:39:32+00:00",
         "infostealer_stats": {
-          "Vidar": 2,
-          "Lumma": 7,
-          "Azorult": 1,
-          "Raccoon": 4,
-          "UNKNOWN": 1,
           "Generic Stealer": 18,
           "Remus": 1,
+          "Lumma": 7,
+          "RedLine": 29,
+          "Azorult": 1,
+          "UNKNOWN": 1,
           "StealC": 1,
-          "RedLine": 29
+          "Raccoon": 4,
+          "Vidar": 2
         }
       },
       "ransomware": null
@@ -412,20 +412,20 @@
         "last_employee_compromised": "2026-10-10T00:00:00+00:00",
         "last_user_compromised": "2026-12-14T00:00:00+00:00",
         "infostealer_stats": {
-          "Taurus": 2,
-          "Lumma": 211,
-          "RedLine": 274,
-          "Ficker": 1,
           "Acreed": 47,
           "StealC": 55,
-          "Azorult": 7,
+          "Ficker": 1,
           "Remus": 17,
-          "Generic Stealer": 359,
-          "Raccoon": 78,
           "Mystic": 1,
           "Vidar": 46,
+          "RedLine": 274,
+          "Generic Stealer": 359,
           "CRYPTBOT": 2,
-          "UNKNOWN": 9
+          "UNKNOWN": 9,
+          "Lumma": 211,
+          "Azorult": 7,
+          "Taurus": 2,
+          "Raccoon": 78
         }
       },
       "ransomware": null
@@ -450,12 +450,12 @@
         "last_employee_compromised": "2024-06-24T00:40:29+00:00",
         "last_user_compromised": "2026-07-23T00:00:00+00:00",
         "infostealer_stats": {
-          "Raccoon": 1,
-          "StealC": 3,
-          "Generic Stealer": 6,
-          "Azorult": 2,
           "Lumma": 7,
-          "RedLine": 25
+          "Generic Stealer": 6,
+          "StealC": 3,
+          "Azorult": 2,
+          "RedLine": 25,
+          "Raccoon": 1
         }
       },
       "ransomware": null
@@ -791,20 +791,20 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-10T01:31:27.296000+00:00",
         "infostealer_stats": {
-          "CRYPTBOT": 4,
-          "Acreed": 7,
-          "UNKNOWN": 32,
-          "Aura Stealer": 1,
           "Ficker": 2,
-          "Generic Stealer": 268,
           "Vidar": 63,
-          "Lumma": 304,
+          "Generic Stealer": 268,
+          "RedLine": 368,
+          "Mystic": 3,
+          "Taurus": 3,
           "StealC": 34,
           "Azorult": 86,
-          "RedLine": 368,
+          "UNKNOWN": 32,
           "Raccoon": 152,
-          "Taurus": 3,
-          "Mystic": 3
+          "Lumma": 304,
+          "Acreed": 7,
+          "CRYPTBOT": 4,
+          "Aura Stealer": 1
         }
       },
       "ransomware": null
@@ -829,21 +829,21 @@
         "last_employee_compromised": "2026-10-11T00:51:20+00:00",
         "last_user_compromised": "2026-12-14T16:30:50+00:00",
         "infostealer_stats": {
-          "CRYPTBOT": 10,
           "Atomic": 14,
-          "Acreed": 142,
-          "Lumma": 1748,
           "RedLine": 2556,
-          "Generic Stealer": 1742,
-          "Raccoon": 809,
-          "DarkCrystal": 25,
-          "Azorult": 343,
-          "UNKNOWN": 59,
+          "Lumma": 1748,
           "Vidar": 345,
-          "Mystic": 8,
+          "Acreed": 142,
           "Predator": 1,
+          "Mystic": 8,
+          "Azorult": 343,
+          "Raccoon": 809,
+          "CRYPTBOT": 10,
+          "Generic Stealer": 1742,
+          "DarkCrystal": 25,
           "StealC": 352,
-          "Taurus": 7
+          "Taurus": 7,
+          "UNKNOWN": 59
         }
       },
       "ransomware": null
@@ -891,19 +891,19 @@
         "last_employee_compromised": "2026-09-11T21:05:38+00:00",
         "last_user_compromised": "2026-12-14T00:00:00+00:00",
         "infostealer_stats": {
-          "Predator": 1,
-          "RedLine": 119,
-          "UNKNOWN": 8,
-          "StealC": 15,
           "Taurus": 1,
-          "Generic Stealer": 115,
-          "Raccoon": 43,
-          "Acreed": 16,
-          "Vidar": 11,
+          "UNKNOWN": 8,
           "CRYPTBOT": 2,
+          "Raccoon": 43,
+          "Vidar": 11,
           "Remus": 2,
+          "StealC": 15,
+          "Predator": 1,
+          "Azorult": 8,
           "Lumma": 78,
-          "Azorult": 8
+          "Generic Stealer": 115,
+          "Acreed": 16,
+          "RedLine": 119
         }
       },
       "ransomware": null
@@ -1218,14 +1218,14 @@
         "last_employee_compromised": "2026-08-28T07:55:00+00:00",
         "last_user_compromised": "2026-12-14T00:00:00+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 20,
-          "Raccoon": 5,
-          "StealC": 3,
-          "Azorult": 4,
           "RedLine": 38,
-          "Atomic": 1,
+          "Generic Stealer": 20,
+          "StealC": 3,
+          "Raccoon": 5,
+          "Lumma": 18,
           "Vidar": 2,
-          "Lumma": 18
+          "Azorult": 4,
+          "Atomic": 1
         }
       },
       "ransomware": null
@@ -1617,12 +1617,12 @@
         "last_user_compromised": "2026-12-14T00:00:00+00:00",
         "infostealer_stats": {
           "Raccoon": 4,
-          "StealC": 14,
-          "Acreed": 2,
-          "Vidar": 3,
-          "Lumma": 6,
           "RedLine": 27,
-          "Generic Stealer": 26
+          "StealC": 14,
+          "Generic Stealer": 26,
+          "Acreed": 2,
+          "Lumma": 6,
+          "Vidar": 3
         }
       },
       "ransomware": null
@@ -1962,8 +1962,8 @@
         "last_employee_compromised": "2021-02-27T21:25:06+00:00",
         "last_user_compromised": "2026-04-22T08:34:53+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 2,
-          "StealC": 1
+          "StealC": 1,
+          "Generic Stealer": 2
         }
       },
       "ransomware": null
@@ -2178,10 +2178,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-26T08:53:17+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 9,
           "Lumma": 7,
           "Azorult": 1,
-          "RedLine": 3
+          "RedLine": 3,
+          "Generic Stealer": 9
         }
       },
       "ransomware": null
@@ -3763,17 +3763,17 @@
         "last_employee_compromised": "2026-10-08T11:48:50+00:00",
         "last_user_compromised": "2026-11-14T20:15:24+00:00",
         "infostealer_stats": {
+          "CRYPTBOT": 2,
+          "Atomic": 2,
           "RedLine": 126,
           "UNKNOWN": 3,
-          "Acreed": 8,
-          "StealC": 16,
-          "Lumma": 105,
           "Raccoon": 22,
-          "Azorult": 2,
-          "Atomic": 2,
-          "CRYPTBOT": 2,
+          "Vidar": 15,
           "Generic Stealer": 113,
-          "Vidar": 15
+          "StealC": 16,
+          "Azorult": 2,
+          "Acreed": 8,
+          "Lumma": 105
         }
       },
       "ransomware": null
@@ -3911,24 +3911,24 @@
         "last_employee_compromised": "2026-08-11T09:29:54+00:00",
         "last_user_compromised": "2026-11-30T04:51:54+00:00",
         "infostealer_stats": {
-          "CRYPTBOT": 6,
-          "RedLine": 1753,
-          "DarkCrystal": 3,
-          "StealC": 287,
-          "Predator": 5,
-          "Remus": 102,
-          "Generic Stealer": 1604,
-          "Mystic": 6,
-          "Taurus": 2,
-          "Azorult": 44,
-          "Lumma": 1234,
-          "Aura Stealer": 4,
-          "Warden Stealer": 28,
           "Vidar": 187,
-          "Acreed": 244,
-          "UNKNOWN": 29,
+          "RedLine": 1753,
+          "Lumma": 1234,
+          "Taurus": 2,
           "Ficker": 4,
-          "Raccoon": 442
+          "Generic Stealer": 1604,
+          "CRYPTBOT": 6,
+          "Mystic": 6,
+          "Raccoon": 442,
+          "Warden Stealer": 28,
+          "UNKNOWN": 29,
+          "Acreed": 244,
+          "Predator": 5,
+          "StealC": 287,
+          "Remus": 102,
+          "Azorult": 44,
+          "Aura Stealer": 4,
+          "DarkCrystal": 3
         }
       },
       "ransomware": null
@@ -4225,22 +4225,22 @@
         "last_employee_compromised": "2026-11-26T00:00:00+00:00",
         "last_user_compromised": "2026-12-03T22:20:03+00:00",
         "infostealer_stats": {
-          "Azorult": 189,
-          "Ficker": 6,
-          "CRYPTBOT": 27,
-          "StealC": 436,
-          "Generic Stealer": 1802,
-          "Acreed": 19,
-          "Mystic": 15,
-          "Atomic": 39,
+          "UNKNOWN": 100,
           "Vidar": 334,
+          "Ficker": 6,
+          "Atomic": 39,
+          "Mystic": 15,
+          "RedLine": 3028,
+          "Acreed": 19,
+          "Predator": 1,
           "Raccoon": 920,
           "Lumma": 2649,
-          "RedLine": 3028,
-          "Taurus": 3,
-          "Predator": 1,
-          "UNKNOWN": 100,
-          "DarkCrystal": 11
+          "StealC": 436,
+          "Azorult": 189,
+          "DarkCrystal": 11,
+          "CRYPTBOT": 27,
+          "Generic Stealer": 1802,
+          "Taurus": 3
         }
       },
       "ransomware": null
@@ -4418,22 +4418,22 @@
         "last_employee_compromised": "2026-11-13T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T20:45:18+00:00",
         "infostealer_stats": {
-          "Mystic": 1,
-          "Generic Stealer": 1793,
-          "Acreed": 60,
+          "Lumma": 1119,
           "StealC": 78,
           "Ficker": 1,
-          "Vidar": 191,
-          "Azorult": 518,
-          "DarkCrystal": 6,
-          "Atomic": 21,
-          "RedLine": 1424,
           "Predator": 2,
+          "RedLine": 1424,
+          "DarkCrystal": 6,
           "Taurus": 3,
-          "CRYPTBOT": 7,
+          "UNKNOWN": 73,
           "Raccoon": 348,
-          "Lumma": 1119,
-          "UNKNOWN": 73
+          "CRYPTBOT": 7,
+          "Generic Stealer": 1793,
+          "Azorult": 518,
+          "Acreed": 60,
+          "Vidar": 191,
+          "Mystic": 1,
+          "Atomic": 21
         }
       },
       "ransomware": null
@@ -4992,21 +4992,21 @@
         "last_employee_compromised": "2025-03-22T17:46:00+00:00",
         "last_user_compromised": "2026-11-27T16:17:11+00:00",
         "infostealer_stats": {
-          "Acreed": 4,
-          "Lumma": 458,
           "Predator": 1,
+          "Acreed": 4,
           "Atomic": 1,
-          "Raccoon": 240,
-          "Azorult": 110,
-          "Ficker": 2,
           "Taurus": 3,
+          "Generic Stealer": 463,
           "UNKNOWN": 41,
-          "StealC": 90,
-          "Mystic": 1,
-          "CRYPTBOT": 4,
           "RedLine": 625,
+          "Lumma": 458,
+          "CRYPTBOT": 4,
           "Vidar": 77,
-          "Generic Stealer": 463
+          "Ficker": 2,
+          "Raccoon": 240,
+          "Mystic": 1,
+          "StealC": 90,
+          "Azorult": 110
         }
       },
       "ransomware": null
@@ -5098,15 +5098,15 @@
         "last_employee_compromised": "2025-10-08T10:19:00+00:00",
         "last_user_compromised": "2026-11-13T00:00:00+00:00",
         "infostealer_stats": {
+          "Lumma": 22,
+          "StealC": 4,
+          "Generic Stealer": 31,
           "Azorult": 1,
           "Vidar": 3,
-          "Generic Stealer": 31,
-          "StealC": 4,
-          "Lumma": 22,
           "Remus": 4,
+          "RedLine": 22,
           "Raccoon": 1,
-          "Acreed": 5,
-          "RedLine": 22
+          "Acreed": 5
         }
       },
       "ransomware": null
@@ -5563,15 +5563,15 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-09T03:11:46+00:00",
         "infostealer_stats": {
+          "Lumma": 97,
+          "Azorult": 40,
           "Generic Stealer": 91,
           "StealC": 7,
-          "Azorult": 40,
-          "Vidar": 8,
-          "RedLine": 105,
-          "Lumma": 97,
           "Acreed": 2,
+          "Vidar": 8,
+          "Raccoon": 33,
           "UNKNOWN": 2,
-          "Raccoon": 33
+          "RedLine": 105
         }
       },
       "ransomware": null
@@ -5795,15 +5795,15 @@
         "last_employee_compromised": "2026-07-24T00:00:00+00:00",
         "last_user_compromised": "2026-11-24T15:46:32+00:00",
         "infostealer_stats": {
-          "Vidar": 7,
           "CRYPTBOT": 1,
           "Raccoon": 4,
-          "Lumma": 35,
-          "Generic Stealer": 26,
           "RedLine": 27,
-          "StealC": 1,
           "UNKNOWN": 4,
-          "Azorult": 11
+          "Vidar": 7,
+          "Azorult": 11,
+          "StealC": 1,
+          "Generic Stealer": 26,
+          "Lumma": 35
         }
       },
       "ransomware": null
@@ -6223,9 +6223,9 @@
         "last_employee_compromised": "2025-06-15T13:58:14+00:00",
         "last_user_compromised": "2023-10-06T09:47:52+00:00",
         "infostealer_stats": {
-          "Lumma": 6,
           "Generic Stealer": 1,
-          "Raccoon": 1
+          "Raccoon": 1,
+          "Lumma": 6
         }
       },
       "ransomware": null
@@ -6282,22 +6282,22 @@
         "last_employee_compromised": "2026-12-01T20:42:40+00:00",
         "last_user_compromised": "2026-12-04T19:47:58+00:00",
         "infostealer_stats": {
-          "Taurus": 53,
-          "Mystic": 21,
-          "UNKNOWN": 708,
-          "Ficker": 1,
-          "Raccoon": 3592,
-          "KPOT": 1,
-          "StealC": 972,
-          "CRYPTBOT": 52,
-          "Acreed": 187,
-          "DarkCrystal": 68,
           "Lumma": 10742,
-          "Generic Stealer": 11624,
           "Vidar": 1672,
-          "Predator": 2,
+          "Raccoon": 3592,
           "Atomic": 115,
+          "StealC": 972,
+          "Acreed": 187,
           "RedLine": 17475,
+          "Predator": 2,
+          "DarkCrystal": 68,
+          "Generic Stealer": 11624,
+          "UNKNOWN": 708,
+          "Taurus": 53,
+          "CRYPTBOT": 52,
+          "Mystic": 21,
+          "Ficker": 1,
+          "KPOT": 1,
           "Azorult": 2715
         }
       },
@@ -6866,8 +6866,8 @@
         "last_employee_compromised": "2021-02-27T21:25:06+00:00",
         "last_user_compromised": "2026-04-22T08:34:53+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 2,
-          "StealC": 1
+          "StealC": 1,
+          "Generic Stealer": 2
         }
       },
       "ransomware": null
@@ -7032,12 +7032,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-13T19:59:10+00:00",
         "infostealer_stats": {
+          "StealC": 4,
           "Lumma": 16,
-          "Atomic": 1,
-          "Raccoon": 3,
           "RedLine": 6,
           "Generic Stealer": 8,
-          "StealC": 4
+          "Atomic": 1,
+          "Raccoon": 3
         }
       },
       "ransomware": null
@@ -7661,14 +7661,14 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-07-09T23:38:58+00:00",
         "infostealer_stats": {
-          "RedLine": 2,
-          "Lumma": 10,
-          "Raccoon": 2,
-          "Vidar": 1,
-          "Ficker": 1,
-          "Azorult": 1,
           "Generic Stealer": 3,
-          "StealC": 4
+          "StealC": 4,
+          "Azorult": 1,
+          "Vidar": 1,
+          "Raccoon": 2,
+          "Ficker": 1,
+          "Lumma": 10,
+          "RedLine": 2
         }
       },
       "ransomware": null
@@ -7983,8 +7983,8 @@
         "last_employee_compromised": "2021-06-23T00:00:00+00:00",
         "last_user_compromised": "2026-11-25T00:00:00+00:00",
         "infostealer_stats": {
-          "racoon": 2,
           "Vidar": 2,
+          "racoon": 2,
           "UNKNOWN": 4,
           "RedLine": 20,
           "Raccoon": 3
@@ -8158,24 +8158,24 @@
         "last_employee_compromised": "2026-11-09T17:41:48+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "Raccoon": 2203,
+          "StealC": 345,
+          "Azorult": 2192,
+          "Atomic": 46,
+          "Generic Stealer": 6310,
           "Predator": 7,
           "Aura Stealer": 1,
-          "DarkCrystal": 15,
+          "RedLine": 5343,
           "Taurus": 11,
-          "Atomic": 46,
-          "Acreed": 896,
-          "StealC": 345,
           "Mystic": 20,
-          "Vidar": 723,
-          "Azorult": 2192,
-          "Lumma": 4849,
           "CRYPTBOT": 40,
-          "UNKNOWN": 248,
-          "Remus": 100,
+          "Raccoon": 2203,
+          "Vidar": 723,
           "Ficker": 1,
-          "Generic Stealer": 6310,
-          "RedLine": 5343
+          "DarkCrystal": 15,
+          "Remus": 100,
+          "Acreed": 896,
+          "Lumma": 4849,
+          "UNKNOWN": 248
         }
       },
       "ransomware": null
@@ -8946,16 +8946,16 @@
         "last_employee_compromised": "2026-11-28T18:45:39+00:00",
         "last_user_compromised": "2026-11-19T23:32:02+00:00",
         "infostealer_stats": {
-          "Lumma": 9,
-          "UNKNOWN": 29,
-          "CRYPTBOT": 5,
-          "Raccoon": 131,
           "Taurus": 1,
-          "Vidar": 69,
-          "racoon": 28,
-          "Ficker": 1,
+          "RedLine": 356,
+          "Raccoon": 131,
+          "CRYPTBOT": 5,
           "Azorult": 50,
-          "RedLine": 356
+          "racoon": 28,
+          "Vidar": 69,
+          "Ficker": 1,
+          "Lumma": 9,
+          "UNKNOWN": 29
         }
       },
       "ransomware": null
@@ -8980,13 +8980,13 @@
         "last_employee_compromised": "2024-09-17T10:50:29+00:00",
         "last_user_compromised": "2026-11-19T23:32:48+00:00",
         "infostealer_stats": {
+          "Raccoon": 2,
+          "StealC": 1,
           "Vidar": 4,
+          "Generic Stealer": 13,
           "RedLine": 10,
           "Acreed": 2,
-          "StealC": 1,
-          "Lumma": 10,
-          "Generic Stealer": 13,
-          "Raccoon": 2
+          "Lumma": 10
         }
       },
       "ransomware": null
@@ -9047,20 +9047,20 @@
         "last_employee_compromised": "2026-10-17T11:54:38+00:00",
         "last_user_compromised": "2026-11-25T16:38:46+00:00",
         "infostealer_stats": {
-          "Azorult": 16,
+          "StealC": 43,
           "UNKNOWN": 7,
           "Aura Stealer": 1,
           "Vidar": 38,
           "Acreed": 17,
           "CRYPTBOT": 2,
-          "StealC": 43,
-          "RedLine": 292,
-          "Raccoon": 95,
           "Lumma": 161,
           "Atomic": 3,
           "Ficker": 2,
           "Predator": 1,
-          "Generic Stealer": 261
+          "Generic Stealer": 261,
+          "RedLine": 292,
+          "Azorult": 16,
+          "Raccoon": 95
         }
       },
       "ransomware": null
@@ -9715,11 +9715,11 @@
         "last_employee_compromised": "2022-10-02T00:00:00+00:00",
         "last_user_compromised": "2026-11-28T09:31:44+00:00",
         "infostealer_stats": {
+          "StealC": 3,
           "Raccoon": 2,
-          "Lumma": 3,
-          "Generic Stealer": 2,
           "RedLine": 1,
-          "StealC": 3
+          "Lumma": 3,
+          "Generic Stealer": 2
         }
       },
       "ransomware": null
@@ -10246,16 +10246,16 @@
         "last_user_compromised": "2026-11-01T17:53:52+00:00",
         "infostealer_stats": {
           "Mystic": 1,
-          "RedLine": 53,
-          "StealC": 10,
-          "Vidar": 8,
-          "Generic Stealer": 48,
-          "UNKNOWN": 2,
           "Raccoon": 19,
+          "UNKNOWN": 2,
+          "RedLine": 53,
+          "Warden Stealer": 1,
           "DarkCrystal": 6,
-          "Acreed": 10,
           "Lumma": 39,
-          "Warden Stealer": 1
+          "Vidar": 8,
+          "StealC": 10,
+          "Acreed": 10,
+          "Generic Stealer": 48
         }
       },
       "ransomware": null
@@ -10592,21 +10592,21 @@
         "last_employee_compromised": "2026-11-28T14:18:58+00:00",
         "last_user_compromised": "2026-11-24T15:41:48+00:00",
         "infostealer_stats": {
+          "Raccoon": 260,
+          "Atomic": 1,
+          "CRYPTBOT": 8,
+          "Vidar": 81,
+          "Acreed": 4,
+          "StealC": 79,
+          "Ficker": 4,
+          "Taurus": 1,
+          "DarkCrystal": 1,
           "Lumma": 578,
-          "Generic Stealer": 334,
           "UNKNOWN": 9,
           "Azorult": 11,
-          "Ficker": 4,
-          "Acreed": 4,
           "RedLine": 385,
-          "Raccoon": 260,
           "Predator": 7,
-          "CRYPTBOT": 8,
-          "DarkCrystal": 1,
-          "Vidar": 81,
-          "Taurus": 1,
-          "Atomic": 1,
-          "StealC": 79
+          "Generic Stealer": 334
         }
       },
       "ransomware": null
@@ -10693,16 +10693,16 @@
         "last_employee_compromised": "2026-06-12T15:53:46+00:00",
         "last_user_compromised": "2026-11-13T00:00:00+00:00",
         "infostealer_stats": {
-          "Acreed": 1,
-          "Taurus": 1,
-          "Mystic": 2,
-          "Raccoon": 10,
           "UNKNOWN": 5,
-          "Azorult": 8,
           "Generic Stealer": 24,
-          "Vidar": 2,
-          "RedLine": 50,
+          "Azorult": 8,
+          "Mystic": 2,
           "Lumma": 23,
+          "Raccoon": 10,
+          "Acreed": 1,
+          "Vidar": 2,
+          "Taurus": 1,
+          "RedLine": 50,
           "StealC": 5
         }
       },
@@ -11026,21 +11026,21 @@
         "last_employee_compromised": "2026-11-23T00:00:00+00:00",
         "last_user_compromised": "2026-11-30T04:16:08+00:00",
         "infostealer_stats": {
-          "Azorult": 57,
-          "Generic Stealer": 664,
-          "Mystic": 4,
-          "Taurus": 2,
-          "CRYPTBOT": 3,
-          "Vidar": 79,
           "RedLine": 559,
-          "Raccoon": 156,
-          "Lumma": 524,
-          "Atomic": 3,
-          "StealC": 64,
           "Acreed": 45,
           "Remus": 7,
+          "UNKNOWN": 18,
+          "Taurus": 2,
+          "Vidar": 79,
+          "StealC": 64,
+          "Generic Stealer": 664,
+          "CRYPTBOT": 3,
+          "Mystic": 4,
+          "Lumma": 524,
+          "Atomic": 3,
+          "Azorult": 57,
           "Predator": 1,
-          "UNKNOWN": 18
+          "Raccoon": 156
         }
       },
       "ransomware": null
@@ -11287,21 +11287,21 @@
         "last_employee_compromised": "2026-09-25T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "UNKNOWN": 172,
-          "Atomic": 43,
-          "Azorult": 893,
-          "Mystic": 8,
-          "CRYPTBOT": 7,
-          "Vidar": 387,
           "RedLine": 2794,
-          "Raccoon": 687,
+          "DarkCrystal": 10,
+          "Taurus": 2,
+          "UNKNOWN": 172,
           "Predator": 2,
+          "Azorult": 893,
+          "Vidar": 387,
+          "Atomic": 43,
+          "Raccoon": 687,
           "Acreed": 102,
           "Generic Stealer": 3447,
-          "Taurus": 2,
-          "Lumma": 2431,
           "StealC": 209,
-          "DarkCrystal": 10
+          "Lumma": 2431,
+          "Mystic": 8,
+          "CRYPTBOT": 7
         }
       },
       "ransomware": null
@@ -11510,13 +11510,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-25T00:00:00+00:00",
         "infostealer_stats": {
-          "StealC": 3,
           "Acreed": 1,
-          "Lumma": 10,
-          "Raccoon": 3,
-          "Vidar": 2,
+          "RedLine": 12,
           "Generic Stealer": 10,
-          "RedLine": 12
+          "Lumma": 10,
+          "Vidar": 2,
+          "StealC": 3,
+          "Raccoon": 3
         }
       },
       "ransomware": null
@@ -11666,11 +11666,11 @@
         "last_employee_compromised": "2022-09-25T14:30:10+00:00",
         "last_user_compromised": "2024-06-06T08:27:08+00:00",
         "infostealer_stats": {
+          "StealC": 1,
           "RedLine": 13,
           "Lumma": 1,
           "Raccoon": 3,
-          "Generic Stealer": 1,
-          "StealC": 1
+          "Generic Stealer": 1
         }
       },
       "ransomware": null
@@ -11839,21 +11839,21 @@
         "last_employee_compromised": "2026-12-07T18:29:58+00:00",
         "last_user_compromised": "2026-12-14T15:25:18+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 630,
-          "Azorult": 63,
-          "Lumma": 416,
-          "Ficker": 1,
-          "UNKNOWN": 35,
           "Acreed": 89,
-          "Raccoon": 204,
-          "RedLine": 538,
-          "Predator": 8,
-          "StealC": 108,
-          "Remus": 7,
-          "Mystic": 2,
-          "Vidar": 87,
-          "Atomic": 7,
+          "Ficker": 1,
+          "Azorult": 63,
           "Taurus": 2,
+          "Generic Stealer": 630,
+          "Atomic": 7,
+          "Mystic": 2,
+          "Remus": 7,
+          "RedLine": 538,
+          "Vidar": 87,
+          "Lumma": 416,
+          "StealC": 108,
+          "Predator": 8,
+          "Raccoon": 204,
+          "UNKNOWN": 35,
           "CRYPTBOT": 7
         }
       },
@@ -13327,12 +13327,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T20:42:10+00:00",
         "infostealer_stats": {
-          "Azorult": 1,
-          "UNKNOWN": 1,
           "StealC": 1,
-          "Lumma": 4,
+          "UNKNOWN": 1,
+          "Azorult": 1,
           "RedLine": 7,
-          "Generic Stealer": 6
+          "Generic Stealer": 6,
+          "Lumma": 4
         }
       },
       "ransomware": {
@@ -13487,10 +13487,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-15T00:00:00+00:00",
         "infostealer_stats": {
-          "StealC": 1,
           "Acreed": 4,
+          "Generic Stealer": 31,
           "Lumma": 9,
-          "Generic Stealer": 31
+          "StealC": 1
         }
       },
       "ransomware": {
@@ -13829,18 +13829,18 @@
         "last_employee_compromised": "2026-08-25T00:00:00+00:00",
         "last_user_compromised": "2026-11-26T00:00:00+00:00",
         "infostealer_stats": {
-          "Lumma": 141,
-          "Vidar": 13,
-          "RedLine": 164,
           "Raccoon": 59,
+          "RedLine": 164,
           "Predator": 1,
           "Generic Stealer": 98,
-          "CRYPTBOT": 2,
-          "Atomic": 1,
           "UNKNOWN": 7,
-          "Acreed": 2,
           "StealC": 31,
-          "Azorult": 8
+          "CRYPTBOT": 2,
+          "Acreed": 2,
+          "Atomic": 1,
+          "Lumma": 141,
+          "Azorult": 8,
+          "Vidar": 13
         }
       },
       "ransomware": {
@@ -14115,24 +14115,24 @@
         "last_employee_compromised": "2026-11-25T01:34:38+00:00",
         "last_user_compromised": "2026-11-30T04:50:26+00:00",
         "infostealer_stats": {
-          "Mystic": 9,
-          "Acreed": 116,
-          "Ficker": 5,
-          "Generic Stealer": 1806,
-          "RedLine": 3426,
-          "Predator": 8,
-          "Taurus": 5,
+          "Vidar": 352,
           "Azorult": 159,
+          "RedLine": 3426,
+          "Generic Stealer": 1806,
           "DarkCrystal": 17,
-          "Atomic": 3,
-          "Raccoon": 1158,
-          "CRYPTBOT": 18,
-          "StealC": 354,
-          "Lumma": 2163,
           "Aura Stealer": 2,
           "KPOT": 1,
-          "Vidar": 352,
-          "UNKNOWN": 106
+          "Ficker": 5,
+          "Raccoon": 1158,
+          "Atomic": 3,
+          "UNKNOWN": 106,
+          "Mystic": 9,
+          "Taurus": 5,
+          "Lumma": 2163,
+          "StealC": 354,
+          "Acreed": 116,
+          "Predator": 8,
+          "CRYPTBOT": 18
         }
       },
       "ransomware": null
@@ -14157,14 +14157,14 @@
         "last_employee_compromised": "2025-03-23T04:28:00+00:00",
         "last_user_compromised": "2026-07-26T00:00:00+00:00",
         "infostealer_stats": {
-          "Acreed": 1,
-          "Raccoon": 2,
-          "UNKNOWN": 1,
+          "Azorult": 1,
           "Lumma": 10,
-          "StealC": 5,
-          "Generic Stealer": 6,
           "RedLine": 4,
-          "Azorult": 1
+          "UNKNOWN": 1,
+          "Acreed": 1,
+          "Generic Stealer": 6,
+          "StealC": 5,
+          "Raccoon": 2
         }
       },
       "ransomware": null
@@ -14449,25 +14449,25 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-05T01:34:36+00:00",
         "infostealer_stats": {
-          "Predator": 1,
-          "StealC": 1114,
-          "Mystic": 26,
-          "UNKNOWN": 122,
-          "Warden Stealer": 219,
-          "Ficker": 9,
-          "CRYPTBOT": 23,
+          "Azorult": 106,
+          "Aura Stealer": 2,
+          "Lumma": 3963,
           "Generic Stealer": 7537,
-          "Vidar": 719,
           "DarkCrystal": 30,
           "RedLine": 4796,
-          "Lumma": 3963,
-          "Atomic": 84,
-          "Remus": 368,
-          "Aura Stealer": 2,
+          "StealC": 1114,
+          "CRYPTBOT": 23,
           "Acreed": 483,
+          "UNKNOWN": 122,
+          "Atomic": 84,
+          "Mystic": 26,
+          "Vidar": 719,
           "Taurus": 4,
-          "Raccoon": 1007,
-          "Azorult": 106
+          "Warden Stealer": 219,
+          "Remus": 368,
+          "Predator": 1,
+          "Ficker": 9,
+          "Raccoon": 1007
         }
       },
       "ransomware": {
@@ -14999,14 +14999,14 @@
         "last_employee_compromised": "2026-10-06T13:57:32+00:00",
         "last_user_compromised": "2026-09-05T15:52:17+00:00",
         "infostealer_stats": {
-          "Raccoon": 6,
-          "RedLine": 81,
-          "Azorult": 16,
-          "UNKNOWN": 3,
-          "Taurus": 1,
+          "Generic Stealer": 32,
           "Vidar": 2,
+          "Azorult": 16,
+          "Raccoon": 6,
           "Lumma": 20,
-          "Generic Stealer": 32
+          "UNKNOWN": 3,
+          "RedLine": 81,
+          "Taurus": 1
         }
       },
       "ransomware": {
@@ -16071,18 +16071,18 @@
         "last_employee_compromised": "2021-05-26T01:16:18+00:00",
         "last_user_compromised": "2026-11-29T16:50:30+00:00",
         "infostealer_stats": {
-          "Vidar": 40,
-          "Ficker": 1,
-          "RedLine": 445,
-          "Raccoon": 113,
-          "Azorult": 30,
-          "Atomic": 10,
-          "Acreed": 2,
-          "Lumma": 412,
-          "Generic Stealer": 288,
           "Mystic": 1,
+          "Generic Stealer": 288,
           "UNKNOWN": 12,
-          "StealC": 103
+          "StealC": 103,
+          "RedLine": 445,
+          "Atomic": 10,
+          "Azorult": 30,
+          "Vidar": 40,
+          "Lumma": 412,
+          "Raccoon": 113,
+          "Acreed": 2,
+          "Ficker": 1
         }
       },
       "ransomware": null
@@ -16254,21 +16254,21 @@
         "last_employee_compromised": "2026-11-14T21:28:06+00:00",
         "last_user_compromised": "2026-12-01T20:41:56+00:00",
         "infostealer_stats": {
-          "RedLine": 19252,
-          "StealC": 1364,
-          "Mystic": 63,
-          "Atomic": 89,
-          "Generic Stealer": 8569,
-          "DarkCrystal": 20,
-          "Taurus": 74,
           "Azorult": 695,
-          "Ficker": 4,
-          "Acreed": 110,
-          "CRYPTBOT": 95,
-          "Lumma": 9945,
-          "Vidar": 2334,
           "UNKNOWN": 956,
-          "Raccoon": 6430
+          "Vidar": 2334,
+          "Lumma": 9945,
+          "Raccoon": 6430,
+          "CRYPTBOT": 95,
+          "RedLine": 19252,
+          "Generic Stealer": 8569,
+          "Atomic": 89,
+          "StealC": 1364,
+          "Acreed": 110,
+          "Taurus": 74,
+          "DarkCrystal": 20,
+          "Ficker": 4,
+          "Mystic": 63
         }
       },
       "ransomware": {
@@ -16680,13 +16680,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T20:34:30+00:00",
         "infostealer_stats": {
-          "RedLine": 11,
-          "Azorult": 2,
-          "Raccoon": 3,
           "Lumma": 6,
-          "Acreed": 4,
+          "Raccoon": 3,
           "UNKNOWN": 1,
-          "Generic Stealer": 14
+          "RedLine": 11,
+          "Generic Stealer": 14,
+          "Azorult": 2,
+          "Acreed": 4
         }
       },
       "ransomware": {
@@ -17093,22 +17093,22 @@
         "last_employee_compromised": "2026-11-20T00:00:00+00:00",
         "last_user_compromised": "2026-11-30T04:34:18+00:00",
         "infostealer_stats": {
+          "Atomic": 12,
+          "Vidar": 50,
+          "Predator": 5,
+          "Raccoon": 188,
+          "Generic Stealer": 481,
+          "CRYPTBOT": 10,
+          "Mystic": 1,
+          "DarkCrystal": 6,
+          "Azorult": 87,
+          "Lumma": 474,
+          "Taurus": 2,
+          "Ficker": 1,
           "Acreed": 6,
           "RedLine": 443,
-          "Taurus": 2,
-          "Vidar": 50,
-          "DarkCrystal": 6,
-          "Generic Stealer": 481,
-          "Atomic": 12,
           "StealC": 52,
-          "Mystic": 1,
-          "Raccoon": 188,
-          "Ficker": 1,
-          "CRYPTBOT": 10,
-          "Azorult": 87,
-          "UNKNOWN": 30,
-          "Lumma": 474,
-          "Predator": 5
+          "UNKNOWN": 30
         }
       },
       "ransomware": null
@@ -17767,9 +17767,9 @@
         "last_user_compromised": "2026-08-26T21:16:24+00:00",
         "infostealer_stats": {
           "RedLine": 5,
-          "Lumma": 8,
+          "Azorult": 2,
           "Generic Stealer": 2,
-          "Azorult": 2
+          "Lumma": 8
         }
       },
       "ransomware": null
@@ -18168,10 +18168,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-19T00:04:14+00:00",
         "infostealer_stats": {
-          "Azorult": 1,
           "Raccoon": 1,
           "RedLine": 5,
-          "Redline": 1
+          "Redline": 1,
+          "Azorult": 1
         }
       },
       "ransomware": null
@@ -18789,17 +18789,17 @@
         "last_employee_compromised": "2026-11-23T14:58:11.054000+00:00",
         "last_user_compromised": "2026-11-25T16:36:58+00:00",
         "infostealer_stats": {
-          "Taurus": 1,
-          "Predator": 2,
-          "CRYPTBOT": 5,
-          "Acreed": 10,
-          "StealC": 95,
-          "Lumma": 393,
-          "Raccoon": 219,
-          "Vidar": 55,
-          "UNKNOWN": 25,
           "Generic Stealer": 403,
           "RedLine": 547,
+          "Lumma": 393,
+          "Taurus": 1,
+          "UNKNOWN": 25,
+          "Predator": 2,
+          "CRYPTBOT": 5,
+          "Vidar": 55,
+          "Acreed": 10,
+          "StealC": 95,
+          "Raccoon": 219,
           "Azorult": 78,
           "Atomic": 1,
           "Mystic": 4
@@ -18847,10 +18847,10 @@
         "last_user_compromised": "2026-11-29T14:38:52+00:00",
         "infostealer_stats": {
           "RedLine": 10,
-          "Raccoon": 1,
+          "Vidar": 1,
           "Lumma": 6,
-          "Generic Stealer": 17,
-          "Vidar": 1
+          "Raccoon": 1,
+          "Generic Stealer": 17
         }
       },
       "ransomware": null
@@ -18914,10 +18914,10 @@
         "last_employee_compromised": "2026-06-05T00:00:00+00:00",
         "last_user_compromised": "2026-12-08T13:14:04+00:00",
         "infostealer_stats": {
+          "StealC": 2,
           "Lumma": 21,
           "Generic Stealer": 18,
-          "Acreed": 1,
-          "StealC": 2
+          "Acreed": 1
         }
       },
       "ransomware": null
@@ -19177,17 +19177,17 @@
         "last_employee_compromised": "2026-09-25T00:00:00+00:00",
         "last_user_compromised": "2026-11-27T00:00:00+00:00",
         "infostealer_stats": {
-          "Acreed": 11,
-          "UNKNOWN": 12,
-          "DarkCrystal": 1,
-          "RedLine": 297,
-          "Raccoon": 89,
-          "Lumma": 326,
-          "Azorult": 28,
           "Vidar": 49,
-          "Generic Stealer": 276,
+          "UNKNOWN": 12,
+          "StealC": 30,
+          "DarkCrystal": 1,
           "Atomic": 1,
-          "StealC": 30
+          "Acreed": 11,
+          "Generic Stealer": 276,
+          "Lumma": 326,
+          "Raccoon": 89,
+          "RedLine": 297,
+          "Azorult": 28
         }
       },
       "ransomware": null
@@ -20204,18 +20204,18 @@
         "last_employee_compromised": "2025-10-19T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T20:40:34+00:00",
         "infostealer_stats": {
-          "Azorult": 113,
-          "CRYPTBOT": 2,
-          "Atomic": 1,
           "UNKNOWN": 33,
+          "StealC": 36,
+          "CRYPTBOT": 2,
           "Lumma": 423,
           "RedLine": 439,
-          "DarkCrystal": 9,
+          "Atomic": 1,
+          "Azorult": 113,
+          "Acreed": 8,
+          "Vidar": 63,
           "Raccoon": 203,
           "Generic Stealer": 363,
-          "StealC": 36,
-          "Vidar": 63,
-          "Acreed": 8
+          "DarkCrystal": 9
         }
       },
       "ransomware": null
@@ -21185,21 +21185,21 @@
         "last_employee_compromised": "2026-11-14T21:28:06+00:00",
         "last_user_compromised": "2026-12-01T20:41:56+00:00",
         "infostealer_stats": {
-          "RedLine": 19252,
-          "StealC": 1364,
-          "Mystic": 63,
-          "Atomic": 89,
-          "Generic Stealer": 8569,
-          "DarkCrystal": 20,
-          "Taurus": 74,
           "Azorult": 695,
-          "Ficker": 4,
-          "Acreed": 110,
-          "CRYPTBOT": 95,
-          "Lumma": 9945,
-          "Vidar": 2334,
           "UNKNOWN": 956,
-          "Raccoon": 6430
+          "Vidar": 2334,
+          "Lumma": 9945,
+          "Raccoon": 6430,
+          "CRYPTBOT": 95,
+          "RedLine": 19252,
+          "Generic Stealer": 8569,
+          "Atomic": 89,
+          "StealC": 1364,
+          "Acreed": 110,
+          "Taurus": 74,
+          "DarkCrystal": 20,
+          "Ficker": 4,
+          "Mystic": 63
         }
       },
       "ransomware": {
@@ -21597,11 +21597,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-02-10T15:11:10+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 8,
-          "Azorult": 6,
           "RedLine": 1,
           "Lumma": 4,
-          "Raccoon": 2
+          "Raccoon": 2,
+          "Azorult": 6,
+          "Generic Stealer": 8
         }
       },
       "ransomware": {
@@ -21705,18 +21705,18 @@
         "last_employee_compromised": "2022-11-13T21:49:29+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "Raccoon": 30,
-          "CRYPTBOT": 1,
-          "Acreed": 5,
           "Mystic": 1,
-          "Generic Stealer": 143,
+          "Raccoon": 30,
           "StealC": 33,
-          "Vidar": 21,
-          "RedLine": 119,
+          "Generic Stealer": 143,
           "Lumma": 167,
-          "Azorult": 3,
+          "CRYPTBOT": 1,
+          "RedLine": 119,
+          "Acreed": 5,
+          "Vidar": 21,
+          "UNKNOWN": 4,
           "Atomic": 3,
-          "UNKNOWN": 4
+          "Azorult": 3
         }
       },
       "ransomware": null
@@ -22646,12 +22646,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-03T11:50:54+00:00",
         "infostealer_stats": {
-          "Lumma": 5,
-          "StealC": 1,
-          "RedLine": 18,
           "Generic Stealer": 2,
+          "Lumma": 5,
           "Raccoon": 3,
-          "Vidar": 1
+          "Vidar": 1,
+          "RedLine": 18,
+          "StealC": 1
         }
       },
       "ransomware": null
@@ -22676,8 +22676,8 @@
         "last_employee_compromised": "2026-05-01T22:51:03.679000+00:00",
         "last_user_compromised": "2026-11-23T19:09:19+00:00",
         "infostealer_stats": {
-          "RedLine": 16,
           "Raccoon": 8,
+          "RedLine": 16,
           "Vidar": 3,
           "UNKNOWN": 2
         }
@@ -22834,13 +22834,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-24T11:43:37+00:00",
         "infostealer_stats": {
+          "Raccoon": 2,
+          "RedLine": 15,
+          "StealC": 3,
           "Vidar": 3,
           "Lumma": 8,
-          "Generic Stealer": 16,
-          "StealC": 3,
-          "RedLine": 15,
-          "Raccoon": 2,
           "UNKNOWN": 1,
+          "Generic Stealer": 16,
           "Acreed": 1
         }
       },
@@ -23243,20 +23243,20 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T22:52:16+00:00",
         "infostealer_stats": {
-          "Lumma": 1247,
-          "Acreed": 22,
-          "Azorult": 1418,
-          "Raccoon": 497,
-          "Atomic": 23,
-          "RedLine": 2283,
-          "StealC": 88,
-          "Mystic": 2,
-          "DarkCrystal": 2,
           "Taurus": 6,
-          "Vidar": 251,
-          "CRYPTBOT": 15,
+          "Atomic": 23,
+          "DarkCrystal": 2,
           "Generic Stealer": 2683,
-          "UNKNOWN": 195
+          "StealC": 88,
+          "UNKNOWN": 195,
+          "Lumma": 1247,
+          "Mystic": 2,
+          "Azorult": 1418,
+          "Acreed": 22,
+          "Raccoon": 497,
+          "RedLine": 2283,
+          "CRYPTBOT": 15,
+          "Vidar": 251
         }
       },
       "ransomware": null
@@ -23366,16 +23366,16 @@
         "last_employee_compromised": "2026-04-28T07:03:14.864000+00:00",
         "last_user_compromised": "2026-11-20T13:25:18+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 27,
-          "RedLine": 1,
+          "Vidar": 2,
+          "StealC": 4,
           "Atomic": 1,
+          "Generic Stealer": 27,
+          "Lumma": 14,
+          "RedLine": 1,
           "Raccoon": 5,
           "Warden Stealer": 1,
           "Acreed": 12,
-          "StealC": 4,
-          "Remus": 1,
-          "Vidar": 2,
-          "Lumma": 14
+          "Remus": 1
         }
       },
       "ransomware": null
@@ -24414,11 +24414,11 @@
         "last_user_compromised": "2026-10-06T14:03:20+00:00",
         "infostealer_stats": {
           "RedLine": 9,
-          "StealC": 3,
-          "UNKNOWN": 1,
-          "Raccoon": 1,
           "Lumma": 3,
-          "Generic Stealer": 3
+          "Generic Stealer": 3,
+          "Raccoon": 1,
+          "UNKNOWN": 1,
+          "StealC": 3
         }
       },
       "ransomware": null
@@ -25267,10 +25267,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-07-23T07:23:22+00:00",
         "infostealer_stats": {
-          "Raccoon": 1,
-          "Lumma": 4,
-          "Azorult": 1,
           "RedLine": 4,
+          "Azorult": 1,
+          "Lumma": 4,
+          "Raccoon": 1,
           "Generic Stealer": 7
         }
       },
@@ -25804,20 +25804,20 @@
         "last_employee_compromised": "2026-11-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-30T04:48:46+00:00",
         "infostealer_stats": {
-          "Vidar": 55,
-          "CRYPTBOT": 2,
-          "Remus": 9,
-          "StealC": 32,
-          "UNKNOWN": 20,
-          "Lumma": 336,
-          "RedLine": 498,
-          "Atomic": 6,
-          "Acreed": 89,
           "Raccoon": 83,
+          "StealC": 32,
+          "Remus": 9,
+          "CRYPTBOT": 2,
           "Azorult": 63,
-          "Taurus": 2,
+          "Acreed": 89,
+          "Vidar": 55,
+          "Generic Stealer": 659,
+          "Atomic": 6,
+          "RedLine": 498,
           "Mystic": 2,
-          "Generic Stealer": 659
+          "Taurus": 2,
+          "Lumma": 336,
+          "UNKNOWN": 20
         }
       },
       "ransomware": {
@@ -26332,23 +26332,23 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-02T00:00:00+00:00",
         "infostealer_stats": {
-          "StealC": 466,
+          "Lumma": 3349,
+          "RedLine": 3800,
+          "Raccoon": 1291,
           "UNKNOWN": 133,
+          "Azorult": 195,
           "Predator": 8,
           "CRYPTBOT": 7,
-          "Taurus": 11,
-          "RedLine": 3800,
-          "Vidar": 498,
-          "Raccoon": 1291,
-          "Azorult": 195,
           "Atomic": 21,
           "Aura Stealer": 2,
           "KPOT": 1,
+          "Ficker": 5,
+          "Taurus": 11,
+          "Vidar": 498,
           "Mystic": 26,
           "Remus": 150,
-          "Ficker": 5,
           "Acreed": 286,
-          "Lumma": 3349,
+          "StealC": 466,
           "Generic Stealer": 3654
         }
       },
@@ -26903,9 +26903,9 @@
           "Vidar": 1,
           "RedLine": 10,
           "Raccoon": 5,
-          "Lumma": 10,
+          "Generic Stealer": 11,
           "Predator": 1,
-          "Generic Stealer": 11
+          "Lumma": 10
         }
       },
       "ransomware": null
@@ -26985,10 +26985,10 @@
         "last_employee_compromised": "2025-12-04T21:17:49+00:00",
         "last_user_compromised": "1970-01-01T00:00:00+00:00",
         "infostealer_stats": {
-          "RedLine": 1,
           "Raccoon": 3,
-          "Generic Stealer": 2,
-          "Vidar": 1
+          "Vidar": 1,
+          "RedLine": 1,
+          "Generic Stealer": 2
         }
       },
       "ransomware": {
@@ -28183,10 +28183,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-19T23:32:48+00:00",
         "infostealer_stats": {
+          "Azorult": 1,
+          "Generic Stealer": 7,
           "CRYPTBOT": 1,
           "Lumma": 6,
-          "Generic Stealer": 7,
-          "Azorult": 1,
           "RedLine": 1,
           "Vidar": 2
         }
@@ -28336,14 +28336,14 @@
         "last_user_compromised": "2026-11-11T18:10:04+00:00",
         "infostealer_stats": {
           "RedLine": 63,
-          "Vidar": 7,
-          "StealC": 7,
-          "Generic Stealer": 45,
-          "Acreed": 1,
-          "Lumma": 41,
           "Azorult": 16,
           "UNKNOWN": 2,
-          "Raccoon": 15
+          "Raccoon": 15,
+          "Lumma": 41,
+          "Acreed": 1,
+          "Generic Stealer": 45,
+          "StealC": 7,
+          "Vidar": 7
         }
       },
       "ransomware": null
@@ -28840,17 +28840,17 @@
         "last_employee_compromised": "2026-11-09T11:38:54+00:00",
         "last_user_compromised": "2026-11-13T15:21:48+00:00",
         "infostealer_stats": {
-          "Lumma": 36,
-          "Acreed": 8,
-          "UNKNOWN": 9,
-          "CRYPTBOT": 1,
-          "Vidar": 6,
-          "Remus": 3,
-          "StealC": 8,
           "Raccoon": 18,
-          "Azorult": 7,
+          "Acreed": 8,
           "RedLine": 46,
-          "Generic Stealer": 55
+          "Generic Stealer": 55,
+          "Azorult": 7,
+          "StealC": 8,
+          "Remus": 3,
+          "Vidar": 6,
+          "CRYPTBOT": 1,
+          "Lumma": 36,
+          "UNKNOWN": 9
         }
       },
       "ransomware": {
@@ -31552,11 +31552,11 @@
         "last_employee_compromised": "2024-05-14T14:00:44+00:00",
         "last_user_compromised": "2026-11-13T00:00:00+00:00",
         "infostealer_stats": {
-          "Raccoon": 2,
           "Lumma": 5,
-          "Generic Stealer": 1,
+          "StealC": 1,
           "RedLine": 9,
-          "StealC": 1
+          "Generic Stealer": 1,
+          "Raccoon": 2
         }
       },
       "ransomware": null
@@ -31717,11 +31717,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-07-19T14:40:46+00:00",
         "infostealer_stats": {
-          "StealC": 1,
-          "Vidar": 1,
+          "Lumma": 4,
           "Azorult": 1,
+          "Vidar": 1,
           "Generic Stealer": 16,
-          "Lumma": 4
+          "StealC": 1
         }
       },
       "ransomware": null
@@ -32215,10 +32215,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-08-12T00:00:00+00:00",
         "infostealer_stats": {
-          "StealC": 4,
-          "RedLine": 4,
           "Generic Stealer": 2,
-          "Lumma": 9
+          "Lumma": 9,
+          "RedLine": 4,
+          "StealC": 4
         }
       },
       "ransomware": null
@@ -32259,13 +32259,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-16T00:00:00+00:00",
         "infostealer_stats": {
-          "Lumma": 5,
           "Raccoon": 3,
-          "RedLine": 5,
-          "Vidar": 2,
           "Generic Stealer": 5,
           "Azorult": 2,
-          "UNKNOWN": 1
+          "UNKNOWN": 1,
+          "Lumma": 5,
+          "Vidar": 2,
+          "RedLine": 5
         }
       },
       "ransomware": null
@@ -32583,12 +32583,12 @@
         "last_employee_compromised": "2026-09-23T00:00:00+00:00",
         "last_user_compromised": "2026-02-20T22:42:30+00:00",
         "infostealer_stats": {
-          "Azorult": 2,
-          "RedLine": 2,
           "UNKNOWN": 1,
-          "StealC": 2,
+          "Generic Stealer": 3,
           "Lumma": 1,
-          "Generic Stealer": 3
+          "StealC": 2,
+          "RedLine": 2,
+          "Azorult": 2
         }
       },
       "ransomware": null
@@ -32626,8 +32626,8 @@
         "last_employee_compromised": "2024-04-02T02:56:42+00:00",
         "last_user_compromised": "2024-08-29T15:52:43+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 3,
-          "Lumma": 3
+          "Lumma": 3,
+          "Generic Stealer": 3
         }
       },
       "ransomware": null
@@ -32939,12 +32939,12 @@
         "last_employee_compromised": "2025-09-26T01:30:00+00:00",
         "last_user_compromised": "2026-11-25T03:19:54+00:00",
         "infostealer_stats": {
-          "Azorult": 2,
+          "Generic Stealer": 12,
           "RedLine": 19,
+          "Vidar": 2,
           "StealC": 3,
           "Lumma": 7,
-          "Vidar": 2,
-          "Generic Stealer": 12,
+          "Azorult": 2,
           "Raccoon": 7
         }
       },
@@ -33074,11 +33074,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-21T06:31:18+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 5,
           "Lumma": 13,
-          "StealC": 3,
+          "Generic Stealer": 5,
+          "RedLine": 4,
           "Raccoon": 2,
-          "RedLine": 4
+          "StealC": 3
         }
       },
       "ransomware": null
@@ -33116,14 +33116,14 @@
         "last_employee_compromised": "2026-01-28T11:23:11+00:00",
         "last_user_compromised": "2026-11-11T00:54:00+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 15,
-          "Lumma": 14,
-          "Raccoon": 4,
-          "Azorult": 1,
-          "Vidar": 1,
-          "UNKNOWN": 1,
+          "StealC": 1,
           "RedLine": 18,
-          "StealC": 1
+          "UNKNOWN": 1,
+          "Azorult": 1,
+          "Lumma": 14,
+          "Generic Stealer": 15,
+          "Raccoon": 4,
+          "Vidar": 1
         }
       },
       "ransomware": null
@@ -33690,17 +33690,17 @@
         "last_employee_compromised": "2026-11-10T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
+          "RedLine": 255,
+          "UNKNOWN": 1,
+          "Vidar": 23,
           "KPOT": 1,
           "DarkCrystal": 1,
-          "RedLine": 255,
-          "StealC": 31,
-          "Generic Stealer": 95,
           "Azorult": 4,
-          "Lumma": 93,
-          "Mystic": 4,
-          "Vidar": 23,
+          "Generic Stealer": 95,
+          "StealC": 31,
           "Raccoon": 24,
-          "UNKNOWN": 1
+          "Mystic": 4,
+          "Lumma": 93
         }
       },
       "ransomware": null
@@ -34280,9 +34280,9 @@
         "last_employee_compromised": "2025-04-16T17:50:41+00:00",
         "last_user_compromised": "2026-07-02T13:55:34+00:00",
         "infostealer_stats": {
-          "RedLine": 6,
-          "Azorult": 4,
           "Generic Stealer": 9,
+          "Azorult": 4,
+          "RedLine": 6,
           "Lumma": 2
         }
       },
@@ -34375,11 +34375,11 @@
         "last_employee_compromised": "2025-08-12T20:37:39+00:00",
         "last_user_compromised": "2026-11-24T23:16:16+00:00",
         "infostealer_stats": {
-          "Azorult": 1,
           "RedLine": 4,
+          "Azorult": 1,
+          "Generic Stealer": 8,
           "Vidar": 2,
-          "Lumma": 6,
-          "Generic Stealer": 8
+          "Lumma": 6
         }
       },
       "ransomware": null
@@ -34754,15 +34754,15 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-14T12:24:46+00:00",
         "infostealer_stats": {
-          "Acreed": 1,
           "RedLine": 12,
+          "UNKNOWN": 1,
+          "Raccoon": 1,
           "Atomic": 1,
           "Lumma": 5,
-          "UNKNOWN": 1,
           "StealC": 1,
-          "Generic Stealer": 12,
+          "Acreed": 1,
           "Vidar": 1,
-          "Raccoon": 1
+          "Generic Stealer": 12
         }
       },
       "ransomware": null
@@ -34787,11 +34787,11 @@
         "last_employee_compromised": "2024-08-30T18:26:39+00:00",
         "last_user_compromised": "1970-01-01T00:00:00+00:00",
         "infostealer_stats": {
-          "CRYPTBOT": 1,
-          "Raccoon": 1,
           "RedLine": 1,
+          "Raccoon": 1,
+          "Lumma": 1,
           "Generic Stealer": 1,
-          "Lumma": 1
+          "CRYPTBOT": 1
         }
       },
       "ransomware": null
@@ -35213,11 +35213,11 @@
         "last_employee_compromised": "2025-11-01T17:47:33.184000+00:00",
         "last_user_compromised": "2025-02-24T05:45:52+00:00",
         "infostealer_stats": {
-          "StealC": 1,
-          "Generic Stealer": 2,
-          "RedLine": 4,
           "Raccoon": 1,
-          "Lumma": 3
+          "Lumma": 3,
+          "Generic Stealer": 2,
+          "StealC": 1,
+          "RedLine": 4
         }
       },
       "ransomware": null
@@ -35284,12 +35284,12 @@
         "last_employee_compromised": "2026-08-07T10:08:54+00:00",
         "last_user_compromised": "2026-09-13T00:00:00+00:00",
         "infostealer_stats": {
-          "Raccoon": 3,
+          "Lumma": 6,
           "Generic Stealer": 18,
           "Azorult": 5,
           "Vidar": 1,
-          "Lumma": 6,
-          "RedLine": 13
+          "RedLine": 13,
+          "Raccoon": 3
         }
       },
       "ransomware": null
@@ -35649,8 +35649,8 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-17T10:32:02+00:00",
         "infostealer_stats": {
-          "Lumma": 5,
           "Generic Stealer": 1,
+          "Lumma": 5,
           "Raccoon": 6,
           "RedLine": 14
         }
@@ -35922,11 +35922,11 @@
         "last_employee_compromised": "2025-11-01T17:47:33.184000+00:00",
         "last_user_compromised": "2025-02-24T05:45:52+00:00",
         "infostealer_stats": {
-          "StealC": 1,
-          "Generic Stealer": 2,
-          "RedLine": 4,
           "Raccoon": 1,
-          "Lumma": 3
+          "Lumma": 3,
+          "Generic Stealer": 2,
+          "StealC": 1,
+          "RedLine": 4
         }
       },
       "ransomware": null
@@ -36321,8 +36321,8 @@
         "infostealer_stats": {
           "RedLine": 9,
           "Raccoon": 3,
-          "Lumma": 3,
           "Generic Stealer": 4,
+          "Lumma": 3,
           "Azorult": 1
         }
       },
@@ -36645,10 +36645,10 @@
         "last_employee_compromised": "2025-04-24T20:57:55+00:00",
         "last_user_compromised": "2026-08-01T14:04:52+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 1,
+          "Vidar": 1,
           "RedLine": 7,
           "Azorult": 1,
-          "Vidar": 1,
+          "Generic Stealer": 1,
           "Lumma": 1
         }
       },
@@ -36964,13 +36964,13 @@
         "last_employee_compromised": "2026-05-30T00:34:50+00:00",
         "last_user_compromised": "2026-11-12T17:06:04+00:00",
         "infostealer_stats": {
-          "Vidar": 1,
-          "Raccoon": 2,
-          "Lumma": 13,
-          "RedLine": 18,
-          "Atomic": 1,
+          "StealC": 4,
           "Generic Stealer": 12,
-          "StealC": 4
+          "RedLine": 18,
+          "Lumma": 13,
+          "Vidar": 1,
+          "Atomic": 1,
+          "Raccoon": 2
         }
       },
       "ransomware": null
@@ -37089,11 +37089,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-17T11:51:50+00:00",
         "infostealer_stats": {
-          "Raccoon": 2,
-          "UNKNOWN": 1,
-          "Lumma": 5,
           "RedLine": 3,
-          "Generic Stealer": 4
+          "Generic Stealer": 4,
+          "Lumma": 5,
+          "Raccoon": 2,
+          "UNKNOWN": 1
         }
       },
       "ransomware": null
@@ -37387,14 +37387,14 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-08-13T21:10:07.204000+00:00",
         "infostealer_stats": {
-          "Lumma": 15,
           "Vidar": 1,
-          "Generic Stealer": 8,
-          "Raccoon": 17,
           "Azorult": 1,
-          "RedLine": 11,
+          "StealC": 1,
           "UNKNOWN": 5,
-          "StealC": 1
+          "Raccoon": 17,
+          "Generic Stealer": 8,
+          "RedLine": 11,
+          "Lumma": 15
         }
       },
       "ransomware": null
@@ -37609,10 +37609,10 @@
         "infostealer_stats": {
           "Vidar": 4,
           "StealC": 4,
-          "Generic Stealer": 10,
-          "Lumma": 2,
           "Raccoon": 2,
-          "RedLine": 16
+          "Lumma": 2,
+          "RedLine": 16,
+          "Generic Stealer": 10
         }
       },
       "ransomware": null
@@ -38637,16 +38637,16 @@
         "last_employee_compromised": "2026-04-22T23:44:37.928000+00:00",
         "last_user_compromised": "2026-11-23T00:00:00+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 77,
-          "UNKNOWN": 2,
-          "StealC": 6,
-          "Raccoon": 20,
-          "Lumma": 66,
           "Vidar": 11,
-          "Acreed": 2,
+          "Azorult": 8,
+          "Lumma": 66,
           "Atomic": 1,
+          "StealC": 6,
+          "Generic Stealer": 77,
+          "Acreed": 2,
+          "Raccoon": 20,
           "RedLine": 69,
-          "Azorult": 8
+          "UNKNOWN": 2
         }
       },
       "ransomware": null
@@ -38756,8 +38756,8 @@
         "last_employee_compromised": "2023-04-29T00:00:00+00:00",
         "last_user_compromised": "2024-12-01T03:37:08+00:00",
         "infostealer_stats": {
-          "Lumma": 1,
-          "Raccoon": 2
+          "Raccoon": 2,
+          "Lumma": 1
         }
       },
       "ransomware": null
@@ -39158,13 +39158,13 @@
         "last_employee_compromised": "2026-05-24T00:00:00+00:00",
         "last_user_compromised": "2026-10-19T16:15:26+00:00",
         "infostealer_stats": {
-          "CRYPTBOT": 2,
-          "Generic Stealer": 4,
-          "Vidar": 1,
-          "Raccoon": 4,
+          "Lumma": 5,
           "RedLine": 4,
+          "Vidar": 1,
+          "CRYPTBOT": 2,
           "StealC": 1,
-          "Lumma": 5
+          "Generic Stealer": 4,
+          "Raccoon": 4
         }
       },
       "ransomware": null
@@ -39616,13 +39616,13 @@
         "last_employee_compromised": "2024-03-24T22:38:53+00:00",
         "last_user_compromised": "2026-10-11T13:43:52+00:00",
         "infostealer_stats": {
-          "RedLine": 15,
+          "Raccoon": 13,
+          "Generic Stealer": 8,
+          "Azorult": 1,
           "StealC": 7,
           "Lumma": 9,
-          "Generic Stealer": 8,
-          "Raccoon": 13,
           "Vidar": 7,
-          "Azorult": 1
+          "RedLine": 15
         }
       },
       "ransomware": null
@@ -39673,11 +39673,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-25T00:00:00+00:00",
         "infostealer_stats": {
-          "Raccoon": 2,
-          "Lumma": 4,
-          "Generic Stealer": 6,
           "Vidar": 1,
           "Azorult": 7,
+          "Generic Stealer": 6,
+          "Raccoon": 2,
+          "Lumma": 4,
           "RedLine": 6
         }
       },
@@ -40697,10 +40697,10 @@
         "last_employee_compromised": "2026-07-25T18:30:28.547000+00:00",
         "last_user_compromised": "2026-08-16T21:18:39.076000+00:00",
         "infostealer_stats": {
-          "RedLine": 28,
+          "Lumma": 5,
           "Generic Stealer": 4,
           "Azorult": 4,
-          "Lumma": 5
+          "RedLine": 28
         }
       },
       "ransomware": null
@@ -40781,9 +40781,9 @@
         "last_employee_compromised": "2024-07-07T00:00:00+00:00",
         "last_user_compromised": "2024-05-29T15:34:33+00:00",
         "infostealer_stats": {
-          "RedLine": 3,
           "Generic Stealer": 1,
-          "StealC": 4
+          "StealC": 4,
+          "RedLine": 3
         }
       },
       "ransomware": {
@@ -40997,22 +40997,22 @@
         "last_employee_compromised": "2026-09-20T15:22:14+00:00",
         "last_user_compromised": "2026-12-01T20:43:42+00:00",
         "infostealer_stats": {
-          "UNKNOWN": 57,
-          "Generic Stealer": 1417,
-          "Aura Stealer": 1,
-          "Raccoon": 239,
-          "Remus": 24,
-          "Atomic": 4,
-          "StealC": 53,
-          "Azorult": 365,
-          "Taurus": 1,
-          "Lumma": 741,
-          "RedLine": 1158,
           "Mystic": 1,
-          "CRYPTBOT": 6,
-          "Vidar": 179,
           "Acreed": 189,
-          "DarkCrystal": 5
+          "StealC": 53,
+          "Taurus": 1,
+          "Remus": 24,
+          "Azorult": 365,
+          "Lumma": 741,
+          "Raccoon": 239,
+          "Generic Stealer": 1417,
+          "RedLine": 1158,
+          "CRYPTBOT": 6,
+          "Aura Stealer": 1,
+          "DarkCrystal": 5,
+          "Atomic": 4,
+          "Vidar": 179,
+          "UNKNOWN": 57
         }
       },
       "ransomware": null
@@ -41114,14 +41114,14 @@
         "last_employee_compromised": "2023-09-14T00:00:00+00:00",
         "last_user_compromised": "2026-10-21T20:50:09+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 3,
-          "Acreed": 1,
-          "Azorult": 4,
           "Lumma": 17,
+          "Acreed": 1,
           "StealC": 5,
+          "Generic Stealer": 3,
           "Raccoon": 8,
-          "Vidar": 2,
-          "RedLine": 13
+          "Azorult": 4,
+          "RedLine": 13,
+          "Vidar": 2
         }
       },
       "ransomware": null
@@ -41224,12 +41224,12 @@
         "last_user_compromised": "2026-11-01T00:46:51.188000+00:00",
         "infostealer_stats": {
           "UNKNOWN": 1,
-          "Mystic": 1,
-          "RedLine": 22,
-          "Raccoon": 5,
           "Generic Stealer": 4,
+          "StealC": 2,
+          "Raccoon": 5,
+          "Mystic": 1,
           "Lumma": 4,
-          "StealC": 2
+          "RedLine": 22
         }
       },
       "ransomware": null
@@ -41682,8 +41682,8 @@
         "last_employee_compromised": "2026-06-09T16:14:20+00:00",
         "last_user_compromised": "2024-07-03T11:36:41.551000+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 1,
-          "Azorult": 2
+          "Azorult": 2,
+          "Generic Stealer": 1
         }
       },
       "ransomware": null
@@ -41987,11 +41987,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-12T14:24:34+00:00",
         "infostealer_stats": {
-          "Lumma": 3,
-          "Azorult": 10,
           "Generic Stealer": 10,
-          "RedLine": 12,
-          "Vidar": 1
+          "Azorult": 10,
+          "Lumma": 3,
+          "Vidar": 1,
+          "RedLine": 12
         }
       },
       "ransomware": null
@@ -42444,9 +42444,9 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-15T20:28:30.808000+00:00",
         "infostealer_stats": {
-          "Lumma": 2,
           "Vidar": 1,
           "Generic Stealer": 4,
+          "Lumma": 2,
           "RedLine": 9
         }
       },
@@ -42603,12 +42603,12 @@
         "last_employee_compromised": "2022-04-26T00:00:00+00:00",
         "last_user_compromised": "2026-07-12T00:00:00+00:00",
         "infostealer_stats": {
+          "Generic Stealer": 8,
+          "Azorult": 8,
           "RedLine": 9,
-          "Lumma": 18,
           "Vidar": 4,
           "Raccoon": 4,
-          "Generic Stealer": 8,
-          "Azorult": 8
+          "Lumma": 18
         }
       },
       "ransomware": null
@@ -42824,11 +42824,11 @@
         "last_employee_compromised": "2020-09-12T21:55:59+00:00",
         "last_user_compromised": "2026-11-11T00:54:00+00:00",
         "infostealer_stats": {
-          "RedLine": 3,
           "Azorult": 1,
+          "Generic Stealer": 2,
           "Raccoon": 4,
-          "Lumma": 2,
-          "Generic Stealer": 2
+          "RedLine": 3,
+          "Lumma": 2
         }
       },
       "ransomware": null
@@ -43226,13 +43226,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-29T01:44:42+00:00",
         "infostealer_stats": {
+          "Azorult": 4,
           "Raccoon": 2,
           "Lumma": 7,
-          "Generic Stealer": 5,
           "RedLine": 10,
-          "Vidar": 2,
-          "Azorult": 4,
-          "UNKNOWN": 1
+          "UNKNOWN": 1,
+          "Generic Stealer": 5,
+          "Vidar": 2
         }
       },
       "ransomware": null
@@ -43528,18 +43528,18 @@
         "last_employee_compromised": "2021-05-26T01:16:18+00:00",
         "last_user_compromised": "2026-11-29T16:50:30+00:00",
         "infostealer_stats": {
-          "Vidar": 40,
-          "Ficker": 1,
-          "RedLine": 445,
-          "Raccoon": 113,
-          "Azorult": 30,
-          "Atomic": 10,
-          "Acreed": 2,
-          "Lumma": 412,
-          "Generic Stealer": 288,
           "Mystic": 1,
+          "Generic Stealer": 288,
           "UNKNOWN": 12,
-          "StealC": 103
+          "StealC": 103,
+          "RedLine": 445,
+          "Atomic": 10,
+          "Azorult": 30,
+          "Vidar": 40,
+          "Lumma": 412,
+          "Raccoon": 113,
+          "Acreed": 2,
+          "Ficker": 1
         }
       },
       "ransomware": null
@@ -43874,12 +43874,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-06T14:25:56+00:00",
         "infostealer_stats": {
-          "Azorult": 7,
-          "Vidar": 1,
-          "RedLine": 8,
           "Raccoon": 1,
+          "Generic Stealer": 5,
+          "RedLine": 8,
           "UNKNOWN": 1,
-          "Generic Stealer": 5
+          "Vidar": 1,
+          "Azorult": 7
         }
       },
       "ransomware": null
@@ -44202,17 +44202,17 @@
         "last_employee_compromised": "2026-11-01T17:52:34+00:00",
         "last_user_compromised": "2026-11-23T00:00:00+00:00",
         "infostealer_stats": {
-          "DarkCrystal": 2,
           "Lumma": 137,
-          "Vidar": 18,
-          "Raccoon": 59,
-          "UNKNOWN": 6,
-          "Mystic": 2,
-          "Azorult": 2,
           "Acreed": 2,
-          "Generic Stealer": 165,
+          "Azorult": 2,
+          "Mystic": 2,
+          "DarkCrystal": 2,
+          "Raccoon": 59,
+          "Vidar": 18,
+          "UNKNOWN": 6,
+          "RedLine": 338,
           "StealC": 47,
-          "RedLine": 338
+          "Generic Stealer": 165
         }
       },
       "ransomware": null
@@ -44712,13 +44712,13 @@
         "last_user_compromised": "2026-10-30T00:00:00+00:00",
         "infostealer_stats": {
           "UNKNOWN": 2,
-          "RedLine": 31,
+          "Lumma": 16,
           "Raccoon": 8,
-          "Vidar": 4,
-          "Azorult": 1,
+          "RedLine": 31,
           "Generic Stealer": 35,
           "StealC": 11,
-          "Lumma": 16
+          "Azorult": 1,
+          "Vidar": 4
         }
       },
       "ransomware": null
@@ -44931,10 +44931,10 @@
         "last_employee_compromised": "2026-09-29T13:17:32+00:00",
         "last_user_compromised": "2026-11-30T04:16:38+00:00",
         "infostealer_stats": {
-          "Acreed": 12,
           "Raccoon": 117,
-          "Mystic": 1,
           "StealC": 47,
+          "Mystic": 1,
+          "Acreed": 12,
           "Lumma": 359,
           "RedLine": 318,
           "Azorult": 50,
@@ -44969,11 +44969,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-08-10T13:12:04.263000+00:00",
         "infostealer_stats": {
-          "Lumma": 11,
           "StealC": 1,
+          "RedLine": 2,
           "Raccoon": 3,
           "Generic Stealer": 1,
-          "RedLine": 2
+          "Lumma": 11
         }
       },
       "ransomware": null
@@ -45204,18 +45204,18 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T20:48:38+00:00",
         "infostealer_stats": {
-          "Mystic": 70,
-          "Taurus": 1,
-          "Atomic": 3,
-          "Vidar": 562,
-          "Raccoon": 907,
-          "RedLine": 9437,
-          "Ficker": 3,
-          "StealC": 982,
-          "UNKNOWN": 146,
-          "Lumma": 3183,
-          "CRYPTBOT": 1,
           "Generic Stealer": 2528,
+          "Atomic": 3,
+          "Taurus": 1,
+          "Ficker": 3,
+          "RedLine": 9437,
+          "UNKNOWN": 146,
+          "Raccoon": 907,
+          "StealC": 982,
+          "Vidar": 562,
+          "Lumma": 3183,
+          "Mystic": 70,
+          "CRYPTBOT": 1,
           "DarkCrystal": 97
         }
       },
@@ -45506,11 +45506,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-12T17:59:22+00:00",
         "infostealer_stats": {
+          "RedLine": 7,
           "Generic Stealer": 6,
-          "Lumma": 3,
-          "Taurus": 1,
           "Azorult": 4,
-          "RedLine": 7
+          "Taurus": 1,
+          "Lumma": 3
         }
       },
       "ransomware": null
@@ -45663,20 +45663,20 @@
         "last_employee_compromised": "2026-11-19T23:32:48+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "Mystic": 3,
-          "Azorult": 199,
-          "UNKNOWN": 62,
-          "Atomic": 40,
-          "Predator": 7,
           "Raccoon": 474,
-          "Acreed": 45,
           "Lumma": 1123,
-          "Generic Stealer": 1290,
-          "Ficker": 2,
-          "StealC": 262,
-          "CRYPTBOT": 14,
-          "RedLine": 1491,
           "DarkCrystal": 4,
+          "Atomic": 40,
+          "StealC": 262,
+          "UNKNOWN": 62,
+          "Azorult": 199,
+          "Ficker": 2,
+          "Generic Stealer": 1290,
+          "Mystic": 3,
+          "Acreed": 45,
+          "Predator": 7,
+          "RedLine": 1491,
+          "CRYPTBOT": 14,
           "Vidar": 193
         }
       },
@@ -45868,12 +45868,12 @@
         "last_employee_compromised": "2026-09-25T00:00:00+00:00",
         "last_user_compromised": "2026-11-20T13:22:48+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 4,
+          "Raccoon": 5,
           "RedLine": 9,
           "Lumma": 8,
+          "Generic Stealer": 4,
           "StealC": 4,
-          "Vidar": 2,
-          "Raccoon": 5
+          "Vidar": 2
         }
       },
       "ransomware": null
@@ -45934,11 +45934,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-15T00:00:00+00:00",
         "infostealer_stats": {
-          "RedLine": 8,
-          "Raccoon": 1,
-          "Generic Stealer": 1,
+          "Lumma": 4,
           "Vidar": 1,
-          "Lumma": 4
+          "RedLine": 8,
+          "Generic Stealer": 1,
+          "Raccoon": 1
         }
       },
       "ransomware": null
@@ -46183,8 +46183,8 @@
         "last_employee_compromised": "2025-12-17T14:04:20+00:00",
         "last_user_compromised": "2025-07-24T15:53:35+00:00",
         "infostealer_stats": {
-          "RedLine": 2,
-          "Lumma": 2
+          "Lumma": 2,
+          "RedLine": 2
         }
       },
       "ransomware": null
@@ -46557,14 +46557,14 @@
         "last_employee_compromised": "2023-11-03T08:52:53+00:00",
         "last_user_compromised": "2026-11-27T00:00:00+00:00",
         "infostealer_stats": {
-          "DarkCrystal": 11,
-          "Lumma": 5,
-          "RedLine": 45,
-          "Raccoon": 11,
-          "StealC": 19,
-          "Vidar": 1,
           "Azorult": 2,
-          "Generic Stealer": 22
+          "DarkCrystal": 11,
+          "Generic Stealer": 22,
+          "Vidar": 1,
+          "StealC": 19,
+          "Raccoon": 11,
+          "RedLine": 45,
+          "Lumma": 5
         }
       },
       "ransomware": null
@@ -46840,14 +46840,14 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-30T00:00:00+00:00",
         "infostealer_stats": {
-          "StealC": 3,
-          "Azorult": 2,
           "Lumma": 6,
-          "Raccoon": 4,
+          "Atomic": 1,
+          "Azorult": 2,
           "Vidar": 1,
           "RedLine": 19,
+          "Raccoon": 4,
           "Generic Stealer": 9,
-          "Atomic": 1
+          "StealC": 3
         }
       },
       "ransomware": null
@@ -47172,14 +47172,14 @@
         "last_employee_compromised": "2026-07-24T00:00:00+00:00",
         "last_user_compromised": "2026-11-23T00:00:00+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 337,
-          "Raccoon": 263,
-          "Lumma": 505,
-          "StealC": 89,
           "Vidar": 40,
-          "DarkCrystal": 3,
+          "Generic Stealer": 337,
+          "Lumma": 505,
           "UNKNOWN": 14,
           "Mystic": 5,
+          "StealC": 89,
+          "DarkCrystal": 3,
+          "Raccoon": 263,
           "RedLine": 685
         }
       },
@@ -47310,13 +47310,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-29T01:44:42+00:00",
         "infostealer_stats": {
+          "Azorult": 4,
           "Raccoon": 2,
           "Lumma": 7,
-          "Generic Stealer": 5,
           "RedLine": 10,
-          "Vidar": 2,
-          "Azorult": 4,
-          "UNKNOWN": 1
+          "UNKNOWN": 1,
+          "Generic Stealer": 5,
+          "Vidar": 2
         }
       },
       "ransomware": null
@@ -47429,12 +47429,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-05-24T16:30:58+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 2,
+          "Lumma": 3,
+          "Vidar": 2,
           "RedLine": 5,
           "Raccoon": 1,
           "StealC": 1,
-          "Lumma": 3,
-          "Vidar": 2
+          "Generic Stealer": 2
         }
       },
       "ransomware": null
@@ -47459,13 +47459,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-25T00:00:00+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 5,
+          "Azorult": 1,
+          "Vidar": 1,
+          "Lumma": 7,
           "StealC": 1,
           "RedLine": 4,
-          "Raccoon": 6,
-          "Vidar": 1,
-          "Azorult": 1,
-          "Lumma": 7
+          "Generic Stealer": 5,
+          "Raccoon": 6
         }
       },
       "ransomware": null
@@ -47571,12 +47571,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-07-10T00:00:00+00:00",
         "infostealer_stats": {
-          "Lumma": 3,
           "StealC": 1,
-          "Vidar": 2,
-          "Generic Stealer": 15,
+          "RedLine": 7,
           "Azorult": 2,
-          "RedLine": 7
+          "Generic Stealer": 15,
+          "Lumma": 3,
+          "Vidar": 2
         }
       },
       "ransomware": null
@@ -48244,8 +48244,8 @@
         "last_employee_compromised": "2021-12-14T17:32:12+00:00",
         "last_user_compromised": "2026-10-17T11:55:24+00:00",
         "infostealer_stats": {
-          "RedLine": 1,
-          "StealC": 1
+          "StealC": 1,
+          "RedLine": 1
         }
       },
       "ransomware": null
@@ -48664,12 +48664,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-29T00:00:00+00:00",
         "infostealer_stats": {
-          "RedLine": 11,
-          "Vidar": 1,
-          "Lumma": 8,
-          "Generic Stealer": 5,
+          "Raccoon": 6,
           "StealC": 3,
-          "Raccoon": 6
+          "RedLine": 11,
+          "Generic Stealer": 5,
+          "Vidar": 1,
+          "Lumma": 8
         }
       },
       "ransomware": null
@@ -49096,13 +49096,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-08T11:48:50+00:00",
         "infostealer_stats": {
-          "Azorult": 3,
-          "Lumma": 12,
-          "Raccoon": 5,
-          "RedLine": 12,
+          "Vidar": 1,
           "Generic Stealer": 10,
           "StealC": 3,
-          "Vidar": 1
+          "Lumma": 12,
+          "Azorult": 3,
+          "Raccoon": 5,
+          "RedLine": 12
         }
       },
       "ransomware": null
@@ -49184,12 +49184,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-13T00:00:00+00:00",
         "infostealer_stats": {
-          "Raccoon": 2,
-          "Generic Stealer": 2,
-          "UNKNOWN": 1,
-          "Lumma": 9,
           "StealC": 5,
-          "RedLine": 16
+          "Generic Stealer": 2,
+          "Raccoon": 2,
+          "Lumma": 9,
+          "RedLine": 16,
+          "UNKNOWN": 1
         }
       },
       "ransomware": null
@@ -49357,12 +49357,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-08T03:26:27+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 5,
           "Vidar": 2,
-          "StealC": 1,
-          "Lumma": 8,
           "RedLine": 1,
-          "Raccoon": 3
+          "Raccoon": 3,
+          "Generic Stealer": 5,
+          "Lumma": 8,
+          "StealC": 1
         }
       },
       "ransomware": null
@@ -49413,19 +49413,19 @@
         "last_employee_compromised": "2026-11-13T16:29:05+00:00",
         "last_user_compromised": "2026-12-02T08:47:08+00:00",
         "infostealer_stats": {
-          "UNKNOWN": 35,
-          "Azorult": 35,
-          "Generic Stealer": 275,
-          "Raccoon": 263,
-          "Atomic": 2,
-          "DarkCrystal": 1,
-          "Lumma": 409,
-          "RedLine": 622,
-          "Ficker": 1,
-          "CRYPTBOT": 4,
           "Mystic": 4,
+          "UNKNOWN": 35,
+          "RedLine": 622,
+          "Lumma": 409,
+          "CRYPTBOT": 4,
+          "Vidar": 110,
+          "Generic Stealer": 275,
           "StealC": 78,
-          "Vidar": 110
+          "Raccoon": 263,
+          "Azorult": 35,
+          "Atomic": 2,
+          "Ficker": 1,
+          "DarkCrystal": 1
         }
       },
       "ransomware": null
@@ -50056,10 +50056,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-07-07T00:00:00+00:00",
         "infostealer_stats": {
-          "RedLine": 5,
           "Raccoon": 2,
-          "Vidar": 1,
           "Lumma": 2,
+          "Vidar": 1,
+          "RedLine": 5,
           "Generic Stealer": 2
         }
       },
@@ -50125,9 +50125,9 @@
         "infostealer_stats": {
           "Azorult": 2,
           "Generic Stealer": 9,
-          "Lumma": 11,
           "Raccoon": 5,
-          "RedLine": 32
+          "RedLine": 32,
+          "Lumma": 11
         }
       },
       "ransomware": {
@@ -50155,15 +50155,15 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-14T00:00:00+00:00",
         "infostealer_stats": {
-          "Raccoon": 1,
-          "RedLine": 5,
+          "Vidar": 1,
           "Atomic": 1,
+          "Lumma": 3,
+          "UNKNOWN": 4,
           "Acreed": 1,
           "Generic Stealer": 6,
-          "Vidar": 1,
+          "RedLine": 5,
           "Azorult": 1,
-          "UNKNOWN": 4,
-          "Lumma": 3
+          "Raccoon": 1
         }
       },
       "ransomware": null
@@ -50224,9 +50224,9 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-24T00:00:00+00:00",
         "infostealer_stats": {
-          "Lumma": 8,
           "RedLine": 5,
           "Azorult": 1,
+          "Lumma": 8,
           "Generic Stealer": 4
         }
       },
@@ -50281,11 +50281,11 @@
         "last_user_compromised": "2026-10-06T14:03:20+00:00",
         "infostealer_stats": {
           "RedLine": 9,
-          "StealC": 3,
-          "UNKNOWN": 1,
-          "Raccoon": 1,
           "Lumma": 3,
-          "Generic Stealer": 3
+          "Generic Stealer": 3,
+          "Raccoon": 1,
+          "UNKNOWN": 1,
+          "StealC": 3
         }
       },
       "ransomware": null
@@ -50902,23 +50902,23 @@
         "last_employee_compromised": "2026-11-30T04:52:02+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "Azorult": 67,
           "Atomic": 11,
+          "CRYPTBOT": 6,
+          "Predator": 3,
+          "RedLine": 2278,
+          "Vidar": 323,
           "Mystic": 3,
-          "Aura Stealer": 5,
-          "UNKNOWN": 69,
+          "Remus": 117,
           "Acreed": 272,
           "DarkCrystal": 5,
           "Generic Stealer": 2592,
-          "Predator": 3,
           "StealC": 466,
           "Ficker": 6,
-          "RedLine": 2278,
           "Raccoon": 608,
-          "Vidar": 323,
-          "Remus": 117,
-          "CRYPTBOT": 6,
-          "Lumma": 1755
+          "Aura Stealer": 5,
+          "Lumma": 1755,
+          "Azorult": 67,
+          "UNKNOWN": 69
         }
       },
       "ransomware": null
@@ -51280,22 +51280,22 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-29T16:50:30+00:00",
         "infostealer_stats": {
-          "Azorult": 458,
-          "RedLine": 2401,
           "Predator": 1,
-          "Generic Stealer": 2117,
-          "Atomic": 52,
-          "Lumma": 2120,
-          "UNKNOWN": 172,
-          "Acreed": 45,
-          "StealC": 378,
-          "Ficker": 2,
-          "Taurus": 7,
-          "DarkCrystal": 3,
-          "Raccoon": 926,
-          "CRYPTBOT": 23,
+          "Azorult": 458,
+          "Mystic": 12,
           "Vidar": 335,
-          "Mystic": 12
+          "CRYPTBOT": 23,
+          "Raccoon": 926,
+          "DarkCrystal": 3,
+          "Taurus": 7,
+          "Ficker": 2,
+          "StealC": 378,
+          "Acreed": 45,
+          "UNKNOWN": 172,
+          "Lumma": 2120,
+          "Atomic": 52,
+          "Generic Stealer": 2117,
+          "RedLine": 2401
         }
       },
       "ransomware": null
@@ -51846,13 +51846,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2022-10-30T15:06:12+00:00",
         "infostealer_stats": {
-          "Taurus": 1,
-          "Ficker": 1,
-          "Vidar": 5,
-          "Azorult": 10,
           "UNKNOWN": 1,
+          "Vidar": 5,
+          "Taurus": 1,
+          "Azorult": 10,
           "RedLine": 20,
-          "Raccoon": 17
+          "Raccoon": 17,
+          "Ficker": 1
         }
       },
       "ransomware": null
@@ -51915,11 +51915,11 @@
         "last_user_compromised": "2026-09-09T00:00:00+00:00",
         "infostealer_stats": {
           "Lumma": 6,
-          "RedLine": 3,
-          "Raccoon": 1,
-          "Vidar": 1,
+          "Generic Stealer": 1,
           "StealC": 1,
-          "Generic Stealer": 1
+          "Vidar": 1,
+          "Raccoon": 1,
+          "RedLine": 3
         }
       },
       "ransomware": null
@@ -52179,9 +52179,9 @@
         "infostealer_stats": {
           "Azorult": 2,
           "Generic Stealer": 9,
-          "Lumma": 11,
           "Raccoon": 5,
-          "RedLine": 32
+          "RedLine": 32,
+          "Lumma": 11
         }
       },
       "ransomware": {
@@ -53075,12 +53075,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-25T00:00:00+00:00",
         "infostealer_stats": {
-          "Vidar": 1,
-          "Lumma": 3,
-          "RedLine": 7,
           "Raccoon": 3,
+          "Vidar": 1,
+          "RedLine": 7,
+          "Generic Stealer": 4,
           "UNKNOWN": 1,
-          "Generic Stealer": 4
+          "Lumma": 3
         }
       },
       "ransomware": null
@@ -53898,8 +53898,8 @@
         "last_employee_compromised": "2025-10-14T11:14:30.548000+00:00",
         "last_user_compromised": "2025-06-24T03:13:00+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 2,
           "Lumma": 1,
+          "Generic Stealer": 2,
           "RedLine": 1
         }
       },
@@ -54197,8 +54197,8 @@
         "last_employee_compromised": "2026-10-13T20:16:32+00:00",
         "last_user_compromised": "2022-02-04T00:00:00+00:00",
         "infostealer_stats": {
-          "StealC": 1,
           "RedLine": 2,
+          "StealC": 1,
           "Lumma": 2
         }
       },
@@ -54475,11 +54475,11 @@
         "infostealer_stats": {
           "UNKNOWN": 1,
           "Azorult": 2,
-          "RedLine": 16,
-          "Lumma": 1,
           "Generic Stealer": 8,
           "Raccoon": 4,
-          "Vidar": 1
+          "RedLine": 16,
+          "Vidar": 1,
+          "Lumma": 1
         }
       },
       "ransomware": null
@@ -54968,14 +54968,14 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-05T16:24:24+00:00",
         "infostealer_stats": {
-          "RedLine": 23,
-          "Raccoon": 5,
-          "StealC": 4,
+          "Atomic": 1,
           "Lumma": 5,
-          "Acreed": 1,
+          "Raccoon": 5,
           "Generic Stealer": 8,
+          "Acreed": 1,
+          "StealC": 4,
           "Azorult": 1,
-          "Atomic": 1
+          "RedLine": 23
         }
       },
       "ransomware": null
@@ -55517,10 +55517,10 @@
         "last_employee_compromised": "2026-10-15T00:00:00+00:00",
         "last_user_compromised": "2025-09-01T11:28:00+00:00",
         "infostealer_stats": {
-          "RedLine": 2,
-          "Lumma": 1,
           "Generic Stealer": 4,
           "Raccoon": 3,
+          "Lumma": 1,
+          "RedLine": 2,
           "Azorult": 1
         }
       },
@@ -55562,10 +55562,10 @@
         "last_employee_compromised": "2026-10-15T00:00:00+00:00",
         "last_user_compromised": "2025-09-01T11:28:00+00:00",
         "infostealer_stats": {
-          "RedLine": 2,
-          "Lumma": 1,
           "Generic Stealer": 4,
           "Raccoon": 3,
+          "Lumma": 1,
+          "RedLine": 2,
           "Azorult": 1
         }
       },
@@ -56302,13 +56302,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-08-10T13:10:15.593000+00:00",
         "infostealer_stats": {
-          "Raccoon": 2,
-          "StealC": 5,
-          "RedLine": 5,
           "Vidar": 1,
-          "Azorult": 1,
           "Lumma": 9,
-          "Generic Stealer": 5
+          "Raccoon": 2,
+          "RedLine": 5,
+          "StealC": 5,
+          "Generic Stealer": 5,
+          "Azorult": 1
         }
       },
       "ransomware": null
@@ -56615,15 +56615,15 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-26T00:00:00+00:00",
         "infostealer_stats": {
-          "UNKNOWN": 1,
-          "CRYPTBOT": 2,
           "Lumma": 7,
           "Azorult": 5,
-          "Generic Stealer": 8,
           "RedLine": 20,
+          "CRYPTBOT": 2,
+          "Generic Stealer": 8,
           "Raccoon": 4,
           "StealC": 3,
-          "Vidar": 3
+          "Vidar": 3,
+          "UNKNOWN": 1
         }
       },
       "ransomware": null
@@ -56736,11 +56736,11 @@
         "last_user_compromised": "2026-11-01T17:00:44+00:00",
         "infostealer_stats": {
           "Raccoon": 1,
-          "Lumma": 3,
-          "StealC": 1,
-          "RedLine": 17,
+          "Generic Stealer": 10,
           "UNKNOWN": 1,
-          "Generic Stealer": 10
+          "RedLine": 17,
+          "Lumma": 3,
+          "StealC": 1
         }
       },
       "ransomware": null
@@ -57218,13 +57218,13 @@
         "last_user_compromised": "2026-09-22T20:53:20+00:00",
         "infostealer_stats": {
           "Azorult": 1,
+          "Vidar": 1,
+          "RedLine": 5,
           "StealC": 1,
-          "Acreed": 4,
           "Generic Stealer": 12,
           "Raccoon": 2,
-          "Lumma": 9,
-          "RedLine": 5,
-          "Vidar": 1
+          "Acreed": 4,
+          "Lumma": 9
         }
       },
       "ransomware": null
@@ -57427,10 +57427,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-29T13:07:42+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 5,
+          "Raccoon": 1,
           "Lumma": 12,
-          "RedLine": 3,
-          "Raccoon": 1
+          "Generic Stealer": 5,
+          "RedLine": 3
         }
       },
       "ransomware": null
@@ -57753,12 +57753,12 @@
         "last_employee_compromised": "2026-10-16T02:22:31.651000+00:00",
         "last_user_compromised": "2026-11-19T23:32:48+00:00",
         "infostealer_stats": {
-          "StealC": 1,
-          "RedLine": 6,
-          "Lumma": 5,
           "Raccoon": 2,
+          "StealC": 1,
           "Azorult": 3,
-          "Generic Stealer": 3
+          "Generic Stealer": 3,
+          "RedLine": 6,
+          "Lumma": 5
         }
       },
       "ransomware": null
@@ -58106,14 +58106,14 @@
         "last_employee_compromised": "2024-07-31T18:23:39+00:00",
         "last_user_compromised": "2026-10-22T09:20:04+00:00",
         "infostealer_stats": {
-          "StealC": 1,
-          "CRYPTBOT": 1,
           "Vidar": 1,
-          "Lumma": 1,
           "UNKNOWN": 2,
-          "Generic Stealer": 8,
+          "StealC": 1,
           "Raccoon": 2,
-          "RedLine": 3
+          "Lumma": 1,
+          "CRYPTBOT": 1,
+          "RedLine": 3,
+          "Generic Stealer": 8
         }
       },
       "ransomware": null
@@ -58138,10 +58138,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-03-28T11:26:06.069000+00:00",
         "infostealer_stats": {
-          "Lumma": 2,
-          "RedLine": 7,
+          "Generic Stealer": 1,
           "Raccoon": 2,
-          "Generic Stealer": 1
+          "RedLine": 7,
+          "Lumma": 2
         }
       },
       "ransomware": null
@@ -58802,11 +58802,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-04T00:00:00+00:00",
         "infostealer_stats": {
-          "Lumma": 11,
-          "RedLine": 9,
-          "UNKNOWN": 1,
           "Azorult": 2,
-          "Generic Stealer": 2
+          "Generic Stealer": 2,
+          "Lumma": 11,
+          "UNKNOWN": 1,
+          "RedLine": 9
         }
       },
       "ransomware": null
@@ -59629,10 +59629,10 @@
         "last_employee_compromised": "2020-05-25T22:59:21+00:00",
         "last_user_compromised": "2023-08-31T08:18:00+00:00",
         "infostealer_stats": {
-          "Azorult": 1,
           "Generic Stealer": 1,
+          "Lumma": 2,
           "UNKNOWN": 1,
-          "Lumma": 2
+          "Azorult": 1
         }
       },
       "ransomware": null
@@ -60207,13 +60207,13 @@
         "last_user_compromised": "2026-11-30T04:14:14+00:00",
         "infostealer_stats": {
           "Lumma": 10,
-          "Raccoon": 8,
-          "Generic Stealer": 4,
-          "Atomic": 2,
-          "StealC": 2,
           "Vidar": 2,
-          "Azorult": 1,
-          "RedLine": 12
+          "StealC": 2,
+          "RedLine": 12,
+          "Atomic": 2,
+          "Generic Stealer": 4,
+          "Raccoon": 8,
+          "Azorult": 1
         }
       },
       "ransomware": null
@@ -60472,12 +60472,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-25T16:59:03+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 10,
+          "StealC": 5,
           "Azorult": 1,
-          "Vidar": 1,
           "RedLine": 1,
+          "Generic Stealer": 10,
           "Lumma": 17,
-          "StealC": 5
+          "Vidar": 1
         }
       },
       "ransomware": {
@@ -60897,19 +60897,19 @@
         "last_employee_compromised": "2026-07-25T00:00:00+00:00",
         "last_user_compromised": "2026-12-04T17:02:21+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 181,
-          "Taurus": 2,
+          "CRYPTBOT": 6,
+          "Predator": 2,
           "Mystic": 1,
           "Lumma": 171,
-          "Azorult": 34,
-          "Ficker": 1,
+          "UNKNOWN": 9,
           "RedLine": 198,
+          "Ficker": 1,
+          "Vidar": 39,
           "Raccoon": 114,
           "StealC": 50,
-          "Predator": 2,
-          "CRYPTBOT": 6,
-          "UNKNOWN": 9,
-          "Vidar": 39
+          "Azorult": 34,
+          "Taurus": 2,
+          "Generic Stealer": 181
         }
       },
       "ransomware": null
@@ -61285,14 +61285,14 @@
         "last_employee_compromised": "2026-04-15T03:50:26.756000+00:00",
         "last_user_compromised": "2026-11-20T20:43:57+00:00",
         "infostealer_stats": {
+          "Generic Stealer": 9,
           "Azorult": 15,
           "StealC": 2,
           "RedLine": 18,
           "Raccoon": 1,
-          "Vidar": 2,
-          "Generic Stealer": 9,
+          "Lumma": 9,
           "UNKNOWN": 1,
-          "Lumma": 9
+          "Vidar": 2
         }
       },
       "ransomware": null
@@ -61361,12 +61361,12 @@
         "last_employee_compromised": "2023-05-24T00:29:37+00:00",
         "last_user_compromised": "2026-12-01T20:35:58+00:00",
         "infostealer_stats": {
-          "RedLine": 5,
-          "Generic Stealer": 2,
           "Raccoon": 3,
-          "Lumma": 15,
+          "Vidar": 2,
+          "Generic Stealer": 2,
           "StealC": 2,
-          "Vidar": 2
+          "Lumma": 15,
+          "RedLine": 5
         }
       },
       "ransomware": null
@@ -61423,9 +61423,9 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-30T04:17:18+00:00",
         "infostealer_stats": {
-          "Lumma": 7,
+          "Generic Stealer": 11,
           "Vidar": 2,
-          "Generic Stealer": 11
+          "Lumma": 7
         }
       },
       "ransomware": null
@@ -61450,9 +61450,9 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-30T04:17:18+00:00",
         "infostealer_stats": {
-          "Lumma": 7,
+          "Generic Stealer": 11,
           "Vidar": 2,
-          "Generic Stealer": 11
+          "Lumma": 7
         }
       },
       "ransomware": null
@@ -61477,18 +61477,18 @@
         "last_employee_compromised": "2024-06-09T19:47:16+00:00",
         "last_user_compromised": "2026-12-01T20:40:48+00:00",
         "infostealer_stats": {
+          "Raccoon": 30,
           "CRYPTBOT": 1,
-          "Taurus": 1,
-          "RedLine": 78,
           "Azorult": 22,
           "Lumma": 113,
-          "Generic Stealer": 95,
+          "RedLine": 78,
           "StealC": 17,
-          "Atomic": 8,
           "Acreed": 3,
-          "Raccoon": 30,
+          "Taurus": 1,
+          "Atomic": 8,
           "Vidar": 15,
-          "UNKNOWN": 1
+          "UNKNOWN": 1,
+          "Generic Stealer": 95
         }
       },
       "ransomware": null
@@ -61513,18 +61513,18 @@
         "last_employee_compromised": "2024-06-09T19:47:16+00:00",
         "last_user_compromised": "2026-12-01T20:40:48+00:00",
         "infostealer_stats": {
+          "Raccoon": 30,
           "CRYPTBOT": 1,
-          "Taurus": 1,
-          "RedLine": 78,
           "Azorult": 22,
           "Lumma": 113,
-          "Generic Stealer": 95,
+          "RedLine": 78,
           "StealC": 17,
-          "Atomic": 8,
           "Acreed": 3,
-          "Raccoon": 30,
+          "Taurus": 1,
+          "Atomic": 8,
           "Vidar": 15,
-          "UNKNOWN": 1
+          "UNKNOWN": 1,
+          "Generic Stealer": 95
         }
       },
       "ransomware": null
@@ -61825,11 +61825,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-15T18:11:56+00:00",
         "infostealer_stats": {
-          "CRYPTBOT": 2,
-          "Lumma": 3,
           "Generic Stealer": 4,
-          "RedLine": 17,
+          "Lumma": 3,
           "StealC": 4,
+          "CRYPTBOT": 2,
+          "RedLine": 17,
           "Vidar": 1
         }
       },
@@ -62035,16 +62035,16 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-23T00:00:00+00:00",
         "infostealer_stats": {
-          "Remus": 2,
+          "RedLine": 22,
           "Lumma": 17,
+          "Vidar": 1,
+          "StealC": 4,
+          "Taurus": 1,
+          "Acreed": 2,
           "Azorult": 2,
           "Generic Stealer": 17,
-          "StealC": 4,
-          "Raccoon": 5,
-          "Vidar": 1,
-          "RedLine": 22,
-          "Taurus": 1,
-          "Acreed": 2
+          "Remus": 2,
+          "Raccoon": 5
         }
       },
       "ransomware": null
@@ -62471,21 +62471,21 @@
         "last_employee_compromised": "2025-08-06T15:51:53+00:00",
         "last_user_compromised": "2026-12-04T00:00:00+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 5052,
           "Vidar": 714,
-          "Ficker": 11,
-          "Lumma": 4181,
-          "Atomic": 48,
-          "RedLine": 7561,
-          "Azorult": 2458,
           "Taurus": 16,
-          "Mystic": 20,
+          "Azorult": 2458,
+          "RedLine": 7561,
           "StealC": 653,
-          "Raccoon": 1940,
-          "CRYPTBOT": 45,
-          "DarkCrystal": 19,
+          "UNKNOWN": 341,
           "Predator": 7,
-          "UNKNOWN": 341
+          "Generic Stealer": 5052,
+          "Lumma": 4181,
+          "Ficker": 11,
+          "CRYPTBOT": 45,
+          "Raccoon": 1940,
+          "DarkCrystal": 19,
+          "Mystic": 20,
+          "Atomic": 48
         }
       },
       "ransomware": null
@@ -62866,20 +62866,20 @@
         "last_employee_compromised": "2025-08-28T19:11:23+00:00",
         "last_user_compromised": "2026-11-24T08:46:18+00:00",
         "infostealer_stats": {
-          "Vidar": 46,
+          "RedLine": 341,
           "UNKNOWN": 8,
-          "StealC": 84,
-          "Raccoon": 92,
-          "Warden Stealer": 2,
-          "Azorult": 11,
-          "CRYPTBOT": 1,
-          "Predator": 1,
-          "Ficker": 2,
-          "Generic Stealer": 297,
-          "Lumma": 296,
-          "Acreed": 25,
           "Remus": 19,
-          "RedLine": 341
+          "Azorult": 11,
+          "StealC": 84,
+          "Vidar": 46,
+          "Raccoon": 92,
+          "Ficker": 2,
+          "Predator": 1,
+          "CRYPTBOT": 1,
+          "Generic Stealer": 297,
+          "Warden Stealer": 2,
+          "Acreed": 25,
+          "Lumma": 296
         }
       },
       "ransomware": null
@@ -63044,10 +63044,10 @@
         "last_employee_compromised": "2026-10-11T04:51:16+00:00",
         "last_user_compromised": "1970-01-01T00:00:00+00:00",
         "infostealer_stats": {
-          "Lumma": 3,
-          "Generic Stealer": 1,
           "Acreed": 1,
-          "RedLine": 1
+          "Generic Stealer": 1,
+          "RedLine": 1,
+          "Lumma": 3
         }
       },
       "ransomware": null
@@ -63266,12 +63266,12 @@
         "last_employee_compromised": "2026-03-05T00:00:00+00:00",
         "last_user_compromised": "2026-07-29T10:31:00+00:00",
         "infostealer_stats": {
-          "RedLine": 6,
+          "Azorult": 2,
           "Lumma": 1,
           "Generic Stealer": 4,
           "Vidar": 1,
-          "Raccoon": 1,
-          "Azorult": 2
+          "RedLine": 6,
+          "Raccoon": 1
         }
       },
       "ransomware": null
@@ -63864,12 +63864,12 @@
         "last_employee_compromised": "2026-10-06T21:15:25.933000+00:00",
         "last_user_compromised": "2026-11-03T22:36:42+00:00",
         "infostealer_stats": {
-          "Acreed": 3,
           "Azorult": 1,
-          "Lumma": 2,
-          "RedLine": 1,
           "Vidar": 1,
-          "Generic Stealer": 3
+          "Generic Stealer": 3,
+          "Acreed": 3,
+          "RedLine": 1,
+          "Lumma": 2
         }
       },
       "ransomware": null
@@ -64102,12 +64102,12 @@
         "last_employee_compromised": "2020-05-07T20:09:51+00:00",
         "last_user_compromised": "2026-07-13T19:15:09.653000+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 6,
           "UNKNOWN": 2,
           "Raccoon": 1,
           "RedLine": 3,
+          "Lumma": 1,
           "Azorult": 4,
-          "Lumma": 1
+          "Generic Stealer": 6
         }
       },
       "ransomware": null
@@ -64216,16 +64216,16 @@
         "last_employee_compromised": "2026-05-06T18:53:24+00:00",
         "last_user_compromised": "2026-11-22T20:44:10+00:00",
         "infostealer_stats": {
+          "CRYPTBOT": 1,
+          "StealC": 89,
+          "Lumma": 199,
+          "DarkCrystal": 16,
           "Generic Stealer": 148,
           "Vidar": 37,
-          "UNKNOWN": 8,
-          "StealC": 89,
+          "Azorult": 1,
           "RedLine": 578,
           "Raccoon": 87,
-          "DarkCrystal": 16,
-          "Lumma": 199,
-          "Azorult": 1,
-          "CRYPTBOT": 1
+          "UNKNOWN": 8
         }
       },
       "ransomware": null
@@ -64359,17 +64359,17 @@
         "last_employee_compromised": "2026-09-25T00:00:00+00:00",
         "last_user_compromised": "2026-11-27T00:00:00+00:00",
         "infostealer_stats": {
-          "Acreed": 11,
-          "UNKNOWN": 12,
-          "DarkCrystal": 1,
-          "RedLine": 297,
-          "Raccoon": 89,
-          "Lumma": 326,
-          "Azorult": 28,
           "Vidar": 49,
-          "Generic Stealer": 276,
+          "UNKNOWN": 12,
+          "StealC": 30,
+          "DarkCrystal": 1,
           "Atomic": 1,
-          "StealC": 30
+          "Acreed": 11,
+          "Generic Stealer": 276,
+          "Lumma": 326,
+          "Raccoon": 89,
+          "RedLine": 297,
+          "Azorult": 28
         }
       },
       "ransomware": null
@@ -64497,16 +64497,16 @@
         "last_employee_compromised": "2026-11-12T19:06:50+00:00",
         "last_user_compromised": "2026-10-15T00:00:00+00:00",
         "infostealer_stats": {
-          "Acreed": 8,
           "UNKNOWN": 8,
           "Atomic": 1,
           "RedLine": 42,
           "Vidar": 8,
-          "Raccoon": 18,
           "Generic Stealer": 30,
           "StealC": 15,
           "Azorult": 9,
-          "Lumma": 23
+          "Lumma": 23,
+          "Acreed": 8,
+          "Raccoon": 18
         }
       },
       "ransomware": null
@@ -64586,11 +64586,11 @@
         "last_employee_compromised": "2025-11-02T17:38:00+00:00",
         "last_user_compromised": "2025-11-22T06:45:52+00:00",
         "infostealer_stats": {
-          "Predator": 1,
-          "Lumma": 10,
-          "Generic Stealer": 6,
           "StealC": 2,
-          "Azorult": 4
+          "Azorult": 4,
+          "Lumma": 10,
+          "Predator": 1,
+          "Generic Stealer": 6
         }
       },
       "ransomware": null
@@ -64924,15 +64924,15 @@
         "last_employee_compromised": "2026-04-18T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T22:48:46+00:00",
         "infostealer_stats": {
-          "Lumma": 62,
-          "Generic Stealer": 45,
-          "StealC": 12,
-          "UNKNOWN": 1,
-          "Azorult": 2,
-          "Raccoon": 14,
-          "RedLine": 25,
           "Acreed": 1,
-          "Vidar": 4
+          "Vidar": 4,
+          "Raccoon": 14,
+          "UNKNOWN": 1,
+          "RedLine": 25,
+          "Lumma": 62,
+          "Azorult": 2,
+          "Generic Stealer": 45,
+          "StealC": 12
         }
       },
       "ransomware": null
@@ -65271,10 +65271,10 @@
         "last_user_compromised": "2026-02-25T13:35:36+00:00",
         "infostealer_stats": {
           "RedLine": 6,
-          "StealC": 1,
           "Generic Stealer": 1,
-          "Lumma": 2,
-          "Vidar": 1
+          "Vidar": 1,
+          "StealC": 1,
+          "Lumma": 2
         }
       },
       "ransomware": null
@@ -65857,11 +65857,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-01-29T06:25:47+00:00",
         "infostealer_stats": {
+          "Lumma": 4,
           "Generic Stealer": 2,
-          "Azorult": 1,
           "RedLine": 10,
           "Raccoon": 1,
-          "Lumma": 4
+          "Azorult": 1
         }
       },
       "ransomware": null
@@ -65989,12 +65989,12 @@
         "last_employee_compromised": "2026-09-22T00:00:00+00:00",
         "last_user_compromised": "2026-09-23T21:48:08+00:00",
         "infostealer_stats": {
-          "Lumma": 9,
-          "Raccoon": 4,
-          "StealC": 6,
-          "Generic Stealer": 15,
-          "UNKNOWN": 1,
           "Vidar": 1,
+          "StealC": 6,
+          "Lumma": 9,
+          "Generic Stealer": 15,
+          "Raccoon": 4,
+          "UNKNOWN": 1,
           "RedLine": 3
         }
       },
@@ -66123,8 +66123,8 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-06T10:24:08+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 2,
           "RedLine": 1,
+          "Generic Stealer": 2,
           "Raccoon": 7,
           "Lumma": 4
         }
@@ -66430,8 +66430,8 @@
         "last_employee_compromised": "2026-03-27T07:10:03+00:00",
         "last_user_compromised": "2026-11-23T00:00:00+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 127,
           "Vidar": 19,
+          "Generic Stealer": 127,
           "Azorult": 39,
           "Acreed": 3,
           "StealC": 20,
@@ -66610,11 +66610,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-25T00:00:00+00:00",
         "infostealer_stats": {
+          "Vidar": 1,
+          "Generic Stealer": 3,
           "RedLine": 7,
           "Raccoon": 4,
-          "Lumma": 1,
-          "Generic Stealer": 3,
-          "Vidar": 1
+          "Lumma": 1
         }
       },
       "ransomware": null
@@ -66982,11 +66982,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T20:36:54+00:00",
         "infostealer_stats": {
-          "Lumma": 5,
-          "Generic Stealer": 6,
           "StealC": 9,
-          "RedLine": 3,
-          "Vidar": 2
+          "Vidar": 2,
+          "Generic Stealer": 6,
+          "Lumma": 5,
+          "RedLine": 3
         }
       },
       "ransomware": null
@@ -67144,9 +67144,9 @@
         "last_user_compromised": "2026-10-25T20:47:58+00:00",
         "infostealer_stats": {
           "Generic Stealer": 8,
-          "StealC": 3,
           "Lumma": 6,
           "Vidar": 3,
+          "StealC": 3,
           "RedLine": 21
         }
       },
@@ -67410,13 +67410,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-06T09:27:06+00:00",
         "infostealer_stats": {
-          "RedLine": 4,
-          "Lumma": 10,
           "StealC": 1,
+          "RedLine": 4,
           "UNKNOWN": 1,
-          "Raccoon": 15,
           "KPOT": 1,
-          "Generic Stealer": 2
+          "Lumma": 10,
+          "Generic Stealer": 2,
+          "Raccoon": 15
         }
       },
       "ransomware": null
@@ -67575,9 +67575,9 @@
         "last_employee_compromised": "2024-08-29T03:38:24+00:00",
         "last_user_compromised": "2026-01-28T14:54:13+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 2,
           "StealC": 3,
-          "Lumma": 2
+          "Lumma": 2,
+          "Generic Stealer": 2
         }
       },
       "ransomware": null
@@ -67615,14 +67615,14 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-02T19:18:39+00:00",
         "infostealer_stats": {
-          "Ficker": 1,
-          "StealC": 3,
-          "RedLine": 5,
-          "Raccoon": 8,
           "Lumma": 15,
-          "Azorult": 7,
+          "Ficker": 1,
           "Vidar": 3,
-          "Generic Stealer": 8
+          "StealC": 3,
+          "Generic Stealer": 8,
+          "Raccoon": 8,
+          "Azorult": 7,
+          "RedLine": 5
         }
       },
       "ransomware": null
@@ -68309,18 +68309,18 @@
         "last_user_compromised": "2026-11-30T04:48:56+00:00",
         "infostealer_stats": {
           "Vidar": 85,
-          "UNKNOWN": 32,
-          "Azorult": 287,
           "DarkCrystal": 2,
-          "RedLine": 675,
-          "Mystic": 1,
-          "Lumma": 414,
           "Atomic": 3,
-          "Raccoon": 127,
-          "Generic Stealer": 763,
+          "CRYPTBOT": 2,
           "Acreed": 19,
+          "Mystic": 1,
+          "Raccoon": 127,
+          "Lumma": 414,
           "StealC": 33,
-          "CRYPTBOT": 2
+          "Generic Stealer": 763,
+          "RedLine": 675,
+          "UNKNOWN": 32,
+          "Azorult": 287
         }
       },
       "ransomware": null
@@ -68542,15 +68542,15 @@
         "last_employee_compromised": "2026-11-07T00:17:28+00:00",
         "last_user_compromised": "2026-11-13T00:00:00+00:00",
         "infostealer_stats": {
-          "Mystic": 1,
           "UNKNOWN": 2,
-          "RedLine": 81,
-          "Azorult": 39,
-          "Generic Stealer": 48,
-          "Lumma": 31,
-          "StealC": 7,
+          "Vidar": 5,
           "Raccoon": 21,
-          "Vidar": 5
+          "StealC": 7,
+          "Mystic": 1,
+          "Lumma": 31,
+          "Generic Stealer": 48,
+          "Azorult": 39,
+          "RedLine": 81
         }
       },
       "ransomware": null
@@ -68969,11 +68969,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "Raccoon": 1,
           "StealC": 1,
-          "RedLine": 8,
           "Generic Stealer": 5,
-          "Lumma": 7
+          "RedLine": 8,
+          "Lumma": 7,
+          "Raccoon": 1
         }
       },
       "ransomware": null
@@ -69290,23 +69290,23 @@
         "last_employee_compromised": "2026-04-10T02:56:15+00:00",
         "last_user_compromised": "2026-12-02T00:36:25+00:00",
         "infostealer_stats": {
-          "Vidar": 1350,
-          "UNKNOWN": 546,
-          "Lumma": 7067,
+          "CRYPTBOT": 92,
+          "StealC": 1274,
           "Atomic": 66,
+          "Ficker": 23,
           "Predator": 11,
           "Generic Stealer": 8633,
-          "Azorult": 2113,
-          "RedLine": 12138,
-          "Mystic": 37,
-          "CRYPTBOT": 92,
-          "Raccoon": 3708,
-          "Taurus": 27,
-          "DarkCrystal": 55,
-          "Ficker": 23,
-          "StealC": 1274,
           "KPOT": 2,
-          "Acreed": 179
+          "Azorult": 2113,
+          "DarkCrystal": 55,
+          "Taurus": 27,
+          "Raccoon": 3708,
+          "Acreed": 179,
+          "Vidar": 1350,
+          "RedLine": 12138,
+          "Lumma": 7067,
+          "UNKNOWN": 546,
+          "Mystic": 37
         }
       },
       "ransomware": {
@@ -69334,13 +69334,13 @@
         "last_employee_compromised": "2024-03-31T16:59:08+00:00",
         "last_user_compromised": "2026-11-24T23:16:16+00:00",
         "infostealer_stats": {
-          "StealC": 3,
-          "Azorult": 5,
-          "CRYPTBOT": 3,
-          "Lumma": 20,
-          "Vidar": 4,
-          "Generic Stealer": 13,
           "RedLine": 37,
+          "Vidar": 4,
+          "StealC": 3,
+          "Lumma": 20,
+          "CRYPTBOT": 3,
+          "Azorult": 5,
+          "Generic Stealer": 13,
           "Raccoon": 6
         }
       },
@@ -69893,8 +69893,8 @@
         "last_employee_compromised": "2026-10-15T00:00:00+00:00",
         "last_user_compromised": "2024-12-03T20:42:43+00:00",
         "infostealer_stats": {
-          "RedLine": 1,
-          "Raccoon": 2
+          "Raccoon": 2,
+          "RedLine": 1
         }
       },
       "ransomware": null
@@ -70118,8 +70118,8 @@
         "last_employee_compromised": "2022-10-04T00:00:00+00:00",
         "last_user_compromised": "2025-06-16T20:48:56.084000+00:00",
         "infostealer_stats": {
-          "Raccoon": 1,
-          "RedLine": 3
+          "RedLine": 3,
+          "Raccoon": 1
         }
       },
       "ransomware": null
@@ -70615,11 +70615,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-03T09:49:44+00:00",
         "infostealer_stats": {
-          "StealC": 5,
           "Raccoon": 1,
-          "Lumma": 4,
           "Generic Stealer": 6,
-          "RedLine": 7
+          "RedLine": 7,
+          "StealC": 5,
+          "Lumma": 4
         }
       },
       "ransomware": null
@@ -71406,11 +71406,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-08-06T15:24:36+00:00",
         "infostealer_stats": {
-          "UNKNOWN": 1,
-          "Vidar": 1,
           "Generic Stealer": 7,
+          "UNKNOWN": 1,
+          "Lumma": 1,
           "Azorult": 2,
-          "Lumma": 1
+          "Vidar": 1
         }
       },
       "ransomware": null
@@ -71435,10 +71435,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-08T13:14:04+00:00",
         "infostealer_stats": {
+          "Generic Stealer": 5,
+          "RedLine": 7,
           "Lumma": 6,
           "StealC": 2,
-          "RedLine": 7,
-          "Generic Stealer": 5,
           "Azorult": 2
         }
       },
@@ -71561,21 +71561,21 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-06T04:39:42+00:00",
         "infostealer_stats": {
+          "DarkCrystal": 8,
+          "Acreed": 183,
+          "Lumma": 1913,
           "Vidar": 462,
+          "Raccoon": 577,
+          "UNKNOWN": 170,
+          "StealC": 157,
+          "CRYPTBOT": 13,
+          "Taurus": 10,
           "RedLine": 2904,
           "Mystic": 1,
-          "Ficker": 1,
-          "Acreed": 183,
-          "DarkCrystal": 8,
-          "Taurus": 10,
-          "StealC": 157,
-          "Lumma": 1913,
           "Generic Stealer": 3179,
-          "CRYPTBOT": 13,
-          "UNKNOWN": 170,
           "Atomic": 28,
-          "Azorult": 690,
-          "Raccoon": 577
+          "Ficker": 1,
+          "Azorult": 690
         }
       },
       "ransomware": null
@@ -71632,21 +71632,21 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-06T04:39:42+00:00",
         "infostealer_stats": {
+          "DarkCrystal": 8,
+          "Acreed": 183,
+          "Lumma": 1913,
           "Vidar": 462,
+          "Raccoon": 577,
+          "UNKNOWN": 170,
+          "StealC": 157,
+          "CRYPTBOT": 13,
+          "Taurus": 10,
           "RedLine": 2904,
           "Mystic": 1,
-          "Ficker": 1,
-          "Acreed": 183,
-          "DarkCrystal": 8,
-          "Taurus": 10,
-          "StealC": 157,
-          "Lumma": 1913,
           "Generic Stealer": 3179,
-          "CRYPTBOT": 13,
-          "UNKNOWN": 170,
           "Atomic": 28,
-          "Azorult": 690,
-          "Raccoon": 577
+          "Ficker": 1,
+          "Azorult": 690
         }
       },
       "ransomware": null
@@ -71917,14 +71917,14 @@
         "last_employee_compromised": "2026-05-23T18:39:58+00:00",
         "last_user_compromised": "2026-11-07T05:26:30+00:00",
         "infostealer_stats": {
-          "Azorult": 5,
-          "Generic Stealer": 20,
-          "StealC": 5,
           "RedLine": 71,
           "Lumma": 14,
+          "StealC": 5,
+          "Generic Stealer": 20,
+          "Azorult": 5,
           "Vidar": 8,
-          "UNKNOWN": 2,
           "Raccoon": 13,
+          "UNKNOWN": 2,
           "Ficker": 1
         }
       },
@@ -72347,8 +72347,8 @@
         "last_user_compromised": "2024-05-30T19:39:16+00:00",
         "infostealer_stats": {
           "Raccoon": 1,
-          "RedLine": 1,
-          "Generic Stealer": 1
+          "Generic Stealer": 1,
+          "RedLine": 1
         }
       },
       "ransomware": null
@@ -72812,11 +72812,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-12T14:27:06+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 23,
           "Lumma": 17,
           "Azorult": 6,
-          "RedLine": 15,
-          "Raccoon": 4
+          "Generic Stealer": 23,
+          "Raccoon": 4,
+          "RedLine": 15
         }
       },
       "ransomware": null
@@ -72858,9 +72858,9 @@
         "last_user_compromised": "2026-09-08T13:07:00+00:00",
         "infostealer_stats": {
           "Vidar": 2,
-          "StealC": 6,
+          "RedLine": 7,
           "Lumma": 12,
-          "RedLine": 7
+          "StealC": 6
         }
       },
       "ransomware": null
@@ -73392,13 +73392,13 @@
         "last_employee_compromised": "2026-05-18T16:38:20+00:00",
         "last_user_compromised": "2026-07-11T16:26:01+00:00",
         "infostealer_stats": {
-          "Acreed": 3,
-          "Lumma": 1,
           "Raccoon": 1,
+          "StealC": 4,
+          "RedLine": 3,
           "Vidar": 1,
           "Generic Stealer": 4,
-          "RedLine": 3,
-          "StealC": 4
+          "Acreed": 3,
+          "Lumma": 1
         }
       },
       "ransomware": null
@@ -73478,10 +73478,10 @@
         "last_employee_compromised": "2025-06-01T10:52:43+00:00",
         "last_user_compromised": "2026-06-05T16:00:24+00:00",
         "infostealer_stats": {
-          "Raccoon": 1,
-          "Generic Stealer": 5,
           "RedLine": 18,
-          "StealC": 3
+          "StealC": 3,
+          "Raccoon": 1,
+          "Generic Stealer": 5
         }
       },
       "ransomware": null
@@ -74323,10 +74323,10 @@
         "last_employee_compromised": "2026-03-26T20:10:48+00:00",
         "last_user_compromised": "2026-11-20T13:42:05+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 3,
-          "StealC": 1,
           "Lumma": 1,
-          "RedLine": 2
+          "StealC": 1,
+          "RedLine": 2,
+          "Generic Stealer": 3
         }
       },
       "ransomware": null
@@ -74425,11 +74425,11 @@
         "last_employee_compromised": "2026-06-24T00:00:00+00:00",
         "last_user_compromised": "2026-11-19T18:04:16.135000+00:00",
         "infostealer_stats": {
-          "Azorult": 3,
           "StealC": 1,
+          "Azorult": 3,
+          "RedLine": 13,
           "Raccoon": 2,
-          "Generic Stealer": 6,
-          "RedLine": 13
+          "Generic Stealer": 6
         }
       },
       "ransomware": null
@@ -74579,16 +74579,16 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-05T14:31:41+00:00",
         "infostealer_stats": {
-          "DarkCrystal": 14,
-          "Vidar": 196,
-          "Atomic": 1,
           "Lumma": 860,
+          "DarkCrystal": 14,
           "UNKNOWN": 138,
-          "RedLine": 4949,
           "StealC": 868,
-          "Mystic": 56,
+          "Atomic": 1,
+          "Vidar": 196,
+          "Raccoon": 693,
           "Generic Stealer": 1341,
-          "Raccoon": 693
+          "RedLine": 4949,
+          "Mystic": 56
         }
       },
       "ransomware": null
@@ -75022,13 +75022,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-25T03:19:54+00:00",
         "infostealer_stats": {
-          "Raccoon": 4,
-          "StealC": 1,
           "Azorult": 5,
-          "Vidar": 3,
+          "StealC": 1,
+          "Ficker": 1,
           "RedLine": 11,
+          "Raccoon": 4,
           "Generic Stealer": 12,
-          "Ficker": 1
+          "Vidar": 3
         }
       },
       "ransomware": null
@@ -76065,20 +76065,20 @@
         "last_employee_compromised": "2024-07-28T22:59:30+00:00",
         "last_user_compromised": "2026-11-30T04:46:32+00:00",
         "infostealer_stats": {
-          "Ficker": 2,
-          "UNKNOWN": 9,
-          "RedLine": 244,
-          "Vidar": 37,
-          "Taurus": 1,
-          "CRYPTBOT": 3,
-          "Azorult": 22,
-          "Mystic": 3,
-          "Atomic": 1,
-          "Predator": 1,
-          "StealC": 45,
           "Lumma": 191,
+          "UNKNOWN": 9,
+          "Azorult": 22,
+          "Taurus": 1,
+          "StealC": 45,
+          "CRYPTBOT": 3,
+          "Predator": 1,
+          "Mystic": 3,
+          "Ficker": 2,
+          "Atomic": 1,
           "Generic Stealer": 150,
-          "Raccoon": 104
+          "Raccoon": 104,
+          "Vidar": 37,
+          "RedLine": 244
         }
       },
       "ransomware": null
@@ -76126,16 +76126,16 @@
         "last_employee_compromised": "2025-09-23T00:00:00+00:00",
         "last_user_compromised": "2026-11-23T00:00:00+00:00",
         "infostealer_stats": {
-          "StealC": 9,
-          "Azorult": 20,
-          "UNKNOWN": 15,
-          "CRYPTBOT": 2,
           "Raccoon": 65,
-          "Mystic": 1,
-          "Generic Stealer": 97,
-          "Lumma": 71,
+          "Vidar": 13,
           "RedLine": 152,
-          "Vidar": 13
+          "UNKNOWN": 15,
+          "Mystic": 1,
+          "Azorult": 20,
+          "StealC": 9,
+          "CRYPTBOT": 2,
+          "Lumma": 71,
+          "Generic Stealer": 97
         }
       },
       "ransomware": null
@@ -77173,12 +77173,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-01T00:00:00+00:00",
         "infostealer_stats": {
-          "Raccoon": 3,
-          "Lumma": 1,
+          "Vidar": 2,
           "RedLine": 1,
+          "Raccoon": 3,
           "Generic Stealer": 4,
           "Acreed": 4,
-          "Vidar": 2
+          "Lumma": 1
         }
       },
       "ransomware": null
@@ -78622,14 +78622,14 @@
         "last_employee_compromised": "2026-06-07T12:05:56+00:00",
         "last_user_compromised": "2026-11-30T04:52:02+00:00",
         "infostealer_stats": {
-          "RedLine": 17,
-          "Vidar": 4,
           "Acreed": 14,
-          "StealC": 11,
-          "Raccoon": 3,
           "Lumma": 53,
+          "Generic Stealer": 87,
+          "Raccoon": 3,
+          "StealC": 11,
+          "Vidar": 4,
           "Remus": 10,
-          "Generic Stealer": 87
+          "RedLine": 17
         }
       },
       "ransomware": null
@@ -79641,8 +79641,8 @@
         "infostealer_stats": {
           "RedLine": 4,
           "Lumma": 10,
-          "Generic Stealer": 1,
-          "Raccoon": 3
+          "Raccoon": 3,
+          "Generic Stealer": 1
         }
       },
       "ransomware": null
@@ -79667,12 +79667,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-16T21:26:30+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 1,
-          "StealC": 3,
           "Lumma": 4,
+          "StealC": 3,
           "Raccoon": 1,
-          "RedLine": 11,
-          "Vidar": 2
+          "Generic Stealer": 1,
+          "Vidar": 2,
+          "RedLine": 11
         }
       },
       "ransomware": null
@@ -79697,10 +79697,10 @@
         "last_employee_compromised": "2026-06-23T11:30:18+00:00",
         "last_user_compromised": "2026-10-01T17:05:56+00:00",
         "infostealer_stats": {
-          "Acreed": 2,
-          "Azorult": 2,
+          "Lumma": 2,
           "Generic Stealer": 2,
-          "Lumma": 2
+          "Azorult": 2,
+          "Acreed": 2
         }
       },
       "ransomware": null
@@ -80272,11 +80272,11 @@
         "last_user_compromised": "2026-11-20T13:19:46+00:00",
         "infostealer_stats": {
           "Generic Stealer": 25,
-          "StealC": 7,
+          "RedLine": 66,
           "CRYPTBOT": 1,
+          "StealC": 7,
           "Lumma": 16,
           "Vidar": 6,
-          "RedLine": 66,
           "Raccoon": 16
         }
       },
@@ -81868,8 +81868,8 @@
         "last_user_compromised": "2026-06-14T00:00:00+00:00",
         "infostealer_stats": {
           "RedLine": 1,
-          "Raccoon": 1,
-          "Lumma": 2
+          "Lumma": 2,
+          "Raccoon": 1
         }
       },
       "ransomware": null
@@ -82507,15 +82507,15 @@
         "last_user_compromised": "2026-10-05T15:09:48+00:00",
         "infostealer_stats": {
           "StealC": 12,
-          "Acreed": 1,
-          "Generic Stealer": 36,
-          "Vidar": 3,
-          "RedLine": 80,
-          "DarkCrystal": 1,
-          "UNKNOWN": 4,
-          "Azorult": 4,
           "Lumma": 32,
-          "Raccoon": 18
+          "Raccoon": 18,
+          "Acreed": 1,
+          "Vidar": 3,
+          "Generic Stealer": 36,
+          "Azorult": 4,
+          "DarkCrystal": 1,
+          "RedLine": 80,
+          "UNKNOWN": 4
         }
       },
       "ransomware": null
@@ -82840,15 +82840,15 @@
         "last_employee_compromised": "2026-07-12T00:00:00+00:00",
         "last_user_compromised": "2026-11-23T17:07:30+00:00",
         "infostealer_stats": {
-          "Vidar": 30,
-          "Raccoon": 48,
-          "RedLine": 134,
-          "UNKNOWN": 1,
-          "StealC": 14,
           "Lumma": 75,
           "Acreed": 1,
           "Azorult": 8,
-          "Generic Stealer": 65
+          "Generic Stealer": 65,
+          "StealC": 14,
+          "Raccoon": 48,
+          "RedLine": 134,
+          "Vidar": 30,
+          "UNKNOWN": 1
         }
       },
       "ransomware": null
@@ -82919,24 +82919,24 @@
         "last_employee_compromised": "2026-09-21T22:50:24+00:00",
         "last_user_compromised": "2026-12-02T21:28:25+00:00",
         "infostealer_stats": {
+          "Taurus": 3,
+          "Acreed": 220,
+          "RedLine": 7795,
+          "Atomic": 14,
+          "UNKNOWN": 198,
+          "Ficker": 8,
+          "Mystic": 21,
           "Lumma": 2634,
           "Predator": 13,
-          "UNKNOWN": 198,
-          "RedLine": 7795,
-          "Generic Stealer": 2975,
           "StealC": 731,
-          "Remus": 34,
-          "Atomic": 14,
-          "Aura Stealer": 1,
-          "Ficker": 8,
-          "Raccoon": 1018,
-          "Azorult": 92,
-          "Taurus": 3,
-          "Mystic": 21,
-          "CRYPTBOT": 3,
           "Vidar": 612,
+          "Remus": 34,
+          "CRYPTBOT": 3,
+          "Raccoon": 1018,
           "KPOT": 1,
-          "Acreed": 220
+          "Aura Stealer": 1,
+          "Generic Stealer": 2975,
+          "Azorult": 92
         }
       },
       "ransomware": null
@@ -83913,17 +83913,17 @@
         "last_employee_compromised": "2026-10-25T12:35:26+00:00",
         "last_user_compromised": "2026-11-28T09:29:20+00:00",
         "infostealer_stats": {
+          "Lumma": 188,
           "Acreed": 4,
+          "Vidar": 29,
           "Raccoon": 52,
           "Atomic": 3,
           "UNKNOWN": 19,
           "Generic Stealer": 140,
           "Taurus": 1,
           "RedLine": 203,
-          "Lumma": 188,
           "Azorult": 24,
-          "StealC": 21,
-          "Vidar": 29
+          "StealC": 21
         }
       },
       "ransomware": {
@@ -83976,8 +83976,8 @@
         "infostealer_stats": {
           "Generic Stealer": 2,
           "RedLine": 1,
-          "Lumma": 2,
-          "Vidar": 1
+          "Vidar": 1,
+          "Lumma": 2
         }
       },
       "ransomware": null
@@ -85492,19 +85492,19 @@
         "last_employee_compromised": "2026-11-15T05:46:00+00:00",
         "last_user_compromised": "2026-11-19T23:32:48+00:00",
         "infostealer_stats": {
-          "Raccoon": 37,
-          "RedLine": 109,
-          "Azorult": 67,
-          "Vidar": 11,
-          "Lumma": 72,
-          "Taurus": 1,
-          "CRYPTBOT": 2,
-          "Atomic": 2,
-          "Generic Stealer": 125,
-          "Acreed": 2,
-          "Ficker": 1,
           "StealC": 11,
-          "UNKNOWN": 6
+          "UNKNOWN": 6,
+          "Azorult": 67,
+          "Acreed": 2,
+          "Atomic": 2,
+          "Taurus": 1,
+          "Generic Stealer": 125,
+          "CRYPTBOT": 2,
+          "Lumma": 72,
+          "Raccoon": 37,
+          "Ficker": 1,
+          "Vidar": 11,
+          "RedLine": 109
         }
       },
       "ransomware": null
@@ -85771,10 +85771,10 @@
         "last_user_compromised": "2026-07-24T17:37:00+00:00",
         "infostealer_stats": {
           "Generic Stealer": 5,
-          "Azorult": 2,
-          "Raccoon": 2,
           "RedLine": 18,
-          "Lumma": 2
+          "Raccoon": 2,
+          "Lumma": 2,
+          "Azorult": 2
         }
       },
       "ransomware": null
@@ -85978,13 +85978,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-05T21:42:36+00:00",
         "infostealer_stats": {
-          "StealC": 2,
-          "RedLine": 23,
-          "Generic Stealer": 9,
-          "Vidar": 2,
-          "CRYPTBOT": 1,
+          "Lumma": 9,
           "Raccoon": 2,
-          "Lumma": 9
+          "Generic Stealer": 9,
+          "RedLine": 23,
+          "StealC": 2,
+          "CRYPTBOT": 1,
+          "Vidar": 2
         }
       },
       "ransomware": null
@@ -86054,13 +86054,13 @@
         "last_employee_compromised": "2025-02-05T20:35:48+00:00",
         "last_user_compromised": "2026-11-10T13:07:42+00:00",
         "infostealer_stats": {
-          "Vidar": 1,
-          "Raccoon": 7,
-          "RedLine": 18,
           "Azorult": 1,
           "Lumma": 9,
+          "RedLine": 18,
+          "Generic Stealer": 6,
+          "Raccoon": 7,
           "StealC": 4,
-          "Generic Stealer": 6
+          "Vidar": 1
         }
       },
       "ransomware": null
@@ -86085,12 +86085,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-13T10:59:30+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 11,
+          "Vidar": 3,
+          "RedLine": 27,
+          "StealC": 9,
           "Raccoon": 5,
           "Lumma": 10,
-          "StealC": 9,
-          "Vidar": 3,
-          "RedLine": 27
+          "Generic Stealer": 11
         }
       },
       "ransomware": null
@@ -86411,14 +86411,14 @@
         "last_employee_compromised": "2025-05-21T05:44:20+00:00",
         "last_user_compromised": "2026-11-18T14:34:34+00:00",
         "infostealer_stats": {
-          "Lumma": 10,
-          "Raccoon": 13,
-          "Azorult": 5,
-          "RedLine": 40,
-          "Generic Stealer": 21,
-          "UNKNOWN": 1,
+          "Vidar": 3,
           "StealC": 3,
-          "Vidar": 3
+          "RedLine": 40,
+          "UNKNOWN": 1,
+          "Lumma": 10,
+          "Azorult": 5,
+          "Generic Stealer": 21,
+          "Raccoon": 13
         }
       },
       "ransomware": null
@@ -86444,8 +86444,8 @@
         "last_user_compromised": "2026-11-16T03:08:44+00:00",
         "infostealer_stats": {
           "RedLine": 6,
-          "Generic Stealer": 3,
-          "Lumma": 8
+          "Lumma": 8,
+          "Generic Stealer": 3
         }
       },
       "ransomware": null
@@ -87376,13 +87376,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-19T22:26:48+00:00",
         "infostealer_stats": {
-          "Azorult": 2,
           "Vidar": 2,
+          "Azorult": 2,
+          "Raccoon": 2,
           "Lumma": 3,
           "Generic Stealer": 4,
-          "UNKNOWN": 2,
           "RedLine": 20,
-          "Raccoon": 2
+          "UNKNOWN": 2
         }
       },
       "ransomware": null
@@ -87407,18 +87407,18 @@
         "last_employee_compromised": "2026-11-23T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T22:19:31+00:00",
         "infostealer_stats": {
-          "CRYPTBOT": 56,
-          "racoon": 181,
-          "KPOT": 1,
-          "Taurus": 6,
-          "Raccoon": 1585,
-          "RedLine": 6209,
-          "UNKNOWN": 567,
-          "Azorult": 175,
           "Redline": 1790,
-          "Vidar": 676,
+          "Azorult": 175,
+          "UNKNOWN": 567,
+          "RedLine": 6209,
+          "CRYPTBOT": 56,
+          "Raccoon": 1585,
+          "Predator": 2,
+          "racoon": 181,
+          "Taurus": 6,
+          "KPOT": 1,
           "Ficker": 17,
-          "Predator": 2
+          "Vidar": 676
         }
       },
       "ransomware": null
@@ -87443,24 +87443,24 @@
         "last_employee_compromised": "2026-09-25T00:00:00+00:00",
         "last_user_compromised": "2026-12-06T05:04:42+00:00",
         "infostealer_stats": {
-          "Predator": 38,
-          "DarkCrystal": 57,
-          "Mystic": 58,
-          "Generic Stealer": 10756,
-          "UNKNOWN": 909,
-          "RedLine": 16461,
-          "Raccoon": 5042,
-          "Lumma": 8991,
-          "Vidar": 2434,
-          "Taurus": 59,
-          "Atomic": 67,
-          "Aura Stealer": 7,
-          "Azorult": 2417,
           "KPOT": 4,
-          "CRYPTBOT": 172,
-          "Acreed": 963,
+          "Aura Stealer": 7,
+          "Atomic": 67,
+          "Predator": 38,
+          "Taurus": 59,
+          "Vidar": 2434,
+          "Lumma": 8991,
+          "Raccoon": 5042,
+          "RedLine": 16461,
+          "UNKNOWN": 909,
+          "Generic Stealer": 10756,
+          "Mystic": 58,
+          "DarkCrystal": 57,
           "StealC": 1525,
-          "Ficker": 40
+          "Azorult": 2417,
+          "Ficker": 40,
+          "CRYPTBOT": 172,
+          "Acreed": 963
         }
       },
       "ransomware": null
@@ -87547,9 +87547,9 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-04-20T20:04:18+00:00",
         "infostealer_stats": {
+          "Lumma": 5,
           "RedLine": 6,
-          "racoon": 1,
-          "Lumma": 5
+          "racoon": 1
         }
       },
       "ransomware": null
@@ -87916,12 +87916,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-16T23:07:07.995000+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 3,
           "Raccoon": 6,
           "RedLine": 8,
-          "Azorult": 4,
           "Lumma": 4,
-          "StealC": 2
+          "StealC": 2,
+          "Generic Stealer": 3,
+          "Azorult": 4
         }
       },
       "ransomware": null
@@ -88756,10 +88756,10 @@
         "last_employee_compromised": "2022-01-08T10:38:26+00:00",
         "last_user_compromised": "2026-10-13T09:35:58+00:00",
         "infostealer_stats": {
-          "RedLine": 5,
+          "Generic Stealer": 4,
           "Lumma": 1,
-          "Raccoon": 2,
-          "Generic Stealer": 4
+          "RedLine": 5,
+          "Raccoon": 2
         }
       },
       "ransomware": null
@@ -88861,16 +88861,16 @@
         "last_employee_compromised": "2026-10-06T13:57:34+00:00",
         "last_user_compromised": "2026-11-25T03:19:54+00:00",
         "infostealer_stats": {
-          "RedLine": 84,
-          "UNKNOWN": 4,
-          "StealC": 2,
           "Lumma": 22,
-          "Generic Stealer": 40,
-          "CRYPTBOT": 1,
-          "Vidar": 8,
           "Mystic": 1,
-          "Raccoon": 15,
-          "Azorult": 21
+          "CRYPTBOT": 1,
+          "RedLine": 84,
+          "Azorult": 21,
+          "UNKNOWN": 4,
+          "Vidar": 8,
+          "Generic Stealer": 40,
+          "StealC": 2,
+          "Raccoon": 15
         }
       },
       "ransomware": null
@@ -89098,10 +89098,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2025-10-21T00:00:00+00:00",
         "infostealer_stats": {
-          "Azorult": 1,
           "Raccoon": 2,
-          "StealC": 1,
+          "Azorult": 1,
           "Lumma": 16,
+          "StealC": 1,
           "Generic Stealer": 4
         }
       },
@@ -89583,21 +89583,21 @@
         "last_employee_compromised": "2026-11-19T23:32:48+00:00",
         "last_user_compromised": "2026-12-01T00:12:51+00:00",
         "infostealer_stats": {
-          "Mystic": 2,
-          "RedLine": 380,
-          "CRYPTBOT": 6,
-          "Vidar": 50,
-          "Acreed": 9,
-          "Generic Stealer": 317,
-          "Ficker": 1,
-          "StealC": 58,
-          "Lumma": 403,
-          "Predator": 1,
-          "Atomic": 5,
           "Raccoon": 154,
-          "Azorult": 17,
+          "RedLine": 380,
+          "Taurus": 1,
           "UNKNOWN": 7,
-          "Taurus": 1
+          "Ficker": 1,
+          "Generic Stealer": 317,
+          "Predator": 1,
+          "Lumma": 403,
+          "Mystic": 2,
+          "Acreed": 9,
+          "CRYPTBOT": 6,
+          "Atomic": 5,
+          "StealC": 58,
+          "Vidar": 50,
+          "Azorult": 17
         }
       },
       "ransomware": null
@@ -90217,13 +90217,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-03T14:23:30+00:00",
         "infostealer_stats": {
-          "Acreed": 3,
-          "Azorult": 3,
           "Lumma": 7,
-          "Raccoon": 3,
+          "Acreed": 3,
           "Generic Stealer": 10,
           "Vidar": 1,
-          "RedLine": 12
+          "Azorult": 3,
+          "RedLine": 12,
+          "Raccoon": 3
         }
       },
       "ransomware": null
@@ -90410,13 +90410,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-02T18:02:29.782000+00:00",
         "infostealer_stats": {
-          "Vidar": 2,
+          "Generic Stealer": 7,
           "Taurus": 1,
+          "Atomic": 1,
+          "Raccoon": 2,
+          "Vidar": 2,
           "StealC": 2,
           "Lumma": 7,
-          "Generic Stealer": 7,
-          "Raccoon": 2,
-          "Atomic": 1,
           "RedLine": 8,
           "Azorult": 2
         }
@@ -90610,18 +90610,18 @@
         "last_employee_compromised": "2026-10-02T01:17:08+00:00",
         "last_user_compromised": "2026-11-27T16:17:04+00:00",
         "infostealer_stats": {
-          "DarkCrystal": 1,
-          "Acreed": 5,
           "Atomic": 6,
-          "UNKNOWN": 8,
-          "CRYPTBOT": 5,
           "Azorult": 38,
           "RedLine": 414,
-          "Raccoon": 106,
-          "StealC": 57,
           "Lumma": 327,
+          "CRYPTBOT": 5,
+          "Raccoon": 106,
+          "UNKNOWN": 8,
           "Vidar": 36,
-          "Generic Stealer": 331
+          "StealC": 57,
+          "DarkCrystal": 1,
+          "Generic Stealer": 331,
+          "Acreed": 5
         }
       },
       "ransomware": null
@@ -90839,20 +90839,20 @@
         "last_employee_compromised": "2026-09-13T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "UNKNOWN": 30,
           "Raccoon": 370,
-          "DarkCrystal": 16,
-          "Generic Stealer": 644,
-          "Vidar": 144,
-          "Mystic": 4,
-          "Acreed": 31,
-          "RedLine": 1242,
-          "StealC": 178,
-          "Ficker": 1,
-          "CRYPTBOT": 1,
-          "Atomic": 3,
+          "UNKNOWN": 30,
           "Lumma": 665,
-          "Azorult": 12
+          "CRYPTBOT": 1,
+          "StealC": 178,
+          "Acreed": 31,
+          "Generic Stealer": 644,
+          "Mystic": 4,
+          "Vidar": 144,
+          "Azorult": 12,
+          "DarkCrystal": 16,
+          "Atomic": 3,
+          "Ficker": 1,
+          "RedLine": 1242
         }
       },
       "ransomware": {
@@ -90954,9 +90954,9 @@
         "last_employee_compromised": "2020-11-26T20:12:55+00:00",
         "last_user_compromised": "2026-08-19T00:00:00+00:00",
         "infostealer_stats": {
-          "Vidar": 3,
+          "Azorult": 1,
           "Generic Stealer": 1,
-          "Azorult": 1
+          "Vidar": 3
         }
       },
       "ransomware": null
@@ -91025,9 +91025,9 @@
         "last_user_compromised": "2026-08-19T00:00:00+00:00",
         "infostealer_stats": {
           "Lumma": 2,
+          "Azorult": 1,
           "Raccoon": 2,
-          "Generic Stealer": 1,
-          "Azorult": 1
+          "Generic Stealer": 1
         }
       },
       "ransomware": {
@@ -91732,8 +91732,8 @@
         "last_employee_compromised": "2026-09-21T21:27:54+00:00",
         "last_user_compromised": "2026-10-05T08:09:40+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 9,
           "RedLine": 30,
+          "Generic Stealer": 9,
           "Azorult": 2,
           "StealC": 5,
           "Lumma": 15,
@@ -91924,22 +91924,22 @@
         "last_employee_compromised": "2026-04-28T00:10:44.604000+00:00",
         "last_user_compromised": "2026-12-01T20:13:13+00:00",
         "infostealer_stats": {
-          "DarkCrystal": 7,
-          "Predator": 4,
-          "RedLine": 2521,
-          "Generic Stealer": 2392,
+          "Vidar": 272,
           "Raccoon": 751,
-          "Aura Stealer": 2,
-          "Azorult": 179,
-          "Acreed": 207,
-          "CRYPTBOT": 24,
-          "UNKNOWN": 104,
           "Remus": 40,
+          "UNKNOWN": 104,
+          "CRYPTBOT": 24,
+          "Acreed": 207,
+          "RedLine": 2521,
+          "Azorult": 179,
+          "Aura Stealer": 2,
+          "Generic Stealer": 2392,
+          "Predator": 4,
+          "DarkCrystal": 7,
+          "StealC": 473,
           "Lumma": 2542,
           "Mystic": 8,
-          "Atomic": 73,
-          "Vidar": 272,
-          "StealC": 473
+          "Atomic": 73
         }
       },
       "ransomware": null
@@ -92759,8 +92759,8 @@
         "last_user_compromised": "2024-06-05T11:40:54+00:00",
         "infostealer_stats": {
           "StealC": 1,
-          "Lumma": 1,
-          "Vidar": 1
+          "Vidar": 1,
+          "Lumma": 1
         }
       },
       "ransomware": {
@@ -93518,19 +93518,19 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-12-04T00:00:00+00:00",
         "infostealer_stats": {
-          "Lumma": 1123,
-          "CRYPTBOT": 4,
-          "Generic Stealer": 1533,
           "StealC": 99,
-          "Raccoon": 278,
-          "DarkCrystal": 5,
-          "Azorult": 453,
-          "UNKNOWN": 85,
-          "Atomic": 4,
-          "Acreed": 37,
-          "Mystic": 6,
           "RedLine": 1298,
-          "Vidar": 164
+          "Mystic": 6,
+          "Acreed": 37,
+          "UNKNOWN": 85,
+          "Azorult": 453,
+          "Atomic": 4,
+          "Raccoon": 278,
+          "CRYPTBOT": 4,
+          "Vidar": 164,
+          "Generic Stealer": 1533,
+          "Lumma": 1123,
+          "DarkCrystal": 5
         }
       },
       "ransomware": null
@@ -94867,13 +94867,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-11-07T08:48:36+00:00",
         "infostealer_stats": {
-          "Raccoon": 10,
+          "StealC": 2,
+          "UNKNOWN": 2,
+          "Lumma": 3,
           "Azorult": 8,
           "Generic Stealer": 7,
-          "Lumma": 3,
-          "UNKNOWN": 2,
           "Vidar": 1,
-          "StealC": 2,
+          "Raccoon": 10,
           "RedLine": 17
         }
       },
@@ -95057,19 +95057,19 @@
         "last_employee_compromised": "2026-11-19T23:32:48+00:00",
         "last_user_compromised": "2026-11-29T16:50:30+00:00",
         "infostealer_stats": {
-          "Vidar": 70,
-          "Azorult": 216,
-          "Acreed": 15,
           "UNKNOWN": 20,
+          "CRYPTBOT": 1,
+          "Lumma": 280,
+          "Acreed": 15,
+          "Atomic": 1,
+          "Azorult": 216,
+          "DarkCrystal": 1,
+          "Raccoon": 89,
+          "Vidar": 70,
+          "StealC": 18,
           "Taurus": 1,
           "RedLine": 369,
-          "Lumma": 280,
-          "StealC": 18,
-          "Raccoon": 89,
-          "DarkCrystal": 1,
-          "CRYPTBOT": 1,
-          "Generic Stealer": 538,
-          "Atomic": 1
+          "Generic Stealer": 538
         }
       },
       "ransomware": null
@@ -95193,11 +95193,11 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-20T00:00:00+00:00",
         "infostealer_stats": {
-          "StealC": 2,
           "Generic Stealer": 2,
           "Lumma": 3,
-          "Azorult": 3,
-          "RedLine": 6
+          "StealC": 2,
+          "RedLine": 6,
+          "Azorult": 3
         }
       },
       "ransomware": null
@@ -95489,21 +95489,21 @@
         "last_employee_compromised": "2026-11-10T00:00:00+00:00",
         "last_user_compromised": "2026-11-30T04:41:02+00:00",
         "infostealer_stats": {
-          "DarkCrystal": 13,
-          "UNKNOWN": 101,
-          "RedLine": 1691,
-          "Ficker": 3,
-          "Raccoon": 451,
           "Azorult": 35,
-          "Mystic": 3,
-          "Atomic": 3,
+          "DarkCrystal": 13,
+          "Raccoon": 451,
+          "Ficker": 3,
+          "Vidar": 197,
+          "UNKNOWN": 101,
+          "Predator": 3,
+          "Lumma": 1052,
           "Generic Stealer": 1045,
           "CRYPTBOT": 4,
+          "Mystic": 3,
           "StealC": 357,
+          "RedLine": 1691,
           "Acreed": 24,
-          "Predator": 3,
-          "Vidar": 197,
-          "Lumma": 1052
+          "Atomic": 3
         }
       },
       "ransomware": null
@@ -95616,18 +95616,18 @@
         "last_employee_compromised": "2026-11-13T05:44:32+00:00",
         "last_user_compromised": "2026-11-30T04:48:46+00:00",
         "infostealer_stats": {
-          "DarkCrystal": 1,
-          "Vidar": 57,
-          "Raccoon": 131,
-          "Taurus": 7,
+          "Generic Stealer": 384,
           "Lumma": 423,
           "Azorult": 199,
-          "StealC": 25,
-          "RedLine": 1144,
-          "Generic Stealer": 384,
           "UNKNOWN": 45,
           "CRYPTBOT": 4,
-          "Atomic": 2
+          "DarkCrystal": 1,
+          "Atomic": 2,
+          "RedLine": 1144,
+          "StealC": 25,
+          "Taurus": 7,
+          "Raccoon": 131,
+          "Vidar": 57
         }
       },
       "ransomware": null
@@ -97049,9 +97049,9 @@
         "last_user_compromised": "2026-09-27T13:21:54+00:00",
         "infostealer_stats": {
           "Lumma": 1,
-          "RedLine": 4,
           "Raccoon": 5,
-          "UNKNOWN": 1
+          "UNKNOWN": 1,
+          "RedLine": 4
         }
       },
       "ransomware": null
@@ -97743,13 +97743,13 @@
         "last_employee_compromised": "2026-11-22T23:15:00+00:00",
         "last_user_compromised": "2026-05-21T00:00:00+00:00",
         "infostealer_stats": {
-          "Azorult": 1,
-          "Generic Stealer": 25,
-          "Lumma": 26,
-          "StealC": 7,
           "RedLine": 64,
+          "StealC": 7,
+          "Azorult": 1,
+          "Lumma": 26,
           "Vidar": 4,
-          "Raccoon": 15
+          "Raccoon": 15,
+          "Generic Stealer": 25
         }
       },
       "ransomware": {
@@ -97777,15 +97777,15 @@
         "last_employee_compromised": "2025-12-25T20:33:33+00:00",
         "last_user_compromised": "2026-11-13T05:25:46+00:00",
         "infostealer_stats": {
-          "Lumma": 22,
-          "Vidar": 10,
-          "Acreed": 6,
-          "Raccoon": 8,
-          "RedLine": 31,
           "Remus": 2,
-          "StealC": 3,
+          "RedLine": 31,
+          "Vidar": 10,
+          "Lumma": 22,
           "Generic Stealer": 39,
-          "Azorult": 5
+          "Azorult": 5,
+          "StealC": 3,
+          "Raccoon": 8,
+          "Acreed": 6
         }
       },
       "ransomware": null
@@ -98202,13 +98202,13 @@
         "last_employee_compromised": "2026-11-12T18:07:28+00:00",
         "last_user_compromised": "2026-10-15T07:38:10.616000+00:00",
         "infostealer_stats": {
+          "Vidar": 4,
           "StealC": 3,
           "UNKNOWN": 9,
+          "RedLine": 84,
+          "Raccoon": 14,
           "Azorult": 37,
           "Generic Stealer": 50,
-          "Vidar": 4,
-          "Raccoon": 14,
-          "RedLine": 84,
           "Lumma": 34
         }
       },
@@ -98234,19 +98234,19 @@
         "last_employee_compromised": "2026-11-22T04:26:00+00:00",
         "last_user_compromised": "2026-11-30T04:49:06+00:00",
         "infostealer_stats": {
-          "Azorult": 321,
-          "RedLine": 1108,
-          "Lumma": 874,
-          "StealC": 75,
-          "UNKNOWN": 41,
           "CRYPTBOT": 1,
-          "Taurus": 2,
-          "Raccoon": 234,
-          "DarkCrystal": 4,
           "Acreed": 22,
-          "Generic Stealer": 1110,
+          "DarkCrystal": 4,
+          "Taurus": 2,
+          "UNKNOWN": 41,
+          "StealC": 75,
+          "Lumma": 874,
+          "RedLine": 1108,
+          "Atomic": 9,
           "Vidar": 139,
-          "Atomic": 9
+          "Raccoon": 234,
+          "Generic Stealer": 1110,
+          "Azorult": 321
         }
       },
       "ransomware": null
@@ -98297,10 +98297,10 @@
         "last_employee_compromised": "2026-10-26T04:12:42+00:00",
         "last_user_compromised": "2024-02-13T16:20:09+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 2,
+          "Azorult": 2,
           "RedLine": 2,
-          "StealC": 2,
-          "Azorult": 2
+          "Generic Stealer": 2,
+          "StealC": 2
         }
       },
       "ransomware": {
@@ -98441,13 +98441,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2022-10-30T15:06:12+00:00",
         "infostealer_stats": {
-          "Taurus": 1,
-          "Ficker": 1,
-          "Vidar": 5,
-          "Azorult": 10,
           "UNKNOWN": 1,
+          "Vidar": 5,
+          "Taurus": 1,
+          "Azorult": 10,
           "RedLine": 20,
-          "Raccoon": 17
+          "Raccoon": 17,
+          "Ficker": 1
         }
       },
       "ransomware": null
@@ -98472,21 +98472,21 @@
         "last_employee_compromised": "2026-11-01T21:33:01+00:00",
         "last_user_compromised": "2026-12-01T23:34:47+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 1372,
-          "Acreed": 23,
-          "Mystic": 5,
-          "StealC": 244,
-          "Ficker": 5,
+          "Predator": 6,
+          "Atomic": 27,
           "Lumma": 1511,
           "UNKNOWN": 61,
-          "Azorult": 154,
-          "Predator": 6,
-          "Raccoon": 486,
-          "RedLine": 1803,
-          "CRYPTBOT": 13,
-          "Vidar": 200,
           "Taurus": 5,
-          "Atomic": 27
+          "Mystic": 5,
+          "CRYPTBOT": 13,
+          "Raccoon": 486,
+          "StealC": 244,
+          "Ficker": 5,
+          "Acreed": 23,
+          "Vidar": 200,
+          "RedLine": 1803,
+          "Azorult": 154,
+          "Generic Stealer": 1372
         }
       },
       "ransomware": null
@@ -98534,13 +98534,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-05T15:09:04+00:00",
         "infostealer_stats": {
-          "Azorult": 3,
-          "Generic Stealer": 2,
-          "StealC": 1,
-          "Vidar": 2,
-          "Lumma": 7,
           "Raccoon": 4,
-          "RedLine": 6
+          "RedLine": 6,
+          "Lumma": 7,
+          "Vidar": 2,
+          "Azorult": 3,
+          "StealC": 1,
+          "Generic Stealer": 2
         }
       },
       "ransomware": null
@@ -98756,12 +98756,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-17T11:54:56+00:00",
         "infostealer_stats": {
-          "Vidar": 2,
           "Lumma": 7,
+          "StealC": 5,
+          "RedLine": 10,
           "Generic Stealer": 6,
           "Azorult": 3,
-          "RedLine": 10,
-          "StealC": 5
+          "Vidar": 2
         }
       },
       "ransomware": null
@@ -98844,10 +98844,10 @@
         "last_user_compromised": "2026-04-13T11:53:38.567000+00:00",
         "infostealer_stats": {
           "RedLine": 11,
-          "Vidar": 1,
-          "Generic Stealer": 3,
           "Lumma": 12,
-          "StealC": 1
+          "StealC": 1,
+          "Vidar": 1,
+          "Generic Stealer": 3
         }
       },
       "ransomware": null
@@ -98908,15 +98908,15 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-09T14:22:28+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 31,
-          "Lumma": 16,
-          "StealC": 11,
-          "Vidar": 3,
-          "Azorult": 6,
           "Raccoon": 5,
           "UNKNOWN": 1,
+          "RedLine": 19,
           "CRYPTBOT": 1,
-          "RedLine": 19
+          "Generic Stealer": 31,
+          "Azorult": 6,
+          "Vidar": 3,
+          "StealC": 11,
+          "Lumma": 16
         }
       },
       "ransomware": {
@@ -101420,12 +101420,12 @@
         "last_employee_compromised": "2024-04-27T23:43:02+00:00",
         "last_user_compromised": "2025-10-06T21:43:25+00:00",
         "infostealer_stats": {
+          "Lumma": 2,
+          "Generic Stealer": 4,
           "Raccoon": 1,
-          "RedLine": 3,
           "StealC": 2,
           "UNKNOWN": 1,
-          "Generic Stealer": 4,
-          "Lumma": 2
+          "RedLine": 3
         }
       },
       "ransomware": null
@@ -101604,18 +101604,18 @@
         "last_employee_compromised": "2026-07-24T00:00:00+00:00",
         "last_user_compromised": "2026-11-30T04:14:06+00:00",
         "infostealer_stats": {
-          "StealC": 40,
-          "Ficker": 1,
-          "Lumma": 115,
-          "Generic Stealer": 141,
-          "RedLine": 260,
-          "Mystic": 2,
           "DarkCrystal": 3,
-          "CRYPTBOT": 3,
-          "Azorult": 7,
-          "UNKNOWN": 10,
+          "Vidar": 22,
+          "Lumma": 115,
           "Raccoon": 89,
-          "Vidar": 22
+          "UNKNOWN": 10,
+          "CRYPTBOT": 3,
+          "Generic Stealer": 141,
+          "StealC": 40,
+          "Mystic": 2,
+          "Ficker": 1,
+          "RedLine": 260,
+          "Azorult": 7
         }
       },
       "ransomware": null
@@ -103000,21 +103000,21 @@
         "last_employee_compromised": "2026-10-17T12:48:28+00:00",
         "last_user_compromised": "2026-11-30T04:45:00+00:00",
         "infostealer_stats": {
-          "Lumma": 994,
           "StealC": 127,
-          "DarkCrystal": 7,
-          "Azorult": 201,
-          "Raccoon": 628,
-          "Ficker": 1,
-          "RedLine": 1243,
           "Atomic": 2,
           "Vidar": 177,
-          "CRYPTBOT": 11,
+          "DarkCrystal": 7,
           "Mystic": 5,
           "UNKNOWN": 74,
-          "Generic Stealer": 700,
           "Taurus": 4,
-          "Acreed": 7
+          "Acreed": 7,
+          "Raccoon": 628,
+          "Azorult": 201,
+          "Ficker": 1,
+          "RedLine": 1243,
+          "CRYPTBOT": 11,
+          "Lumma": 994,
+          "Generic Stealer": 700
         }
       },
       "ransomware": null
@@ -104349,8 +104349,8 @@
         "last_user_compromised": "2023-10-05T05:23:50+00:00",
         "infostealer_stats": {
           "Lumma": 3,
-          "Generic Stealer": 2,
-          "Azorult": 2
+          "Azorult": 2,
+          "Generic Stealer": 2
         }
       },
       "ransomware": {
@@ -104378,10 +104378,10 @@
         "last_employee_compromised": "2022-02-09T13:18:15+00:00",
         "last_user_compromised": "2026-07-28T18:47:00+00:00",
         "infostealer_stats": {
-          "RedLine": 4,
           "Vidar": 2,
-          "Lumma": 1,
           "Raccoon": 2,
+          "RedLine": 4,
+          "Lumma": 1,
           "Azorult": 1
         }
       },
@@ -104554,10 +104554,10 @@
         "last_employee_compromised": "2024-07-19T15:54:08.406000+00:00",
         "last_user_compromised": "2026-06-11T16:39:00+00:00",
         "infostealer_stats": {
+          "Generic Stealer": 6,
           "RedLine": 2,
-          "Lumma": 2,
           "Azorult": 2,
-          "Generic Stealer": 6
+          "Lumma": 2
         }
       },
       "ransomware": {
@@ -105151,14 +105151,14 @@
         "last_user_compromised": "2026-11-16T07:45:17+00:00",
         "infostealer_stats": {
           "Vidar": 9,
-          "Raccoon": 26,
-          "RedLine": 108,
+          "Lumma": 28,
           "CRYPTBOT": 1,
           "Azorult": 31,
-          "Generic Stealer": 50,
-          "Lumma": 28,
+          "UNKNOWN": 5,
           "StealC": 8,
-          "UNKNOWN": 5
+          "Generic Stealer": 50,
+          "Raccoon": 26,
+          "RedLine": 108
         }
       },
       "ransomware": {
@@ -105210,11 +105210,11 @@
         "last_user_compromised": "2026-11-15T10:33:16+00:00",
         "infostealer_stats": {
           "Generic Stealer": 1,
-          "StealC": 1,
-          "RedLine": 17,
           "Lumma": 2,
           "Mystic": 1,
-          "Raccoon": 3
+          "RedLine": 17,
+          "Raccoon": 3,
+          "StealC": 1
         }
       },
       "ransomware": null
@@ -105461,9 +105461,9 @@
         "last_employee_compromised": "2024-08-29T15:01:01+00:00",
         "last_user_compromised": "2026-10-18T18:16:16+00:00",
         "infostealer_stats": {
+          "Acreed": 1,
           "Generic Stealer": 1,
-          "Lumma": 3,
-          "Acreed": 1
+          "Lumma": 3
         }
       },
       "ransomware": {
@@ -105491,10 +105491,10 @@
         "last_employee_compromised": "2023-08-18T00:00:00+00:00",
         "last_user_compromised": "2026-07-25T00:00:00+00:00",
         "infostealer_stats": {
+          "RedLine": 3,
           "racoon": 2,
           "Raccoon": 1,
-          "Azorult": 1,
-          "RedLine": 3
+          "Azorult": 1
         }
       },
       "ransomware": null
@@ -105571,10 +105571,10 @@
         "last_employee_compromised": "2026-06-23T11:30:18+00:00",
         "last_user_compromised": "2026-10-01T17:05:56+00:00",
         "infostealer_stats": {
-          "Acreed": 2,
-          "Azorult": 2,
+          "Lumma": 2,
           "Generic Stealer": 2,
-          "Lumma": 2
+          "Azorult": 2,
+          "Acreed": 2
         }
       },
       "ransomware": null
@@ -105724,13 +105724,13 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-04T22:40:05+00:00",
         "infostealer_stats": {
-          "Azorult": 1,
           "Generic Stealer": 1,
-          "Vidar": 2,
-          "RedLine": 16,
           "Raccoon": 7,
+          "RedLine": 16,
           "Lumma": 6,
-          "StealC": 2
+          "Vidar": 2,
+          "StealC": 2,
+          "Azorult": 1
         }
       },
       "ransomware": null
@@ -106079,18 +106079,18 @@
         "last_employee_compromised": "2025-10-18T07:21:00+00:00",
         "last_user_compromised": "2026-11-26T04:10:12+00:00",
         "infostealer_stats": {
-          "Atomic": 1,
           "StealC": 9,
-          "UNKNOWN": 9,
           "Lumma": 146,
-          "Generic Stealer": 284,
           "Azorult": 107,
           "Acreed": 6,
+          "Taurus": 1,
+          "Atomic": 1,
           "Vidar": 20,
-          "Raccoon": 39,
-          "RedLine": 219,
           "CRYPTBOT": 1,
-          "Taurus": 1
+          "Generic Stealer": 284,
+          "RedLine": 219,
+          "UNKNOWN": 9,
+          "Raccoon": 39
         }
       },
       "ransomware": null
@@ -106181,9 +106181,9 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-15T20:28:30.808000+00:00",
         "infostealer_stats": {
-          "Lumma": 2,
           "Vidar": 1,
           "Generic Stealer": 4,
+          "Lumma": 2,
           "RedLine": 9
         }
       },
@@ -107268,13 +107268,13 @@
         "last_employee_compromised": "2026-09-22T00:00:00+00:00",
         "last_user_compromised": "2026-10-16T09:37:58+00:00",
         "infostealer_stats": {
-          "DarkCrystal": 2,
           "Generic Stealer": 26,
-          "Raccoon": 6,
-          "Vidar": 3,
-          "Lumma": 30,
-          "UNKNOWN": 1,
           "StealC": 5,
+          "Vidar": 3,
+          "DarkCrystal": 2,
+          "UNKNOWN": 1,
+          "Raccoon": 6,
+          "Lumma": 30,
           "RedLine": 37
         }
       },
@@ -107403,10 +107403,10 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-07-17T00:00:00+00:00",
         "infostealer_stats": {
-          "Lumma": 10,
+          "Azorult": 7,
           "Generic Stealer": 7,
           "RedLine": 9,
-          "Azorult": 7
+          "Lumma": 10
         }
       },
       "ransomware": null
@@ -107709,12 +107709,12 @@
         "last_user_compromised": "2026-09-17T19:14:04+00:00",
         "infostealer_stats": {
           "Acreed": 1,
-          "Generic Stealer": 8,
-          "Lumma": 4,
-          "Atomic": 1,
           "Raccoon": 7,
+          "Generic Stealer": 8,
           "StealC": 2,
-          "RedLine": 10
+          "RedLine": 10,
+          "Lumma": 4,
+          "Atomic": 1
         }
       },
       "ransomware": null
@@ -107739,13 +107739,13 @@
         "last_employee_compromised": "2022-08-28T23:21:58+00:00",
         "last_user_compromised": "2026-11-19T23:32:48+00:00",
         "infostealer_stats": {
-          "Raccoon": 4,
+          "Generic Stealer": 2,
           "RedLine": 12,
           "CRYPTBOT": 2,
           "Azorult": 5,
           "Lumma": 1,
-          "Generic Stealer": 2,
-          "UNKNOWN": 2
+          "UNKNOWN": 2,
+          "Raccoon": 4
         }
       },
       "ransomware": null
@@ -107862,16 +107862,16 @@
         "last_employee_compromised": "2026-11-10T02:22:38+00:00",
         "last_user_compromised": "2026-11-19T23:32:48+00:00",
         "infostealer_stats": {
-          "Lumma": 79,
           "Generic Stealer": 59,
-          "StealC": 16,
           "UNKNOWN": 10,
           "Azorult": 8,
+          "Lumma": 79,
           "DarkCrystal": 1,
-          "Vidar": 15,
-          "Mystic": 2,
           "RedLine": 105,
-          "Raccoon": 13
+          "Mystic": 2,
+          "Raccoon": 13,
+          "StealC": 16,
+          "Vidar": 15
         }
       },
       "ransomware": {
@@ -108159,9 +108159,9 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-09-16T21:29:16+00:00",
         "infostealer_stats": {
+          "Lumma": 2,
           "RedLine": 1,
-          "Azorult": 1,
-          "Lumma": 2
+          "Azorult": 1
         }
       },
       "ransomware": null
@@ -108199,20 +108199,20 @@
         "last_employee_compromised": "2026-09-13T00:00:00+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "UNKNOWN": 30,
           "Raccoon": 370,
-          "DarkCrystal": 16,
-          "Generic Stealer": 644,
-          "Vidar": 144,
-          "Mystic": 4,
-          "Acreed": 31,
-          "RedLine": 1242,
-          "StealC": 178,
-          "Ficker": 1,
-          "CRYPTBOT": 1,
-          "Atomic": 3,
+          "UNKNOWN": 30,
           "Lumma": 665,
-          "Azorult": 12
+          "CRYPTBOT": 1,
+          "StealC": 178,
+          "Acreed": 31,
+          "Generic Stealer": 644,
+          "Mystic": 4,
+          "Vidar": 144,
+          "Azorult": 12,
+          "DarkCrystal": 16,
+          "Atomic": 3,
+          "Ficker": 1,
+          "RedLine": 1242
         }
       },
       "ransomware": {
@@ -108423,21 +108423,21 @@
         "last_employee_compromised": "2024-06-20T01:17:42+00:00",
         "last_user_compromised": "2026-12-04T00:00:00+00:00",
         "infostealer_stats": {
-          "DarkCrystal": 17,
-          "Vidar": 93,
-          "CRYPTBOT": 5,
-          "RedLine": 952,
-          "Ficker": 1,
-          "Mystic": 8,
-          "Lumma": 491,
-          "StealC": 87,
-          "Acreed": 6,
-          "Generic Stealer": 459,
           "Raccoon": 235,
+          "Vidar": 93,
           "Predator": 6,
           "UNKNOWN": 32,
-          "Taurus": 1,
-          "Azorult": 93
+          "Mystic": 8,
+          "Acreed": 6,
+          "Lumma": 491,
+          "DarkCrystal": 17,
+          "Azorult": 93,
+          "StealC": 87,
+          "Ficker": 1,
+          "RedLine": 952,
+          "Generic Stealer": 459,
+          "CRYPTBOT": 5,
+          "Taurus": 1
         }
       },
       "ransomware": {
@@ -109189,15 +109189,15 @@
         "last_employee_compromised": "2026-06-09T17:58:46+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "Raccoon": 29,
-          "RedLine": 154,
           "Azorult": 24,
-          "UNKNOWN": 9,
-          "Lumma": 35,
+          "DarkCrystal": 1,
           "Taurus": 1,
+          "RedLine": 154,
           "Vidar": 7,
           "Generic Stealer": 37,
-          "DarkCrystal": 1,
+          "UNKNOWN": 9,
+          "Lumma": 35,
+          "Raccoon": 29,
           "StealC": 6
         }
       },
@@ -109223,15 +109223,15 @@
         "last_employee_compromised": "2026-06-09T17:58:46+00:00",
         "last_user_compromised": "2026-12-01T18:26:38+00:00",
         "infostealer_stats": {
-          "Raccoon": 29,
-          "RedLine": 154,
           "Azorult": 24,
-          "UNKNOWN": 9,
-          "Lumma": 35,
+          "DarkCrystal": 1,
           "Taurus": 1,
+          "RedLine": 154,
           "Vidar": 7,
           "Generic Stealer": 37,
-          "DarkCrystal": 1,
+          "UNKNOWN": 9,
+          "Lumma": 35,
+          "Raccoon": 29,
           "StealC": 6
         }
       },
@@ -109516,18 +109516,18 @@
         "last_employee_compromised": "2026-11-01T19:17:00+00:00",
         "last_user_compromised": "2026-11-25T11:33:14+00:00",
         "infostealer_stats": {
-          "Generic Stealer": 192,
-          "Azorult": 16,
           "Raccoon": 98,
-          "Vidar": 41,
-          "CRYPTBOT": 6,
           "RedLine": 487,
+          "CRYPTBOT": 6,
           "Atomic": 2,
+          "Vidar": 41,
           "Lumma": 221,
           "KPOT": 1,
           "UNKNOWN": 5,
-          "StealC": 54,
-          "Acreed": 2
+          "Generic Stealer": 192,
+          "Acreed": 2,
+          "Azorult": 16,
+          "StealC": 54
         }
       },
       "ransomware": null
@@ -110005,12 +110005,12 @@
         "last_employee_compromised": "1970-01-01T00:00:00+00:00",
         "last_user_compromised": "2026-10-30T00:00:00+00:00",
         "infostealer_stats": {
-          "StealC": 7,
-          "Vidar": 3,
-          "Acreed": 1,
+          "Lumma": 4,
           "Generic Stealer": 7,
           "RedLine": 18,
-          "Lumma": 4
+          "StealC": 7,
+          "Vidar": 3,
+          "Acreed": 1
         }
       },
       "ransomware": null

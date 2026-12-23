@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 232,
+  "count": 233,
   "groups": [
     {
       "group": "0apt",
@@ -819,6 +819,12 @@
         "tox": 1,
         "session": 1,
         "telegram": 1
+      }
+    },
+    {
+      "group": "kn0tt",
+      "ioc_types": {
+        "btc": 1
       }
     },
     {

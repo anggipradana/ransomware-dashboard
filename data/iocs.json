@@ -1283,7 +1283,10 @@
     {
       "group": "rooklocker",
       "ioc_types": {
-        "tox": 1
+        "tox": 1,
+        "md5": 1,
+        "sha1": 1,
+        "sha256": 1
       }
     },
     {

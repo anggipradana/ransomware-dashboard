@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 237,
+  "count": 238,
   "groups": [
     {
       "group": "0apt",
@@ -598,6 +598,12 @@
       "group": "exitium",
       "ioc_types": {
         "tox": 3
+      }
+    },
+    {
+      "group": "exodus",
+      "ioc_types": {
+        "telegram": 6
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 238,
+  "count": 241,
   "groups": [
     {
       "group": "0apt",
@@ -592,6 +592,12 @@
       "ioc_types": {
         "email": 1,
         "tox": 2
+      }
+    },
+    {
+      "group": "exfs",
+      "ioc_types": {
+        "email": 1
       }
     },
     {
@@ -1302,10 +1308,23 @@
       }
     },
     {
+      "group": "rx00rx",
+      "ioc_types": {
+        "session": 1,
+        "email": 1
+      }
+    },
+    {
       "group": "ryuk",
       "ioc_types": {
         "email": 2,
         "btc": 1
+      }
+    },
+    {
+      "group": "samurai",
+      "ioc_types": {
+        "session": 1
       }
     },
     {

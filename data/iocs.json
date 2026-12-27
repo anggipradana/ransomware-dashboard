@@ -63,7 +63,11 @@
       "ioc_types": {
         "ip": 4,
         "md5": 25,
-        "twitter": 1
+        "twitter": 1,
+        "session": 1,
+        "tox": 1,
+        "pgp": 1,
+        "email": 1
       }
     },
     {

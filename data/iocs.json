@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 242,
+  "count": 243,
   "groups": [
     {
       "group": "0apt",
@@ -81,6 +81,13 @@
       "group": "arkana",
       "ioc_types": {
         "session": 1
+      }
+    },
+    {
+      "group": "atlas",
+      "ioc_types": {
+        "tox": 1,
+        "pgp": 1
       }
     },
     {

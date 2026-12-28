@@ -1,5 +1,5 @@
 {
-  "count": 246,
+  "count": 247,
   "groups": [
     {
       "group": ".git",
@@ -43,6 +43,10 @@
     },
     {
       "group": "NemesisLocker",
+      "ransomnotes_count": 1
+    },
+    {
+      "group": "Obol",
       "ransomnotes_count": 1
     },
     {

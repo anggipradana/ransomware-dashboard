@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 243,
+  "count": 247,
   "groups": [
     {
       "group": "0apt",
@@ -761,7 +761,11 @@
     {
       "group": "hyflock",
       "ioc_types": {
-        "session": 1
+        "session": 1,
+        "ip": 4,
+        "email": 1,
+        "tox": 1,
+        "sha256": 18
       }
     },
     {
@@ -857,6 +861,13 @@
       }
     },
     {
+      "group": "kodot",
+      "ioc_types": {
+        "session": 1,
+        "telegram": 1
+      }
+    },
+    {
       "group": "kotik",
       "ioc_types": {
         "session": 1
@@ -915,7 +926,8 @@
     {
       "group": "lockbit5",
       "ioc_types": {
-        "md5": 13
+        "md5": 16,
+        "tox": 1
       }
     },
     {
@@ -1075,6 +1087,13 @@
       }
     },
     {
+      "group": "nothing",
+      "ioc_types": {
+        "xmr": 1,
+        "email": 1
+      }
+    },
+    {
       "group": "nova",
       "ioc_types": {
         "session": 1,
@@ -1089,6 +1108,12 @@
       }
     },
     {
+      "group": "nullset",
+      "ioc_types": {
+        "pgp": 1
+      }
+    },
+    {
       "group": "obscura",
       "ioc_types": {
         "sha256": 1,
@@ -1099,7 +1124,8 @@
       "group": "obsoft",
       "ioc_types": {
         "tox": 1,
-        "telegram": 1
+        "telegram": 2,
+        "ip": 1
       }
     },
     {
@@ -1263,6 +1289,13 @@
         "tox": 2,
         "ip": 2,
         "md5": 209
+      }
+    },
+    {
+      "group": "red john",
+      "ioc_types": {
+        "email": 1,
+        "pgp": 1
       }
     },
     {

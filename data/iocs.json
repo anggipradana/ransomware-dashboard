@@ -765,7 +765,8 @@
         "ip": 4,
         "email": 1,
         "tox": 1,
-        "sha256": 18
+        "sha256": 18,
+        "md5": 2
       }
     },
     {
@@ -1295,7 +1296,8 @@
       "group": "red john",
       "ioc_types": {
         "email": 1,
-        "pgp": 1
+        "pgp": 2,
+        "ip": 1
       }
     },
     {

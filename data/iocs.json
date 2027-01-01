@@ -1,6 +1,6 @@
 {
   "filter_type": null,
-  "count": 247,
+  "count": 248,
   "groups": [
     {
       "group": "0apt",
@@ -206,6 +206,12 @@
       "group": "blackhunt",
       "ioc_types": {
         "email": 2
+      }
+    },
+    {
+      "group": "blackledger",
+      "ioc_types": {
+        "pgp": 1
       }
     },
     {
